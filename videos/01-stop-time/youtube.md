@@ -1,0 +1,46 @@
+# YouTube upload: Video 1
+
+## Title (pick one; #1 recommended)
+1. **What If You Could Stop Time… But Everyone Remembers?** (56 characters)
+2. What If You Froze Time… and 8 Billion People Watched You?
+3. What If You Could Stop Time, But Everyone Was Still Awake?
+
+Search keyword: "what if you could stop time" (≈465K searches/month). It sits at the very start of title #1.
+
+## Description (copy everything between the lines)
+
+---
+You snap your fingers, and the world stops. Coffee hangs in mid-air. Birds freeze mid-flap. You can do anything you want… and nobody will ever know.
+
+Except there's one thing nobody told you about stopping time: everyone you freeze is still awake. They can't move. They can't blink. But they can see you. And when time starts again, every single one of them remembers.
+
+What would YOU do with this power? Tell me in the comments 👇
+
+⏱️ Chapters
+0:00 The world stops
+0:37 Day 1: The first freeze
+1:31 Week 1: The fun part
+2:20 Week 2: The twist
+3:35 Month 1: The world notices
+4:35 Month 2: Hunted
+5:36 The choice
+6:29 Would you use it?
+
+🔔 Subscribe for a new "what if" story every week, told to YOU.
+
+#whatif #stoptime #animatedstory
+---
+
+## Tags (paste into the Tags box)
+what if you could stop time, stop time, what if, time stop, freeze time, what if you could freeze time, what if story, animated story, hypothetical story, what if scenario, time stop power, superpower story, pov story
+
+## Pinned comment (post it yourself right after publishing, then pin it)
+> Be honest: what's the FIRST thing you'd do if you could stop time? 👇 (Sprout went with fries. No regrets… at first.)
+
+## Upload settings
+- **Category:** Entertainment
+- **Audience:** "No, it's not made for kids". The story has mature themes (a near-miss car scene, people trapped and afraid). Choosing "made for kids" would also switch off comments and notifications.
+- **Altered or synthetic content:** this is an obviously fictional cartoon, so YouTube's label is not required. It is fine to tick it anyway if you want to be extra transparent.
+- **Thumbnail:** `videos/01-stop-time/thumbnail.png` (use YouTube's "Test & Compare" to try all three versions).
+- **End screen (last 20 s):** add a "Subscribe" element and a "Best for viewer" video element.
+- **Best time to publish:** a weekday afternoon in your main audience's time zone; then reply to as many comments as you can during the first 2 hours.

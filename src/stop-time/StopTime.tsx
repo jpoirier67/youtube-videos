@@ -9,6 +9,7 @@ import scenesData from "../../videos/01-stop-time/scenes.json";
 import { Captions } from "./Captions";
 import { CounterOverlay, FreezeFlash, TrendingOverlay } from "./Overlays";
 import { SceneImage, type Motion } from "./SceneImage";
+import { SoundDesign } from "./SoundDesign";
 
 type SceneData = { id: number; start: number; end: number; motion: string };
 
@@ -65,6 +66,10 @@ export const StopTime: React.FC = () => {
       <Captions />
 
       <Audio name="Voiceover" src={staticFile("voiceover.mp3")} />
+
+      <SoundDesign
+        freezeAt={FREEZE_SCENES.map((id) => scenes.find((s) => s.id === id)!.start)}
+      />
     </AbsoluteFill>
   );
 };
