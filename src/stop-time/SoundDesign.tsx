@@ -8,10 +8,10 @@ import {
 } from "remotion";
 
 // Base music level under the narration (music file is normalized to about -14 LUFS).
-const MUSIC_LEVEL = 0.16;
+const MUSIC_LEVEL = 0.2;
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
-/** Looping background music, with its own frame subscription for the volume curve. */
+/** Background music bed (three takes crossfaded into one 6:54 track), with its own frame subscription for the volume curve. */
 const Music: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
@@ -20,7 +20,6 @@ const Music: React.FC = () => {
     <Audio
       name="Music"
       src={staticFile("music.mp3")}
-      loop
       volume={interpolate(
         t,
         // fade in · drop out for "The silence is the first thing you notice" · back in
