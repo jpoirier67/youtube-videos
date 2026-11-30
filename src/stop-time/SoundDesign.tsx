@@ -10,11 +10,13 @@ import {
 // Base music level under the narration (music file is normalized to about -14 LUFS).
 const MUSIC_LEVEL = 0.2;
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+// Length of the full video in seconds (the music fades out here, also when played inside a Short).
+const FULL_LENGTH = 409.4;
 
 /** Background music bed (three takes crossfaded into one 6:54 track), with its own frame subscription for the volume curve. */
 const Music: React.FC = () => {
   const frame = useCurrentFrame();
-  const { fps, durationInFrames } = useVideoConfig();
+  const { fps } = useVideoConfig();
   const t = frame / fps;
   return (
     <Audio
@@ -24,7 +26,7 @@ const Music: React.FC = () => {
         t,
         // fade in · drop out for "The silence is the first thing you notice" · back in
         // · softer under the apology · fade out at the end
-        [0, 2, 47.4, 47.9, 56.2, 58, 373.5, 375, 383, 385, durationInFrames / fps - 3, durationInFrames / fps],
+        [0, 2, 47.4, 47.9, 56.2, 58, 373.5, 375, 383, 385, FULL_LENGTH - 3, FULL_LENGTH],
         [0, MUSIC_LEVEL, MUSIC_LEVEL, 0, 0, MUSIC_LEVEL, MUSIC_LEVEL, MUSIC_LEVEL * 0.45, MUSIC_LEVEL * 0.45, MUSIC_LEVEL, MUSIC_LEVEL, 0],
         clamp,
       )}

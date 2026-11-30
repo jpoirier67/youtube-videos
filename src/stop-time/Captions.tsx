@@ -4,11 +4,21 @@ import { useMemo } from "react";
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 import captionsData from "../../public/voiceover.captions.json";
 
+type CaptionsProps = {
+  /** Words closer together than this are grouped into one caption page. */
+  pageMs?: number;
+  fontSize?: number;
+  maxWidth?: number;
+  /** Distance of the caption block from the bottom of the frame. */
+  bottom?: number;
+};
 
-// Words closer together than this are grouped into one caption page.
-const PAGE_MS = 900;
-
-export const Captions: React.FC = () => {
+export const Captions: React.FC<CaptionsProps> = ({
+  pageMs = 900,
+  fontSize = 76,
+  maxWidth = 1500,
+  bottom = 90,
+}) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const ms = (frame / fps) * 1000;
@@ -17,9 +27,9 @@ export const Captions: React.FC = () => {
     () =>
       createTikTokStyleCaptions({
         captions: captionsData as Caption[],
-        combineTokensWithinMilliseconds: PAGE_MS,
+        combineTokensWithinMilliseconds: pageMs,
       }),
-    [],
+    [pageMs],
   );
 
   const page = pages.find(
@@ -29,15 +39,15 @@ export const Captions: React.FC = () => {
 
   return (
     <AbsoluteFill
-      style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 90 }}
+      style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: bottom }}
     >
       <div
         style={{
           fontFamily,
-          fontSize: 76,
+          fontSize,
           lineHeight: 1.15,
           textAlign: "center",
-          maxWidth: 1500,
+          maxWidth,
           color: "white",
           WebkitTextStroke: "10px #10141c",
           paintOrder: "stroke",

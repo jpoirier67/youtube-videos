@@ -13,16 +13,18 @@ import { SoundDesign } from "./SoundDesign";
 
 type SceneData = { id: number; start: number; end: number; motion: string };
 
+export const scenes = (scenesData as { scenes: SceneData[] }).scenes;
+
 // Each scene starts this many frames early and fades in over the previous one.
 const CROSSFADE = 8;
 
 // Scenes where a whispered "Wait." freezes the world: flash on the cut into them.
 const FREEZE_SCENES = [9, 53, 62];
+const freezeTimes = FREEZE_SCENES.map((id) => scenes.find((s) => s.id === id)!.start);
 
-export const StopTime: React.FC = () => {
+/** All pictures: scenes, freeze flashes and graphic overlays (1920×1080 layout). */
+export const StopTimeVisuals: React.FC = () => {
   const { fps } = useVideoConfig();
-  const scenes = (scenesData as { scenes: SceneData[] }).scenes;
-
   return (
     <AbsoluteFill style={{ backgroundColor: "black" }}>
       {scenes.map((scene, i) => {
@@ -44,11 +46,11 @@ export const StopTime: React.FC = () => {
         );
       })}
 
-      {FREEZE_SCENES.map((id) => (
+      {freezeTimes.map((t) => (
         <Sequence
-          key={id}
-          name={`Freeze flash ${id}`}
-          from={Math.round(scenes.find((s) => s.id === id)!.start * fps) - 3}
+          key={t}
+          name="Freeze flash"
+          from={Math.round(t * fps) - 3}
           durationInFrames={Math.round(0.6 * fps)}
         >
           <FreezeFlash />
@@ -62,14 +64,23 @@ export const StopTime: React.FC = () => {
       <Sequence name="#TheStillness" from={Math.round(235.3 * fps)} durationInFrames={Math.round(8 * fps)}>
         <TrendingOverlay />
       </Sequence>
-
-      <Captions />
-
-      <Audio name="Voiceover" src={staticFile("voiceover.mp3")} />
-
-      <SoundDesign
-        freezeAt={FREEZE_SCENES.map((id) => scenes.find((s) => s.id === id)!.start)}
-      />
     </AbsoluteFill>
   );
 };
+
+/** Narration, music and sound effects. */
+export const StopTimeAudio: React.FC = () => (
+  <>
+    <Audio name="Voiceover" src={staticFile("voiceover.mp3")} />
+    <SoundDesign freezeAt={freezeTimes} />
+  </>
+);
+
+/** The full 16:9 YouTube video. */
+export const StopTime: React.FC = () => (
+  <AbsoluteFill style={{ backgroundColor: "black" }}>
+    <StopTimeVisuals />
+    <Captions />
+    <StopTimeAudio />
+  </AbsoluteFill>
+);
