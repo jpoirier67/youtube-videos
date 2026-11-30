@@ -12,3 +12,6 @@ __pycache__
 
 # Transcription logs
 *.log
+
+# Local previews
+*-preview.mp3
