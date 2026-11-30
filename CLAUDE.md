@@ -8,3 +8,6 @@
   → writes `voiceover.words.json` (seconds) and `voiceover.captions.json` (Remotion `Caption[]`, ms).
   Use `--model large-v3` for best accuracy (slower).
 - FFmpeg is installed system-wide.
+- Clean + join voiceover takes (removes ElevenLabs 50 Hz hum/hiss, normalizes to -14 LUFS, keeps timing exact):
+  `scripts/clean_voiceover.sh public/voiceover.mp3 take1.mp3 take2.mp3`
+- ElevenLabs speech prompts max 5,000 characters: split long scripts at a section break.
