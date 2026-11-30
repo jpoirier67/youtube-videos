@@ -1,0 +1,100 @@
+[
+  {
+    "text": "Welcome",
+    "startMs": 31,
+    "endMs": 474,
+    "timestampMs": 252,
+    "confidence": 0.904
+  },
+  {
+    "text": " to",
+    "startMs": 534,
+    "endMs": 635,
+    "timestampMs": 584,
+    "confidence": 0.988
+  },
+  {
+    "text": " my",
+    "startMs": 675,
+    "endMs": 795,
+    "timestampMs": 735,
+    "confidence": 0.997
+  },
+  {
+    "text": " channel.",
+    "startMs": 836,
+    "endMs": 1218,
+    "timestampMs": 1027,
+    "confidence": 0.913
+  },
+  {
+    "text": " Today",
+    "startMs": 1661,
+    "endMs": 2003,
+    "timestampMs": 1832,
+    "confidence": 0.874
+  },
+  {
+    "text": " we",
+    "startMs": 2043,
+    "endMs": 2163,
+    "timestampMs": 2103,
+    "confidence": 0.983
+  },
+  {
+    "text": " are",
+    "startMs": 2224,
+    "endMs": 2324,
+    "timestampMs": 2274,
+    "confidence": 0.816
+  },
+  {
+    "text": " making",
+    "startMs": 2345,
+    "endMs": 2707,
+    "timestampMs": 2526,
+    "confidence": 0.833
+  },
+  {
+    "text": " videos",
+    "startMs": 2807,
+    "endMs": 3270,
+    "timestampMs": 3038,
+    "confidence": 0.842
+  },
+  {
+    "text": " with",
+    "startMs": 3310,
+    "endMs": 3491,
+    "timestampMs": 3400,
+    "confidence": 0.854
+  },
+  {
+    "text": " emotion",
+    "startMs": 3552,
+    "endMs": 4034,
+    "timestampMs": 3793,
+    "confidence": 0.845
+  },
+  {
+    "text": " and",
+    "startMs": 4276,
+    "endMs": 4397,
+    "timestampMs": 4336,
+    "confidence": 0.884
+  },
+  {
+    "text": " whisper",
+    "startMs": 4477,
+    "endMs": 4859,
+    "timestampMs": 4668,
+    "confidence": 0.805
+  },
+  {
+    "text": " x.",
+    "startMs": 4960,
+    "endMs": 5081,
+    "timestampMs": 5020,
+    "confidence": 0.603
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "word": "Welcome",
+    "start": 0.031,
+    "end": 0.474,
+    "score": 0.904
+  },
+  {
+    "word": "to",
+    "start": 0.534,
+    "end": 0.635,
+    "score": 0.988
+  },
+  {
+    "word": "my",
+    "start": 0.675,
+    "end": 0.795,
+    "score": 0.997
+  },
+  {
+    "word": "channel.",
+    "start": 0.836,
+    "end": 1.218,
+    "score": 0.913
+  },
+  {
+    "word": "Today",
+    "start": 1.661,
+    "end": 2.003,
+    "score": 0.874
+  },
+  {
+    "word": "we",
+    "start": 2.043,
+    "end": 2.163,
+    "score": 0.983
+  },
+  {
+    "word": "are",
+    "start": 2.224,
+    "end": 2.324,
+    "score": 0.816
+  },
+  {
+    "word": "making",
+    "start": 2.345,
+    "end": 2.707,
+    "score": 0.833
+  },
+  {
+    "word": "videos",
+    "start": 2.807,
+    "end": 3.27,
+    "score": 0.842
+  },
+  {
+    "word": "with",
+    "start": 3.31,
+    "end": 3.491,
+    "score": 0.854
+  },
+  {
+    "word": "emotion",
+    "start": 3.552,
+    "end": 4.034,
+    "score": 0.845
+  },
+  {
+    "word": "and",
+    "start": 4.276,
+    "end": 4.397,
+    "score": 0.884
+  },
+  {
+    "word": "whisper",
+    "start": 4.477,
+    "end": 4.859,
+    "score": 0.805
+  },
+  {
+    "word": "x.",
+    "start": 4.96,
+    "end": 5.081,
+    "score": 0.603
+  }
+]
