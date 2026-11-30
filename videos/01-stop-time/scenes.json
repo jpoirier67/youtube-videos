@@ -1,0 +1,563 @@
+{
+  "style": "Flat 2D cartoon illustration in exactly the same art style as the reference character sheet: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. The main character is Sprout from the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves growing from the top of the head, teal zip-up hoodie, dark jeans, white sneakers. Keep Sprout's design, proportions and outfit exactly as in the reference. No text, no letters, no logos, no watermark.",
+  "frozen": "Time is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused; Sprout alone stays in full bright color.",
+  "friend": "Sprout's best friend Milo: a tall, lanky cartoon character with the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.",
+  "scenes": [
+    {
+      "id": 1,
+      "anchor": "You snap your fingers",
+      "motion": "zoom-in",
+      "prompt": "Close-up of Sprout on a busy city sidewalk, smug smirk, one eyebrow raised, snapping his fingers toward the viewer. Sprout's sprout stands tall and perky.",
+      "start": 0.0,
+      "end": 3.36
+    },
+    {
+      "id": 2,
+      "anchor": "The coffee pouring",
+      "motion": "pan-right",
+      "frozen": true,
+      "prompt": "Inside a cozy café. A waiter is frozen mid-pour; the stream of coffee hangs in the air like a ribbon of glass between the pot and the cup. Sprout leans in close, staring at the frozen coffee in amazement.",
+      "start": 3.36,
+      "end": 7.8
+    },
+    {
+      "id": 3,
+      "anchor": "A pigeon is stuck",
+      "motion": "pan-left",
+      "frozen": true,
+      "prompt": "City street outside a café. A pigeon is frozen in mid-flap in the air at head height. A man in a suit who was cutting in line is frozen with one foot raised. Sprout gently pokes the floating pigeon with one finger, grinning.",
+      "start": 7.8,
+      "end": 15.85
+    },
+    {
+      "id": 4,
+      "anchor": "You can do anything you want",
+      "motion": "zoom-out",
+      "frozen": true,
+      "prompt": "Wide shot of a busy city intersection where every person and car is frozen mid-motion. Sprout stands in the middle of the road with arms spread wide, triumphant and delighted.",
+      "start": 15.85,
+      "end": 19.49
+    },
+    {
+      "id": 5,
+      "anchor": "At least",
+      "motion": "zoom-in-slow",
+      "frozen": true,
+      "prompt": "The same frozen intersection, but darker and ominous, with a heavy vignette. Sprout glances back over his shoulder, uneasy, his sprout starting to droop.",
+      "start": 19.49,
+      "end": 21.75
+    },
+    {
+      "id": 6,
+      "anchor": "Because there's one thing",
+      "motion": "zoom-in",
+      "frozen": true,
+      "prompt": "Extreme close-up of a frozen crowd of ordinary people's faces, perfectly still, but their eyes have shifted sideways, all looking at the same spot. Creepy and tense.",
+      "start": 21.75,
+      "end": 31.58
+    },
+    {
+      "id": 7,
+      "anchor": "But they can see you",
+      "motion": "pan-right",
+      "frozen": true,
+      "prompt": "Sprout walks along a sidewalk past a long row of frozen pedestrians. Every frozen person's eyes are turned toward him, following him. Sprout looks nervous, sweat drop, sprout wilting.",
+      "start": 31.58,
+      "end": 37.25
+    },
+    {
+      "id": 8,
+      "anchor": "It happens by accident",
+      "motion": "pan-right",
+      "prompt": "Rainy grey morning. Sprout sprints along the sidewalk toward a city bus whose doors are closing, backpack bouncing, panicked expression, splashing through puddles.",
+      "start": 37.25,
+      "end": 45.88
+    },
+    {
+      "id": 9,
+      "anchor": "And everything does",
+      "motion": "zoom-in-slow",
+      "frozen": true,
+      "prompt": "The same rainy bus stop, now frozen: thousands of raindrops hang motionless in the air like beads, the bus doors are stopped half-closed. Sprout stands still, wide-eyed, a raindrop hanging an inch from his face.",
+      "start": 45.88,
+      "end": 47.54
+    },
+    {
+      "id": 10,
+      "anchor": "The silence is the first thing",
+      "motion": "zoom-out",
+      "frozen": true,
+      "prompt": "Very wide shot of a completely frozen city: still traffic, birds frozen in the sky, frozen raindrops everywhere. Tiny Sprout stands alone in the middle of the empty-feeling street, listening to the silence.",
+      "start": 47.54,
+      "end": 56.36
+    },
+    {
+      "id": 11,
+      "anchor": "You step onto the bus",
+      "motion": "zoom-in",
+      "prompt": "Inside a city bus, normal full colors. Sprout sits on a seat by the window and snaps his fingers, looking pleased with himself.",
+      "start": 56.36,
+      "end": 62.62
+    },
+    {
+      "id": 12,
+      "anchor": "The driver flinches",
+      "motion": "zoom-in",
+      "prompt": "View of the bus driver, a middle-aged woman, flinching so hard she nearly drops her coffee cup. In the rear-view mirror, her eyes stare straight at Sprout sitting in the back.",
+      "start": 62.62,
+      "end": 67.52
+    },
+    {
+      "id": 13,
+      "anchor": "The woman beside you",
+      "motion": "pan-left",
+      "prompt": "On the bus, a woman clutches her handbag tightly and slides away from Sprout along the seat, looking frightened. Sprout looks confused.",
+      "start": 67.52,
+      "end": 72.16
+    },
+    {
+      "id": 14,
+      "anchor": "You figure they're just confused",
+      "motion": "zoom-in-slow",
+      "prompt": "Sprout on the bus shrugging with both palms up, a relaxed, oblivious smile.",
+      "start": 72.16,
+      "end": 75.35
+    },
+    {
+      "id": 15,
+      "anchor": "By the end of the week",
+      "motion": "zoom-in-slow",
+      "prompt": "Sprout's messy bedroom at night. Sprout sits at his desk scribbling notes in a notebook under a desk lamp, crumpled papers everywhere, a lightbulb moment on his face.",
+      "start": 75.35,
+      "end": 82.83
+    },
+    {
+      "id": 16,
+      "anchor": "Anything you touch",
+      "motion": "pan-right",
+      "frozen": true,
+      "prompt": "Sprout in a frozen kitchen lets go of a red apple, which hangs perfectly still in mid-air in front of him. He studies it with curiosity.",
+      "start": 82.83,
+      "end": 91.82
+    },
+    {
+      "id": 17,
+      "anchor": "So you do what anyone would do",
+      "motion": "zoom-in",
+      "prompt": "Close-up of Sprout rubbing his hands together with a mischievous grin, scheming.",
+      "start": 91.82,
+      "end": 93.58
+    },
+    {
+      "id": 18,
+      "anchor": "You sleep in an extra hour",
+      "motion": "zoom-out",
+      "prompt": "Sprout sleeping peacefully in a cozy bed, drooling slightly, cozy warm colors. Through the window, the city outside is frozen in cold blue-grey with a bird stuck mid-air.",
+      "start": 93.58,
+      "end": 98.63
+    },
+    {
+      "id": 19,
+      "anchor": "You finish an exam",
+      "motion": "pan-right",
+      "frozen": true,
+      "prompt": "Exam hall with rows of desks. All students and the teacher are frozen. Sprout leans back in his chair casually finishing his exam paper, relaxed and smug.",
+      "start": 98.63,
+      "end": 101.75
+    },
+    {
+      "id": 20,
+      "anchor": "You walk into a fast-food place",
+      "motion": "zoom-in",
+      "frozen": true,
+      "prompt": "Fast-food restaurant. A frozen customer sits with a tray of food. Sprout plucks three french fries from the stranger's tray, munching, cheeky expression.",
+      "start": 101.75,
+      "end": 109.25
+    },
+    {
+      "id": 21,
+      "anchor": "And you play one tiny prank",
+      "motion": "pan-left",
+      "frozen": true,
+      "friend": true,
+      "prompt": "Classroom. Milo is frozen mid-sit, bent knees, just about to sit down. Sprout, grinning, slides Milo's chair one foot to the left.",
+      "start": 109.25,
+      "end": 117.47
+    },
+    {
+      "id": 22,
+      "anchor": "Harmless. Funny, even.",
+      "motion": "zoom-in",
+      "friend": true,
+      "prompt": "Classroom in full color. Milo has fallen flat on the floor next to his chair, rubbing his elbow. Sprout is laughing hard in the background.",
+      "start": 117.47,
+      "end": 119.25
+    },
+    {
+      "id": 23,
+      "anchor": "But weird things start happening",
+      "motion": "zoom-in-slow",
+      "prompt": "Sprout walking down a city sidewalk. Several passersby turn to stare at him with unsettled expressions. Sprout notices and looks puzzled.",
+      "start": 119.25,
+      "end": 121.29
+    },
+    {
+      "id": 24,
+      "anchor": "The barista at your usual café",
+      "motion": "pan-right",
+      "prompt": "Café counter. A young barista hands Sprout a coffee cup while avoiding eye contact, looking scared and tense. Sprout looks confused.",
+      "start": 121.29,
+      "end": 126.38
+    },
+    {
+      "id": 25,
+      "anchor": "A little kid at the park",
+      "motion": "zoom-in",
+      "prompt": "Sunny park. A small child points at Sprout and screams, while his mother grabs his hand and pulls him away fast. Sprout stands awkwardly holding an ice cream.",
+      "start": 126.38,
+      "end": 132.0
+    },
+    {
+      "id": 26,
+      "anchor": "And your best friend, still rubbing",
+      "motion": "zoom-in-slow",
+      "friend": true,
+      "prompt": "Hallway. Milo rubs his sore elbow and looks at Sprout with a serious, unsettled expression.",
+      "start": 132.0,
+      "end": 136.72
+    },
+    {
+      "id": 27,
+      "anchor": "Why did you move my chair",
+      "motion": "zoom-in",
+      "friend": true,
+      "prompt": "Dramatic close-up of Milo's face, dead serious, eyes locked on the viewer.",
+      "start": 136.72,
+      "end": 140.19
+    },
+    {
+      "id": 28,
+      "anchor": "You laugh it off",
+      "motion": "zoom-in-slow",
+      "friend": true,
+      "prompt": "Sprout's laugh freezing on his face as he realizes Milo isn't joking. Milo stands stone-faced beside him.",
+      "start": 140.19,
+      "end": 145.29
+    },
+    {
+      "id": 29,
+      "anchor": "That night he tells you everything",
+      "motion": "zoom-in-slow",
+      "friend": true,
+      "prompt": "Night, on the front steps of a house under a dim porch light. Milo talks quietly with his head down, Sprout listening intently beside him.",
+      "start": 145.29,
+      "end": 154.97
+    },
+    {
+      "id": 30,
+      "anchor": "Twenty minutes stuck mid-step",
+      "motion": "pan-right",
+      "frozen": true,
+      "friend": true,
+      "prompt": "Flashback: the frozen classroom. Milo is frozen mid-step, but his eyes strain sideways to watch Sprout wandering around the room laughing, carefree.",
+      "start": 154.97,
+      "end": 166.34
+    },
+    {
+      "id": 31,
+      "anchor": "It felt",
+      "motion": "zoom-in",
+      "friend": true,
+      "prompt": "Symbolic image: Milo trapped motionless inside a giant block of clear ice in darkness, only his wide frightened eyes showing emotion.",
+      "start": 166.34,
+      "end": 171.98
+    },
+    {
+      "id": 32,
+      "anchor": "And that's when the math hits you",
+      "motion": "zoom-in",
+      "prompt": "Close-up of Sprout, horrified realization, math symbols and numbers swirling around his head, his sprout wilting badly.",
+      "start": 171.98,
+      "end": 174.0
+    },
+    {
+      "id": 33,
+      "anchor": "When you stop time, you don't stop it",
+      "motion": "zoom-out",
+      "frozen": true,
+      "prompt": "Planet Earth seen from space, frozen in cold blue-grey with a faint icy glow, tiny frozen cities visible on its surface.",
+      "start": 174.0,
+      "end": 181.3
+    },
+    {
+      "id": 34,
+      "anchor": "Every extra hour of sleep you took",
+      "motion": "pan-right",
+      "frozen": true,
+      "prompt": "Split composition: on the left, Sprout asleep in his warm bed; on the right, a vast crowd of thousands of people standing frozen in the streets, eyes wide open and afraid.",
+      "start": 181.3,
+      "end": 191.22
+    },
+    {
+      "id": 35,
+      "anchor": "People in the middle of surgery",
+      "motion": "pan-right",
+      "frozen": true,
+      "prompt": "Three-panel composition side by side: a surgeon frozen mid-operation in a hospital room; a pilot frozen in a cockpit during landing; a man frozen on one knee holding out a ring mid-proposal.",
+      "start": 191.22,
+      "end": 198.39
+    },
+    {
+      "id": 36,
+      "anchor": "You count it up",
+      "motion": "zoom-in-slow",
+      "prompt": "Sprout in his bedroom staring at a wall covered in chalk tally marks, many rows of them, his face pale with guilt.",
+      "start": 198.39,
+      "end": 205.8
+    },
+    {
+      "id": 37,
+      "anchor": "For you, it was a game",
+      "motion": "pan-right",
+      "frozen": true,
+      "prompt": "Split composition: on the left, a happy memory of Sprout laughing while stealing fries; on the right, close-ups of frozen people's terrified eyes.",
+      "start": 205.8,
+      "end": 215.31
+    },
+    {
+      "id": 38,
+      "anchor": "Nobody can prove it happened",
+      "motion": "pan-right",
+      "prompt": "Science lab with scientists staring at monitors and clocks that all show perfectly normal readings, scratching their heads.",
+      "start": 215.31,
+      "end": 226.63
+    },
+    {
+      "id": 39,
+      "anchor": "But eight billion human brains",
+      "motion": "zoom-out",
+      "prompt": "A huge crowd of diverse people all tapping their temples, each with a small glowing memory bubble above their head showing a frozen street.",
+      "start": 226.63,
+      "end": 230.01
+    },
+    {
+      "id": 40,
+      "anchor": "Overnight, the internet explodes",
+      "motion": "zoom-in",
+      "prompt": "Sprout in bed at night under the covers, face lit by his glowing phone, eyes wide, notifications bursting out of the screen like fireworks.",
+      "start": 230.01,
+      "end": 236.57
+    },
+    {
+      "id": 41,
+      "anchor": "Did anyone else just freeze",
+      "motion": "zoom-out",
+      "prompt": "Collage of many people in different places staring at their phones in shock: a woman in a towel after a shower, a man on a train, a teenager in a bedroom.",
+      "start": 236.57,
+      "end": 243.53
+    },
+    {
+      "id": 42,
+      "anchor": "Scientists go on the news",
+      "motion": "pan-left",
+      "prompt": "TV news studio: a nervous scientist in a lab coat being interviewed by a news anchor, shrugging helplessly, a big screen behind them showing a frozen city.",
+      "start": 243.53,
+      "end": 251.12
+    },
+    {
+      "id": 43,
+      "anchor": "And then someone notices a pattern",
+      "motion": "zoom-in",
+      "prompt": "Investigator's wall covered in photos, maps and red string connecting pins, all converging on one neighborhood.",
+      "start": 251.12,
+      "end": 253.72
+    },
+    {
+      "id": 44,
+      "anchor": "People who were near you",
+      "motion": "pan-right",
+      "prompt": "Police station: a line of witnesses describing someone to a police sketch artist, gesturing about a round head and something growing on top.",
+      "start": 253.72,
+      "end": 262.89
+    },
+    {
+      "id": 45,
+      "anchor": "The witness descriptions get combined",
+      "motion": "zoom-in",
+      "prompt": "A pencil police sketch on paper of a round-headed person with a little sprout on the head, slightly wrong, with a comically oversized nose. Pinned to a board.",
+      "start": 262.89,
+      "end": 268.56
+    },
+    {
+      "id": 46,
+      "anchor": "But it's you",
+      "motion": "zoom-in",
+      "prompt": "Sprout in his living room staring at the TV, which shows the police sketch of him. Sprout is frozen in horror, sprout wilted.",
+      "start": 268.56,
+      "end": 269.72
+    },
+    {
+      "id": 47,
+      "anchor": "You stop freezing time completely",
+      "motion": "zoom-in-slow",
+      "prompt": "Sprout with his teal hood pulled up over his head, peeking nervously through a gap in closed curtains in a dark apartment.",
+      "start": 269.72,
+      "end": 275.93
+    },
+    {
+      "id": 48,
+      "anchor": "Now two kinds of people",
+      "motion": "zoom-out",
+      "prompt": "Dramatic split: on the left, an angry crowd with flashlights searching the streets at night; on the right, a calm man in a grey suit standing under a streetlight.",
+      "start": 275.93,
+      "end": 278.33
+    },
+    {
+      "id": 49,
+      "anchor": "The first kind want you stopped",
+      "motion": "pan-right",
+      "prompt": "Night street: an angry mob with flashlights and pitchfork-like silhouettes searching between buildings, menacing shadows.",
+      "start": 278.33,
+      "end": 286.86
+    },
+    {
+      "id": 50,
+      "anchor": "The second kind want to use you",
+      "motion": "zoom-in",
+      "prompt": "Sprout's apartment doorway. A tall calm man in a sharp grey suit stands outside, holding out a business card. Sprout peeks through the half-open door, suspicious.",
+      "start": 286.86,
+      "end": 301.63
+    },
+    {
+      "id": 51,
+      "anchor": "You tell him you'll think about it",
+      "motion": "zoom-in-slow",
+      "prompt": "Sprout slowly closing his door, deep in thought, the man's business card in his hand.",
+      "start": 301.63,
+      "end": 303.53
+    },
+    {
+      "id": 52,
+      "anchor": "Then, one afternoon, it happens",
+      "motion": "pan-left",
+      "prompt": "Sunny city crosswalk. A speeding car runs a red light, heading straight for a little girl in a yellow dress chasing a red ball into the road. Sprout on the sidewalk turns in alarm.",
+      "start": 303.53,
+      "end": 311.71
+    },
+    {
+      "id": 53,
+      "anchor": "You don't even think",
+      "motion": "zoom-in",
+      "frozen": true,
+      "prompt": "The crosswalk frozen: the car's bumper is inches from the little girl, the red ball hangs in mid-air. Sprout, in full color, is already running toward her.",
+      "start": 311.71,
+      "end": 314.17
+    },
+    {
+      "id": 54,
+      "anchor": "Eight seconds",
+      "motion": "pan-right",
+      "frozen": true,
+      "prompt": "In the frozen street, Sprout carefully carries the frozen little girl in her yellow dress out of the road toward the safe sidewalk.",
+      "start": 314.17,
+      "end": 320.47
+    },
+    {
+      "id": 55,
+      "anchor": "The car screeches past",
+      "motion": "pan-left",
+      "prompt": "Full color: the car screeches past an empty crosswalk with motion lines and tire smoke; the little girl stands safe on the sidewalk next to Sprout.",
+      "start": 320.47,
+      "end": 323.15
+    },
+    {
+      "id": 56,
+      "anchor": "And this time, the whole street saw",
+      "motion": "zoom-out",
+      "prompt": "A crowd on the sidewalk reacting to Sprout: some people cheering, some crying with relief, and some staring at him in fear.",
+      "start": 323.15,
+      "end": 336.46
+    },
+    {
+      "id": 57,
+      "anchor": "So now you have to decide",
+      "motion": "zoom-out",
+      "prompt": "Sprout sitting alone on a rooftop at dusk, overlooking the city lights, thoughtful and lonely.",
+      "start": 336.46,
+      "end": 338.92
+    },
+    {
+      "id": 58,
+      "anchor": "Every time you use this power",
+      "motion": "zoom-in-slow",
+      "prompt": "A giant balance scale: on one pan, one small glowing heart; on the other, a frozen blue-grey globe full of tiny people. Sprout stands between them, torn.",
+      "start": 338.92,
+      "end": 346.54
+    },
+    {
+      "id": 59,
+      "anchor": "Do you take the deal",
+      "motion": "zoom-in-slow",
+      "prompt": "Sprout standing before two doors: on the left, a sleek dark government door with the grey-suited man waiting; on the right, a plain cozy home door. Sprout hesitates.",
+      "start": 346.54,
+      "end": 354.95
+    },
+    {
+      "id": 60,
+      "anchor": "You make your choice on live television",
+      "motion": "zoom-out",
+      "prompt": "A TV studio with bright lights, cameras and a red ON AIR lamp glowing, crew members waiting.",
+      "start": 354.95,
+      "end": 357.27
+    },
+    {
+      "id": 61,
+      "anchor": "You walk into a studio",
+      "motion": "zoom-in",
+      "prompt": "Sprout standing in the TV studio under the spotlight, looking straight into the big studio camera, determined.",
+      "start": 357.27,
+      "end": 365.52
+    },
+    {
+      "id": 62,
+      "anchor": "The entire human race is frozen",
+      "motion": "zoom-out",
+      "frozen": true,
+      "prompt": "Montage of frozen people around the world all watching screens that show Sprout's face: a family in a living room, people in Times Square, workers in an office.",
+      "start": 365.52,
+      "end": 373.9
+    },
+    {
+      "id": 63,
+      "anchor": "And you say the only thing",
+      "motion": "zoom-in",
+      "prompt": "Emotional close-up of Sprout facing the camera, sincere and apologetic, sprout drooping gently.",
+      "start": 373.9,
+      "end": 382.89
+    },
+    {
+      "id": 64,
+      "anchor": "Then you snap your fingers",
+      "motion": "zoom-out",
+      "prompt": "The world unfreezing: color floods back into a city street, a wave of color sweeping across, people coming back to life and turning to look at a TV screen showing Sprout.",
+      "start": 382.89,
+      "end": 389.87
+    },
+    {
+      "id": 65,
+      "anchor": "So… would you have used it",
+      "motion": "zoom-in-slow",
+      "prompt": "Sprout facing the viewer, head tilted, playful questioning expression, hand on chin, plain bright background.",
+      "start": 389.87,
+      "end": 401.44
+    },
+    {
+      "id": 66,
+      "anchor": "Tell me in the comments",
+      "motion": "zoom-in",
+      "prompt": "Sprout pointing at the viewer with a confident wink, sprout blooming with a small yellow flower, plain bright background with space on the side.",
+      "start": 401.44,
+      "end": 409.36
+    }
+  ]
+}
