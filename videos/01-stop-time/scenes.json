@@ -9,7 +9,9 @@
       "motion": "zoom-in",
       "prompt": "Close-up of Sprout on a busy city sidewalk, smug smirk, one eyebrow raised, snapping his fingers toward the viewer. Sprout's sprout stands tall and perky.",
       "start": 0.0,
-      "end": 3.36
+      "end": 3.36,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Close-up of Sprout on a busy city sidewalk, smug smirk, one eyebrow raised, snapping his fingers toward the viewer. Sprout's sprout stands tall and perky.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 2,
@@ -18,7 +20,10 @@
       "frozen": true,
       "prompt": "Inside a cozy café. A waiter is frozen mid-pour; the stream of coffee hangs in the air like a ribbon of glass between the pot and the cup. Sprout leans in close, staring at the frozen coffee in amazement.",
       "start": 3.36,
-      "end": 7.8
+      "end": 7.8,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nTime is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused. Sprout alone stays in full bright color.\n\nScene: Inside a cozy café. A waiter is frozen mid-pour; the stream of coffee hangs in the air like a ribbon of glass between the pot and the cup. Sprout leans in close, staring at the frozen coffee in amazement.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "image_source": "style-test/cafe-2.png"
     },
     {
       "id": 3,
@@ -27,7 +32,9 @@
       "frozen": true,
       "prompt": "City street outside a café. A pigeon is frozen in mid-flap in the air at head height. A man in a suit who was cutting in line is frozen with one foot raised. Sprout gently pokes the floating pigeon with one finger, grinning.",
       "start": 7.8,
-      "end": 15.85
+      "end": 15.85,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nTime is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused. Sprout alone stays in full bright color.\n\nScene: City street outside a café. A pigeon is frozen in mid-flap in the air at head height. A man in a suit who was cutting in line is frozen with one foot raised. Sprout gently pokes the floating pigeon with one finger, grinning.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 4,
@@ -36,7 +43,9 @@
       "frozen": true,
       "prompt": "Wide shot of a busy city intersection where every person and car is frozen mid-motion. Sprout stands in the middle of the road with arms spread wide, triumphant and delighted.",
       "start": 15.85,
-      "end": 19.49
+      "end": 19.49,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nTime is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused. Sprout alone stays in full bright color.\n\nScene: Wide shot of a busy city intersection where every person and car is frozen mid-motion. Sprout stands in the middle of the road with arms spread wide, triumphant and delighted.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 5,
@@ -45,7 +54,9 @@
       "frozen": true,
       "prompt": "The same frozen intersection, but darker and ominous, with a heavy vignette. Sprout glances back over his shoulder, uneasy, his sprout starting to droop.",
       "start": 19.49,
-      "end": 21.75
+      "end": 21.75,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nTime is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused. Sprout alone stays in full bright color.\n\nScene: The same frozen intersection, but darker and ominous, with a heavy vignette. Sprout glances back over his shoulder, uneasy, his sprout starting to droop.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 6,
@@ -54,7 +65,9 @@
       "frozen": true,
       "prompt": "Extreme close-up of a frozen crowd of ordinary people's faces, perfectly still, but their eyes have shifted sideways, all looking at the same spot. Creepy and tense.",
       "start": 21.75,
-      "end": 31.58
+      "end": 31.58,
+      "sprout": false,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is a character sheet that provides the art style only. Sprout does not appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nTime is frozen in this scene: everything is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused.\n\nScene: Extreme close-up of a frozen crowd of ordinary people's faces, perfectly still, but their eyes have shifted sideways, all looking at the same spot. Creepy and tense.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 7,
@@ -63,7 +76,9 @@
       "frozen": true,
       "prompt": "Sprout walks along a sidewalk past a long row of frozen pedestrians. Every frozen person's eyes are turned toward him, following him. Sprout looks nervous, sweat drop, sprout wilting.",
       "start": 31.58,
-      "end": 37.25
+      "end": 37.25,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nTime is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused. Sprout alone stays in full bright color.\n\nScene: Sprout walks along a sidewalk past a long row of frozen pedestrians. Every frozen person's eyes are turned toward him, following him. Sprout looks nervous, sweat drop, sprout wilting.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 8,
@@ -71,7 +86,9 @@
       "motion": "pan-right",
       "prompt": "Rainy grey morning. Sprout sprints along the sidewalk toward a city bus whose doors are closing, backpack bouncing, panicked expression, splashing through puddles.",
       "start": 37.25,
-      "end": 45.88
+      "end": 45.88,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Rainy grey morning. Sprout sprints along the sidewalk toward a city bus whose doors are closing, backpack bouncing, panicked expression, splashing through puddles.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 9,
@@ -80,7 +97,9 @@
       "frozen": true,
       "prompt": "The same rainy bus stop, now frozen: thousands of raindrops hang motionless in the air like beads, the bus doors are stopped half-closed. Sprout stands still, wide-eyed, a raindrop hanging an inch from his face.",
       "start": 45.88,
-      "end": 47.54
+      "end": 47.54,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nTime is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused. Sprout alone stays in full bright color.\n\nScene: The same rainy bus stop, now frozen: thousands of raindrops hang motionless in the air like beads, the bus doors are stopped half-closed. Sprout stands still, wide-eyed, a raindrop hanging an inch from his face.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 10,
@@ -89,7 +108,9 @@
       "frozen": true,
       "prompt": "Very wide shot of a completely frozen city: still traffic, birds frozen in the sky, frozen raindrops everywhere. Tiny Sprout stands alone in the middle of the empty-feeling street, listening to the silence.",
       "start": 47.54,
-      "end": 56.36
+      "end": 56.36,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nTime is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused. Sprout alone stays in full bright color.\n\nScene: Very wide shot of a completely frozen city: still traffic, birds frozen in the sky, frozen raindrops everywhere. Tiny Sprout stands alone in the middle of the empty-feeling street, listening to the silence.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 11,
@@ -97,7 +118,9 @@
       "motion": "zoom-in",
       "prompt": "Inside a city bus, normal full colors. Sprout sits on a seat by the window and snaps his fingers, looking pleased with himself.",
       "start": 56.36,
-      "end": 62.62
+      "end": 62.62,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Inside a city bus, normal full colors. Sprout sits on a seat by the window and snaps his fingers, looking pleased with himself.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 12,
@@ -105,7 +128,9 @@
       "motion": "zoom-in",
       "prompt": "View of the bus driver, a middle-aged woman, flinching so hard she nearly drops her coffee cup. In the rear-view mirror, her eyes stare straight at Sprout sitting in the back.",
       "start": 62.62,
-      "end": 67.52
+      "end": 67.52,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: View of the bus driver, a middle-aged woman, flinching so hard she nearly drops her coffee cup. In the rear-view mirror, her eyes stare straight at Sprout sitting in the back.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 13,
@@ -113,7 +138,9 @@
       "motion": "pan-left",
       "prompt": "On the bus, a woman clutches her handbag tightly and slides away from Sprout along the seat, looking frightened. Sprout looks confused.",
       "start": 67.52,
-      "end": 72.16
+      "end": 72.16,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: On the bus, a woman clutches her handbag tightly and slides away from Sprout along the seat, looking frightened. Sprout looks confused.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 14,
@@ -121,7 +148,9 @@
       "motion": "zoom-in-slow",
       "prompt": "Sprout on the bus shrugging with both palms up, a relaxed, oblivious smile.",
       "start": 72.16,
-      "end": 75.35
+      "end": 75.35,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout on the bus shrugging with both palms up, a relaxed, oblivious smile.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 15,
@@ -129,7 +158,9 @@
       "motion": "zoom-in-slow",
       "prompt": "Sprout's messy bedroom at night. Sprout sits at his desk scribbling notes in a notebook under a desk lamp, crumpled papers everywhere, a lightbulb moment on his face.",
       "start": 75.35,
-      "end": 82.83
+      "end": 82.83,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout's messy bedroom at night. Sprout sits at his desk scribbling notes in a notebook under a desk lamp, crumpled papers everywhere, a lightbulb moment on his face.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 16,
@@ -138,7 +169,9 @@
       "frozen": true,
       "prompt": "Sprout in a frozen kitchen lets go of a red apple, which hangs perfectly still in mid-air in front of him. He studies it with curiosity.",
       "start": 82.83,
-      "end": 91.82
+      "end": 91.82,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nTime is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused. Sprout alone stays in full bright color.\n\nScene: Sprout in a frozen kitchen lets go of a red apple, which hangs perfectly still in mid-air in front of him. He studies it with curiosity.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 17,
@@ -146,7 +179,9 @@
       "motion": "zoom-in",
       "prompt": "Close-up of Sprout rubbing his hands together with a mischievous grin, scheming.",
       "start": 91.82,
-      "end": 93.58
+      "end": 93.58,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Close-up of Sprout rubbing his hands together with a mischievous grin, scheming.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 18,
@@ -154,7 +189,9 @@
       "motion": "zoom-out",
       "prompt": "Sprout sleeping peacefully in a cozy bed, drooling slightly, cozy warm colors. Through the window, the city outside is frozen in cold blue-grey with a bird stuck mid-air.",
       "start": 93.58,
-      "end": 98.63
+      "end": 98.63,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout sleeping peacefully in a cozy bed, drooling slightly, cozy warm colors. Through the window, the city outside is frozen in cold blue-grey with a bird stuck mid-air.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 19,
@@ -163,7 +200,9 @@
       "frozen": true,
       "prompt": "Exam hall with rows of desks. All students and the teacher are frozen. Sprout leans back in his chair casually finishing his exam paper, relaxed and smug.",
       "start": 98.63,
-      "end": 101.75
+      "end": 101.75,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nTime is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused. Sprout alone stays in full bright color.\n\nScene: Exam hall with rows of desks. All students and the teacher are frozen. Sprout leans back in his chair casually finishing his exam paper, relaxed and smug.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 20,
@@ -172,7 +211,9 @@
       "frozen": true,
       "prompt": "Fast-food restaurant. A frozen customer sits with a tray of food. Sprout plucks three french fries from the stranger's tray, munching, cheeky expression.",
       "start": 101.75,
-      "end": 109.25
+      "end": 109.25,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nTime is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused. Sprout alone stays in full bright color.\n\nScene: Fast-food restaurant. A frozen customer sits with a tray of food. Sprout plucks three french fries from the stranger's tray, munching, cheeky expression.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 21,
@@ -182,7 +223,10 @@
       "friend": true,
       "prompt": "Classroom. Milo is frozen mid-sit, bent knees, just about to sit down. Sprout, grinning, slides Milo's chair one foot to the left.",
       "start": 109.25,
-      "end": 117.47
+      "end": 117.47,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nSecond character, Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nTime is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused. Sprout alone stays in full bright color.\n\nScene: Classroom. Milo is frozen mid-sit, bent knees, just about to sit down. Sprout, grinning, slides Milo's chair one foot to the left.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "image_source": "style-test/prank-2.png"
     },
     {
       "id": 22,
@@ -191,7 +235,9 @@
       "friend": true,
       "prompt": "Classroom in full color. Milo has fallen flat on the floor next to his chair, rubbing his elbow. Sprout is laughing hard in the background.",
       "start": 117.47,
-      "end": 119.25
+      "end": 119.25,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nSecond character, Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Classroom in full color. Milo has fallen flat on the floor next to his chair, rubbing his elbow. Sprout is laughing hard in the background.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 23,
@@ -199,7 +245,9 @@
       "motion": "zoom-in-slow",
       "prompt": "Sprout walking down a city sidewalk. Several passersby turn to stare at him with unsettled expressions. Sprout notices and looks puzzled.",
       "start": 119.25,
-      "end": 121.29
+      "end": 121.29,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout walking down a city sidewalk. Several passersby turn to stare at him with unsettled expressions. Sprout notices and looks puzzled.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 24,
@@ -207,7 +255,9 @@
       "motion": "pan-right",
       "prompt": "Café counter. A young barista hands Sprout a coffee cup while avoiding eye contact, looking scared and tense. Sprout looks confused.",
       "start": 121.29,
-      "end": 126.38
+      "end": 126.38,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Café counter. A young barista hands Sprout a coffee cup while avoiding eye contact, looking scared and tense. Sprout looks confused.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 25,
@@ -215,7 +265,9 @@
       "motion": "zoom-in",
       "prompt": "Sunny park. A small child points at Sprout and screams, while his mother grabs his hand and pulls him away fast. Sprout stands awkwardly holding an ice cream.",
       "start": 126.38,
-      "end": 132.0
+      "end": 132.0,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sunny park. A small child points at Sprout and screams, while his mother grabs his hand and pulls him away fast. Sprout stands awkwardly holding an ice cream.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 26,
@@ -224,7 +276,9 @@
       "friend": true,
       "prompt": "Hallway. Milo rubs his sore elbow and looks at Sprout with a serious, unsettled expression.",
       "start": 132.0,
-      "end": 136.72
+      "end": 136.72,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nSecond character, Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Hallway. Milo rubs his sore elbow and looks at Sprout with a serious, unsettled expression.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 27,
@@ -233,7 +287,9 @@
       "friend": true,
       "prompt": "Dramatic close-up of Milo's face, dead serious, eyes locked on the viewer.",
       "start": 136.72,
-      "end": 140.19
+      "end": 140.19,
+      "sprout": false,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is a character sheet that provides the art style only. Sprout does not appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nSecond character, Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Dramatic close-up of Milo's face, dead serious, eyes locked on the viewer.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 28,
@@ -242,7 +298,9 @@
       "friend": true,
       "prompt": "Sprout's laugh freezing on his face as he realizes Milo isn't joking. Milo stands stone-faced beside him.",
       "start": 140.19,
-      "end": 145.29
+      "end": 145.29,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nSecond character, Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout's laugh freezing on his face as he realizes Milo isn't joking. Milo stands stone-faced beside him.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 29,
@@ -251,7 +309,9 @@
       "friend": true,
       "prompt": "Night, on the front steps of a house under a dim porch light. Milo talks quietly with his head down, Sprout listening intently beside him.",
       "start": 145.29,
-      "end": 154.97
+      "end": 154.97,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nSecond character, Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Night, on the front steps of a house under a dim porch light. Milo talks quietly with his head down, Sprout listening intently beside him.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 30,
@@ -261,7 +321,9 @@
       "friend": true,
       "prompt": "Flashback: the frozen classroom. Milo is frozen mid-step, but his eyes strain sideways to watch Sprout wandering around the room laughing, carefree.",
       "start": 154.97,
-      "end": 166.34
+      "end": 166.34,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nSecond character, Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nTime is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused. Sprout alone stays in full bright color.\n\nScene: Flashback: the frozen classroom. Milo is frozen mid-step, but his eyes strain sideways to watch Sprout wandering around the room laughing, carefree.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 31,
@@ -270,7 +332,9 @@
       "friend": true,
       "prompt": "Symbolic image: Milo trapped motionless inside a giant block of clear ice in darkness, only his wide frightened eyes showing emotion.",
       "start": 166.34,
-      "end": 171.98
+      "end": 171.98,
+      "sprout": false,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is a character sheet that provides the art style only. Sprout does not appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nSecond character, Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Symbolic image: Milo trapped motionless inside a giant block of clear ice in darkness, only his wide frightened eyes showing emotion.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 32,
@@ -278,7 +342,9 @@
       "motion": "zoom-in",
       "prompt": "Close-up of Sprout, horrified realization, math symbols and numbers swirling around his head, his sprout wilting badly.",
       "start": 171.98,
-      "end": 174.0
+      "end": 174.0,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Close-up of Sprout, horrified realization, math symbols and numbers swirling around his head, his sprout wilting badly.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 33,
@@ -287,7 +353,9 @@
       "frozen": true,
       "prompt": "Planet Earth seen from space, frozen in cold blue-grey with a faint icy glow, tiny frozen cities visible on its surface.",
       "start": 174.0,
-      "end": 181.3
+      "end": 181.3,
+      "sprout": false,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is a character sheet that provides the art style only. Sprout does not appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nTime is frozen in this scene: everything is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused.\n\nScene: Planet Earth seen from space, frozen in cold blue-grey with a faint icy glow, tiny frozen cities visible on its surface.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 34,
@@ -296,7 +364,9 @@
       "frozen": true,
       "prompt": "Split composition: on the left, Sprout asleep in his warm bed; on the right, a vast crowd of thousands of people standing frozen in the streets, eyes wide open and afraid.",
       "start": 181.3,
-      "end": 191.22
+      "end": 191.22,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nTime is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused. Sprout alone stays in full bright color.\n\nScene: Split composition: on the left, Sprout asleep in his warm bed; on the right, a vast crowd of thousands of people standing frozen in the streets, eyes wide open and afraid.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 35,
@@ -305,7 +375,9 @@
       "frozen": true,
       "prompt": "Three-panel composition side by side: a surgeon frozen mid-operation in a hospital room; a pilot frozen in a cockpit during landing; a man frozen on one knee holding out a ring mid-proposal.",
       "start": 191.22,
-      "end": 198.39
+      "end": 198.39,
+      "sprout": false,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is a character sheet that provides the art style only. Sprout does not appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nTime is frozen in this scene: everything is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused.\n\nScene: Three-panel composition side by side: a surgeon frozen mid-operation in a hospital room; a pilot frozen in a cockpit during landing; a man frozen on one knee holding out a ring mid-proposal.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 36,
@@ -313,7 +385,9 @@
       "motion": "zoom-in-slow",
       "prompt": "Sprout in his bedroom staring at a wall covered in chalk tally marks, many rows of them, his face pale with guilt.",
       "start": 198.39,
-      "end": 205.8
+      "end": 205.8,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout in his bedroom staring at a wall covered in chalk tally marks, many rows of them, his face pale with guilt.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 37,
@@ -322,7 +396,9 @@
       "frozen": true,
       "prompt": "Split composition: on the left, a happy memory of Sprout laughing while stealing fries; on the right, close-ups of frozen people's terrified eyes.",
       "start": 205.8,
-      "end": 215.31
+      "end": 215.31,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nTime is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused. Sprout alone stays in full bright color.\n\nScene: Split composition: on the left, a happy memory of Sprout laughing while stealing fries; on the right, close-ups of frozen people's terrified eyes.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 38,
@@ -330,7 +406,9 @@
       "motion": "pan-right",
       "prompt": "Science lab with scientists staring at monitors and clocks that all show perfectly normal readings, scratching their heads.",
       "start": 215.31,
-      "end": 226.63
+      "end": 226.63,
+      "sprout": false,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is a character sheet that provides the art style only. Sprout does not appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: Science lab with scientists staring at monitors and clocks that all show perfectly normal readings, scratching their heads.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 39,
@@ -338,7 +416,9 @@
       "motion": "zoom-out",
       "prompt": "A huge crowd of diverse people all tapping their temples, each with a small glowing memory bubble above their head showing a frozen street.",
       "start": 226.63,
-      "end": 230.01
+      "end": 230.01,
+      "sprout": false,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is a character sheet that provides the art style only. Sprout does not appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: A huge crowd of diverse people all tapping their temples, each with a small glowing memory bubble above their head showing a frozen street.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 40,
@@ -346,7 +426,9 @@
       "motion": "zoom-in",
       "prompt": "Sprout in bed at night under the covers, face lit by his glowing phone, eyes wide, notifications bursting out of the screen like fireworks.",
       "start": 230.01,
-      "end": 236.57
+      "end": 236.57,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout in bed at night under the covers, face lit by his glowing phone, eyes wide, notifications bursting out of the screen like fireworks.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 41,
@@ -354,7 +436,9 @@
       "motion": "zoom-out",
       "prompt": "Collage of many people in different places staring at their phones in shock: a woman in a towel after a shower, a man on a train, a teenager in a bedroom.",
       "start": 236.57,
-      "end": 243.53
+      "end": 243.53,
+      "sprout": false,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is a character sheet that provides the art style only. Sprout does not appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: Collage of many people in different places staring at their phones in shock: a woman in a towel after a shower, a man on a train, a teenager in a bedroom.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 42,
@@ -362,7 +446,9 @@
       "motion": "pan-left",
       "prompt": "TV news studio: a nervous scientist in a lab coat being interviewed by a news anchor, shrugging helplessly, a big screen behind them showing a frozen city.",
       "start": 243.53,
-      "end": 251.12
+      "end": 251.12,
+      "sprout": false,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is a character sheet that provides the art style only. Sprout does not appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: TV news studio: a nervous scientist in a lab coat being interviewed by a news anchor, shrugging helplessly, a big screen behind them showing a frozen city.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 43,
@@ -370,7 +456,9 @@
       "motion": "zoom-in",
       "prompt": "Investigator's wall covered in photos, maps and red string connecting pins, all converging on one neighborhood.",
       "start": 251.12,
-      "end": 253.72
+      "end": 253.72,
+      "sprout": false,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is a character sheet that provides the art style only. Sprout does not appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: Investigator's wall covered in photos, maps and red string connecting pins, all converging on one neighborhood.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 44,
@@ -378,7 +466,9 @@
       "motion": "pan-right",
       "prompt": "Police station: a line of witnesses describing someone to a police sketch artist, gesturing about a round head and something growing on top.",
       "start": 253.72,
-      "end": 262.89
+      "end": 262.89,
+      "sprout": false,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is a character sheet that provides the art style only. Sprout does not appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: Police station: a line of witnesses describing someone to a police sketch artist, gesturing about a round head and something growing on top.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 45,
@@ -386,7 +476,9 @@
       "motion": "zoom-in",
       "prompt": "A pencil police sketch on paper of a round-headed person with a little sprout on the head, slightly wrong, with a comically oversized nose. Pinned to a board.",
       "start": 262.89,
-      "end": 268.56
+      "end": 268.56,
+      "sprout": false,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is a character sheet that provides the art style only. Sprout does not appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: A pencil police sketch on paper of a round-headed person with a little sprout on the head, slightly wrong, with a comically oversized nose. Pinned to a board.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 46,
@@ -394,7 +486,9 @@
       "motion": "zoom-in",
       "prompt": "Sprout in his living room staring at the TV, which shows the police sketch of him. Sprout is frozen in horror, sprout wilted.",
       "start": 268.56,
-      "end": 269.72
+      "end": 269.72,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout in his living room staring at the TV, which shows the police sketch of him. Sprout is frozen in horror, sprout wilted.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 47,
@@ -402,7 +496,9 @@
       "motion": "zoom-in-slow",
       "prompt": "Sprout with his teal hood pulled up over his head, peeking nervously through a gap in closed curtains in a dark apartment.",
       "start": 269.72,
-      "end": 275.93
+      "end": 275.93,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout with his teal hood pulled up over his head, peeking nervously through a gap in closed curtains in a dark apartment.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 48,
@@ -410,7 +506,9 @@
       "motion": "zoom-out",
       "prompt": "Dramatic split: on the left, an angry crowd with flashlights searching the streets at night; on the right, a calm man in a grey suit standing under a streetlight.",
       "start": 275.93,
-      "end": 278.33
+      "end": 278.33,
+      "sprout": false,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is a character sheet that provides the art style only. Sprout does not appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: Dramatic split: on the left, an angry crowd with flashlights searching the streets at night; on the right, a calm man in a grey suit standing under a streetlight.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 49,
@@ -418,7 +516,9 @@
       "motion": "pan-right",
       "prompt": "Night street: an angry mob with flashlights and pitchfork-like silhouettes searching between buildings, menacing shadows.",
       "start": 278.33,
-      "end": 286.86
+      "end": 286.86,
+      "sprout": false,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is a character sheet that provides the art style only. Sprout does not appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: Night street: an angry mob with flashlights and pitchfork-like silhouettes searching between buildings, menacing shadows.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 50,
@@ -426,7 +526,9 @@
       "motion": "zoom-in",
       "prompt": "Sprout's apartment doorway. A tall calm man in a sharp grey suit stands outside, holding out a business card. Sprout peeks through the half-open door, suspicious.",
       "start": 286.86,
-      "end": 301.63
+      "end": 301.63,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout's apartment doorway. A tall calm man in a sharp grey suit stands outside, holding out a business card. Sprout peeks through the half-open door, suspicious.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 51,
@@ -434,7 +536,9 @@
       "motion": "zoom-in-slow",
       "prompt": "Sprout slowly closing his door, deep in thought, the man's business card in his hand.",
       "start": 301.63,
-      "end": 303.53
+      "end": 303.53,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout slowly closing his door, deep in thought, the man's business card in his hand.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 52,
@@ -442,7 +546,9 @@
       "motion": "pan-left",
       "prompt": "Sunny city crosswalk. A speeding car runs a red light, heading straight for a little girl in a yellow dress chasing a red ball into the road. Sprout on the sidewalk turns in alarm.",
       "start": 303.53,
-      "end": 311.71
+      "end": 311.71,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sunny city crosswalk. A speeding car runs a red light, heading straight for a little girl in a yellow dress chasing a red ball into the road. Sprout on the sidewalk turns in alarm.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 53,
@@ -451,7 +557,10 @@
       "frozen": true,
       "prompt": "The crosswalk frozen: the car's bumper is inches from the little girl, the red ball hangs in mid-air. Sprout, in full color, is already running toward her.",
       "start": 311.71,
-      "end": 314.17
+      "end": 314.17,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nTime is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused. Sprout alone stays in full bright color.\n\nScene: The crosswalk frozen: the car's bumper is inches from the little girl, the red ball hangs in mid-air. Sprout, in full color, is already running toward her.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "image_source": "style-test/car-2.png"
     },
     {
       "id": 54,
@@ -460,7 +569,9 @@
       "frozen": true,
       "prompt": "In the frozen street, Sprout carefully carries the frozen little girl in her yellow dress out of the road toward the safe sidewalk.",
       "start": 314.17,
-      "end": 320.47
+      "end": 320.47,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nTime is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused. Sprout alone stays in full bright color.\n\nScene: In the frozen street, Sprout carefully carries the frozen little girl in her yellow dress out of the road toward the safe sidewalk.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 55,
@@ -468,7 +579,9 @@
       "motion": "pan-left",
       "prompt": "Full color: the car screeches past an empty crosswalk with motion lines and tire smoke; the little girl stands safe on the sidewalk next to Sprout.",
       "start": 320.47,
-      "end": 323.15
+      "end": 323.15,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Full color: the car screeches past an empty crosswalk with motion lines and tire smoke; the little girl stands safe on the sidewalk next to Sprout.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 56,
@@ -476,7 +589,9 @@
       "motion": "zoom-out",
       "prompt": "A crowd on the sidewalk reacting to Sprout: some people cheering, some crying with relief, and some staring at him in fear.",
       "start": 323.15,
-      "end": 336.46
+      "end": 336.46,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: A crowd on the sidewalk reacting to Sprout: some people cheering, some crying with relief, and some staring at him in fear.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 57,
@@ -484,7 +599,9 @@
       "motion": "zoom-out",
       "prompt": "Sprout sitting alone on a rooftop at dusk, overlooking the city lights, thoughtful and lonely.",
       "start": 336.46,
-      "end": 338.92
+      "end": 338.92,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout sitting alone on a rooftop at dusk, overlooking the city lights, thoughtful and lonely.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 58,
@@ -492,7 +609,9 @@
       "motion": "zoom-in-slow",
       "prompt": "A giant balance scale: on one pan, one small glowing heart; on the other, a frozen blue-grey globe full of tiny people. Sprout stands between them, torn.",
       "start": 338.92,
-      "end": 346.54
+      "end": 346.54,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: A giant balance scale: on one pan, one small glowing heart; on the other, a frozen blue-grey globe full of tiny people. Sprout stands between them, torn.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 59,
@@ -500,7 +619,9 @@
       "motion": "zoom-in-slow",
       "prompt": "Sprout standing before two doors: on the left, a sleek dark government door with the grey-suited man waiting; on the right, a plain cozy home door. Sprout hesitates.",
       "start": 346.54,
-      "end": 354.95
+      "end": 354.95,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout standing before two doors: on the left, a sleek dark government door with the grey-suited man waiting; on the right, a plain cozy home door. Sprout hesitates.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 60,
@@ -508,7 +629,9 @@
       "motion": "zoom-out",
       "prompt": "A TV studio with bright lights, cameras and a red ON AIR lamp glowing, crew members waiting.",
       "start": 354.95,
-      "end": 357.27
+      "end": 357.27,
+      "sprout": false,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is a character sheet that provides the art style only. Sprout does not appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: A TV studio with bright lights, cameras and a red ON AIR lamp glowing, crew members waiting.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 61,
@@ -516,7 +639,9 @@
       "motion": "zoom-in",
       "prompt": "Sprout standing in the TV studio under the spotlight, looking straight into the big studio camera, determined.",
       "start": 357.27,
-      "end": 365.52
+      "end": 365.52,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout standing in the TV studio under the spotlight, looking straight into the big studio camera, determined.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 62,
@@ -525,7 +650,9 @@
       "frozen": true,
       "prompt": "Montage of frozen people around the world all watching screens that show Sprout's face: a family in a living room, people in Times Square, workers in an office.",
       "start": 365.52,
-      "end": 373.9
+      "end": 373.9,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nTime is frozen in this scene: everything except Sprout is desaturated into cold blue-grey tones with a faint icy tint, as if the world is paused. Sprout alone stays in full bright color.\n\nScene: Montage of frozen people around the world all watching screens that show Sprout's face: a family in a living room, people in Times Square, workers in an office.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 63,
@@ -533,7 +660,9 @@
       "motion": "zoom-in",
       "prompt": "Emotional close-up of Sprout facing the camera, sincere and apologetic, sprout drooping gently.",
       "start": 373.9,
-      "end": 382.89
+      "end": 382.89,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Emotional close-up of Sprout facing the camera, sincere and apologetic, sprout drooping gently.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 64,
@@ -541,7 +670,9 @@
       "motion": "zoom-out",
       "prompt": "The world unfreezing: color floods back into a city street, a wave of color sweeping across, people coming back to life and turning to look at a TV screen showing Sprout.",
       "start": 382.89,
-      "end": 389.87
+      "end": 389.87,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: The world unfreezing: color floods back into a city street, a wave of color sweeping across, people coming back to life and turning to look at a TV screen showing Sprout.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 65,
@@ -549,7 +680,9 @@
       "motion": "zoom-in-slow",
       "prompt": "Sprout facing the viewer, head tilted, playful questioning expression, hand on chin, plain bright background.",
       "start": 389.87,
-      "end": 401.44
+      "end": 401.44,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout facing the viewer, head tilted, playful questioning expression, hand on chin, plain bright background.\n\nConstraints: no text, no letters, no logos, no watermark."
     },
     {
       "id": 66,
@@ -557,7 +690,9 @@
       "motion": "zoom-in",
       "prompt": "Sprout pointing at the viewer with a confident wink, sprout blooming with a small yellow flower, plain bright background with space on the side.",
       "start": 401.44,
-      "end": 409.36
+      "end": 409.36,
+      "sprout": true,
+      "full_prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout pointing at the viewer with a confident wink, sprout blooming with a small yellow flower, plain bright background with space on the side.\n\nConstraints: no text, no letters, no logos, no watermark."
     }
   ]
 }
