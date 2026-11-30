@@ -44,3 +44,11 @@ what if you could stop time, stop time, what if, time stop, freeze time, what if
 - **Thumbnail:** `videos/01-stop-time/thumbnail.png` (use YouTube's "Test & Compare" to try all three versions).
 - **End screen (last 20 s):** add a "Subscribe" element and a "Best for viewer" video element.
 - **Best time to publish:** a weekday afternoon in your main audience's time zone; then reply to as many comments as you can during the first 2 hours.
+
+## Published (via vidIQ)
+| What | Link | Goes public |
+|---|---|---|
+| Main video | https://www.youtube.com/watch?v=RLhXDamVx6Y | Live since Nov 30, 2026 |
+| Short: Hook | https://www.youtube.com/watch?v=uujxXqn8Mbo | Dec 1, 2026, 5 PM ET (scheduled) |
+| Short: Twist | https://www.youtube.com/watch?v=3A4tiSbBIrk | Dec 2, 2026, 5 PM ET (scheduled) |
+| Short: Rescue | (uploads Dec 1 after vidIQ's daily limit resets) | Dec 3, 2026, 5 PM ET |
