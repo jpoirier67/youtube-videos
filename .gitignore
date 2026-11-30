@@ -9,3 +9,6 @@ out
 # WhisperX Python environment (rebuilt by the environment setup script)
 .venv-whisperx
 __pycache__
+
+# Transcription logs
+*.log
