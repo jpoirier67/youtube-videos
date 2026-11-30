@@ -11,3 +11,6 @@
 - Clean + join voiceover takes (removes ElevenLabs 50 Hz hum/hiss, normalizes to -14 LUFS, keeps timing exact):
   `scripts/clean_voiceover.sh public/voiceover.mp3 take1.mp3 take2.mp3`
 - ElevenLabs speech prompts max 5,000 characters: split long scripts at a section break.
+- Shorts (9:16) are compositions `Short-*` in `src/Root.tsx`. Remotion drops audio when a Short starts deep into the voiceover,
+  so after rendering always run: `scripts/mux_short_audio.sh out/<full>.mp4 out/<Short>.mp4 <start-seconds>`.
+- Branding: `branding/` (profile picture, banner, channel-setup.md). Banner text is the `Banner` still in `src/branding/Banner.tsx`.
