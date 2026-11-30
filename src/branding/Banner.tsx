@@ -18,7 +18,10 @@ const textStyle: React.CSSProperties = {
 };
 
 export const Banner: React.FC<BannerProps> = ({ channelName, tagline, schedule }) => {
-  const [first, ...rest] = channelName.split(" ");
+  // "WHAT IF|SPROUT" → two lines split at "|"; otherwise split after the first word.
+  const [first, second] = channelName.includes("|")
+    ? channelName.split("|")
+    : [channelName.split(" ")[0], channelName.split(" ").slice(1).join(" ")];
   return (
     <AbsoluteFill>
       {/* Art scaled 4% from the top edge so Sprout sits a little lower in the safe area */}
@@ -42,8 +45,8 @@ export const Banner: React.FC<BannerProps> = ({ channelName, tagline, schedule }
           textAlign: "center",
         }}
       >
-        <div style={{ ...textStyle, fontSize: 132, color: "#FFD43B" }}>{first}</div>
-        <div style={{ ...textStyle, fontSize: 132 }}>{rest.join(" ")}</div>
+        <div style={{ ...textStyle, fontSize: 116, color: "#FFD43B", whiteSpace: "nowrap" }}>{first}</div>
+        <div style={{ ...textStyle, fontSize: 132, whiteSpace: "nowrap" }}>{second}</div>
       </div>
 
       {/* Tagline and schedule, right of Sprout */}

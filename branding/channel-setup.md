@@ -1,4 +1,4 @@
-# Channel setup: Second Person
+# Channel setup: What If Sprout
 
 Files in this folder:
 - `profile-picture.png`: 800×800, Sprout on yellow (safe for YouTube's circle crop)
@@ -7,8 +7,8 @@ Files in this folder:
 
 ## Step by step (YouTube Studio → Customization)
 1. **Basic info**
-   - **Name:** Second Person
-   - **Handle:** `@SecondPersonStories` (or `@SecondPersonYT` if taken). Check it's free first.
+   - **Name:** What If Sprout
+   - **Handle:** `@WhatIfSprout`
    - **Description:** paste the text below.
 2. **Branding:** upload `profile-picture.png` (Picture) and `banner.png` (Banner image). Skip the video watermark for now.
 3. **Layout:** set *Channel trailer* (for non-subscribers) to video 1 once it's published, and add a *For You* section.
@@ -16,7 +16,7 @@ Files in this folder:
 ## Channel description (paste as-is)
 > What if it happened to YOU?
 >
-> Every week, a new story told directly to you: you get a strange power, the world changes, and you have to live with what happens next. Animated "what if" stories starring Sprout, the guy who always ends up in way over his head.
+> Every week, a new animated "what if" story told directly to you: you get a strange power, the world changes, and you have to live with what happens next. Starring Sprout, the guy who always ends up in way over his head.
 >
 > 🌱 New story every week
 > 💬 Comment your own "what if". The best ones become episodes (with credit!)

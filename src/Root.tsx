@@ -55,8 +55,8 @@ export const RemotionRoot: React.FC = () => {
         width={2560}
         height={1440}
         defaultProps={{
-          channelName: "SECOND PERSON",
-          tagline: "What if… it happened to YOU?",
+          channelName: "WHAT IF|SPROUT",
+          tagline: "Every story happens to YOU",
           schedule: "New story every week",
         }}
       />
