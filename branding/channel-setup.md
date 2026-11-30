@@ -8,7 +8,7 @@ Files in this folder:
 ## Step by step (YouTube Studio → Customization)
 1. **Basic info**
    - **Name:** What If Sprout
-   - **Handle:** `@WhatIfSprout`
+   - **Handle:** `@Whatifsprout67`
    - **Description:** paste the text below.
 2. **Branding:** upload `profile-picture.png` (Picture) and `banner.png` (Banner image). Skip the video watermark for now.
 3. **Layout:** set *Channel trailer* (for non-subscribers) to video 1 once it's published, and add a *For You* section.
