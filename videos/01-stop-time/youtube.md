@@ -61,3 +61,12 @@ what if you could stop time, stop time, what if, time stop, freeze time, what if
 | Short-Math.mp4 | You froze 8 BILLION people… and they remember 😨 #shorts | 41 freezes. 11 hours. Every single person felt it. Full story on the channel. #whatif #stoptime #animation |
 | Short-Manhunt.mp4 | Now the whole world is hunting YOU #shorts | #TheStillness is trending… and the sketch looks like you. Full story on the channel. #whatif #stoptime #animation |
 | Short-LiveTV.mp4 | You froze the whole world… on live TV #shorts | 8 billion people. Frozen. Listening. What would you say? Full story on the channel. #whatif #stoptime #animation |
+
+### Batch 2 on YouTube (5 PM ET)
+| Short | Link | Goes public |
+|---|---|---|
+| Fries | https://www.youtube.com/watch?v=BbAsWNnYz-o | Dec 3 |
+| First Freeze | https://www.youtube.com/watch?v=6fKniWjobx0 | Dec 4 |
+| Math | (uploads Dec 3) | Dec 5 |
+| Manhunt | (uploads Dec 3) | Dec 6 |
+| Live TV | (uploads Dec 3) | Dec 7 |
