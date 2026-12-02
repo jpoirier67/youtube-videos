@@ -51,4 +51,4 @@ what if you could stop time, stop time, what if, time stop, freeze time, what if
 | Main video | https://www.youtube.com/watch?v=RLhXDamVx6Y | Live since Nov 30, 2026 |
 | Short: Hook | https://www.youtube.com/watch?v=uujxXqn8Mbo | Dec 1, 2026, 5 PM ET (scheduled) |
 | Short: Twist | https://www.youtube.com/watch?v=3A4tiSbBIrk | Dec 2, 2026, 5 PM ET (scheduled) |
-| Short: Rescue | (uploads Dec 1 after vidIQ's daily limit resets) | Dec 3, 2026, 5 PM ET |
+| Short: Rescue | https://www.youtube.com/watch?v=umGPFczCayU | Public since Dec 2, 2026 |
