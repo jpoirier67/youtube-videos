@@ -52,3 +52,12 @@ what if you could stop time, stop time, what if, time stop, freeze time, what if
 | Short: Hook | https://www.youtube.com/watch?v=uujxXqn8Mbo | Dec 1, 2026, 5 PM ET (scheduled) |
 | Short: Twist | https://www.youtube.com/watch?v=3A4tiSbBIrk | Dec 2, 2026, 5 PM ET (scheduled) |
 | Short: Rescue | https://www.youtube.com/watch?v=umGPFczCayU | Public since Dec 2, 2026 |
+
+## Shorts, batch 2 (one per day)
+| File | Title | Description |
+|---|---|---|
+| Short-Fries.mp4 | You froze time… just to steal fries 🍟 #shorts | Free fries forever. What could go wrong? Full story on the channel. #whatif #stoptime #animation |
+| Short-FirstFreeze.mp4 | The first time you stopped time… #shorts | It happened by accident. Then the bus driver stared at you. Full story on the channel. #whatif #stoptime #animation |
+| Short-Math.mp4 | You froze 8 BILLION people… and they remember 😨 #shorts | 41 freezes. 11 hours. Every single person felt it. Full story on the channel. #whatif #stoptime #animation |
+| Short-Manhunt.mp4 | Now the whole world is hunting YOU #shorts | #TheStillness is trending… and the sketch looks like you. Full story on the channel. #whatif #stoptime #animation |
+| Short-LiveTV.mp4 | You froze the whole world… on live TV #shorts | 8 billion people. Frozen. Listening. What would you say? Full story on the channel. #whatif #stoptime #animation |
