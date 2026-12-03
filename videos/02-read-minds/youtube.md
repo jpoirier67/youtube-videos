@@ -1,5 +1,8 @@
 # YouTube upload: Video 2
 
+## Published
+- **Video 2:** https://www.youtube.com/watch?v=enF2eZdMoJE (goes public Wed Dec 3, 2026, 5 PM ET)
+
 ## Title (pick one; #1 recommended)
 1. **What If Everyone Could Read Minds… Except You?** (48 characters)
 2. What If Everyone Could Hear Your Thoughts… But You Can't Hear Theirs?

@@ -67,6 +67,6 @@ what if you could stop time, stop time, what if, time stop, freeze time, what if
 |---|---|---|
 | Fries | https://www.youtube.com/watch?v=BbAsWNnYz-o | Dec 3 |
 | First Freeze | https://www.youtube.com/watch?v=6fKniWjobx0 | Dec 4 |
-| Math | (uploads Dec 3) | Dec 5 |
-| Manhunt | (uploads Dec 3) | Dec 6 |
-| Live TV | (uploads Dec 3) | Dec 7 |
+| Math | https://www.youtube.com/watch?v=zRIQ6IYmCG0 | Dec 5 |
+| Manhunt | https://www.youtube.com/watch?v=v2p0DowWuI4 | Dec 6 |
+| Live TV | (uploads Dec 4) | Dec 7 |
