@@ -78,6 +78,27 @@ export const RemotionRoot: React.FC = () => {
           defaultProps={props}
         />
       ))}
+      {/* Shorts from video 2 */}
+      {[
+        { id: "Short2-Hook", start: 0, end: 45.4, hook: "Everyone can hear your thoughts… except you" },
+        { id: "Short2-Bus", start: 45.5, end: 68.4, hook: "The whole bus heard what you thought 😳" },
+        { id: "Short2-Crush", start: 92.0, end: 113.85, hook: "Don't think about your crush. DON'T." },
+        { id: "Short2-ATM", start: 167.7, end: 189.8, hook: "Never think about your PIN…" },
+        { id: "Short2-Lonely", start: 208.5, end: 238.6, hook: "Your best friend heard your secret thought" },
+        { id: "Short2-Peace", start: 346.9, end: 377.4, hook: "One thought stopped a war" },
+      ].map(({ id, ...props }) => (
+        <Composition
+          key={id}
+          id={id}
+          component={Short}
+          fps={30}
+          width={1080}
+          height={1920}
+          durationInFrames={1}
+          calculateMetadata={shortMetadata}
+          defaultProps={{ ...props, video: "read-minds" as const }}
+        />
+      ))}
       <Still
         id="Banner"
         component={Banner}

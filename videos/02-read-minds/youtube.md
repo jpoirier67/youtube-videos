@@ -44,3 +44,13 @@ what if everyone could read minds, what if you could read minds, read minds, min
 - **Thumbnail:** `videos/02-read-minds/thumbnail.jpg` (use "Test & Compare" with the other versions in `thumbs/`).
 - **End screen (last 20 s):** Subscribe element + video 1 ("What If You Could Stop Time… But Everyone Remembers?").
 - **Pinned comment:** post it right after publishing, then reply to comments during the first 2 hours.
+
+## Shorts from video 2 (12 PM ET, one a day)
+| File | Title | Goes public |
+|---|---|---|
+| Short2-Hook.mp4 | Everyone can hear your thoughts… except you 😳 #shorts | Thu Dec 4 |
+| Short2-Crush.mp4 | When your crush can hear your thoughts 💀 #shorts | Fri Dec 5 |
+| Short2-Bus.mp4 | The whole bus heard what you thought 😭 #shorts | Sat Dec 6 |
+| Short2-ATM.mp4 | Never think about your PIN… 😨 #shorts | Sun Dec 7 |
+| Short2-Lonely.mp4 | Your best friend heard your secret thought 🥺 #shorts | Mon Dec 8 |
+| Short2-Peace.mp4 | One thought stopped a war #shorts | Tue Dec 9 |

@@ -9,6 +9,13 @@ import {
 import { Captions } from "./Captions";
 import { fontFamily } from "./font";
 import { StopTimeAudio, StopTimeVisuals } from "./StopTime";
+import { captions as readMindsCaptions, ReadMindsAudio, ReadMindsVisuals } from "../read-minds/ReadMinds";
+
+// Which full video a Short is cut from.
+const SOURCES = {
+  "stop-time": { Visuals: StopTimeVisuals, Audio: StopTimeAudio, captions: undefined },
+  "read-minds": { Visuals: ReadMindsVisuals, Audio: ReadMindsAudio, captions: readMindsCaptions },
+};
 
 export type ShortProps = {
   /** Clip start and end in the full video, in seconds. */
@@ -16,6 +23,8 @@ export type ShortProps = {
   end: number;
   /** Hook text shown at the top for the whole Short. */
   hook: string;
+  /** Source video (defaults to video 1). */
+  video?: keyof typeof SOURCES;
 };
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -74,7 +83,8 @@ const EndCard: React.FC = () => {
 };
 
 /** A 9:16 Short cut from the full video. */
-export const Short: React.FC<ShortProps> = ({ start, hook }) => {
+export const Short: React.FC<ShortProps> = ({ start, hook, video = "stop-time" }) => {
+  const { Visuals, Audio, captions } = SOURCES[video];
   const { fps, durationInFrames } = useVideoConfig();
   const shift = -Math.round(start * fps);
 
@@ -94,7 +104,7 @@ export const Short: React.FC<ShortProps> = ({ start, hook }) => {
           }}
         >
           <Sequence from={shift} layout="none">
-            <StopTimeVisuals />
+            <Visuals />
           </Sequence>
         </div>
       </AbsoluteFill>
@@ -122,7 +132,7 @@ export const Short: React.FC<ShortProps> = ({ start, hook }) => {
           }}
         >
           <Sequence from={shift} layout="none">
-            <StopTimeVisuals />
+            <Visuals />
           </Sequence>
         </div>
       </div>
@@ -130,8 +140,8 @@ export const Short: React.FC<ShortProps> = ({ start, hook }) => {
       <Hook text={hook} />
 
       <Sequence from={shift} layout="none">
-        <Captions pageMs={450} fontSize={92} maxWidth={980} bottom={380} />
-        <StopTimeAudio />
+        <Captions captions={captions} pageMs={450} fontSize={92} maxWidth={980} bottom={380} />
+        <Audio />
       </Sequence>
 
       <Sequence name="End card" from={durationInFrames - Math.round(2.6 * fps)}>
