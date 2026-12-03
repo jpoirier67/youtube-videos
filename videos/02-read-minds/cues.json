@@ -1,0 +1,31 @@
+{
+  "length": 412.6,
+  "musicDips": [
+    [
+      218.2,
+      220.0
+    ],
+    [
+      352.4,
+      354.2
+    ],
+    [
+      366.9,
+      368.3
+    ]
+  ],
+  "sfx": [
+    {
+      "name": "Notifications (internet)",
+      "src": "notify",
+      "at": 136.9,
+      "volume": 0.22
+    },
+    {
+      "name": "Notifications (10M views)",
+      "src": "notify",
+      "at": 145.3,
+      "volume": 0.18
+    }
+  ]
+}

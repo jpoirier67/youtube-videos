@@ -1,0 +1,411 @@
+{
+  "title": "What If Everyone Could Read Minds… Except You?",
+  "scenes": [
+    {
+      "id": 1,
+      "anchor": "One morning, every single person",
+      "motion": "zoom-out",
+      "prompt": "A wide city street at sunrise full of people. Faint glowing cyan wisps flow between everyone's heads, connecting them like threads of light.",
+      "sprout": false,
+      "start": 0.0,
+      "end": 5.24
+    },
+    {
+      "id": 2,
+      "anchor": "Every person… except you",
+      "motion": "zoom-in",
+      "prompt": "In the middle of a busy crowd connected by glowing cyan wisps between their heads, Sprout stands alone with no wisps at all, looking around confused.",
+      "start": 5.24,
+      "end": 7.88
+    },
+    {
+      "id": 3,
+      "anchor": "And here's the worst part",
+      "motion": "zoom-in",
+      "prompt": "Sprout stands on a sidewalk with a huge glowing pink thought bubble floating above his head. Everyone around him looks up at it, curious.",
+      "start": 7.88,
+      "end": 14.55
+    },
+    {
+      "id": 4,
+      "anchor": "Every thought. Every secret.",
+      "motion": "zoom-in-slow",
+      "prompt": "Close-up of Sprout clutching his head in panic while several glowing pink thought bubbles burst out above him, each showing a simple picture: a heart, a slice of pizza, a pair of polka-dot underwear.",
+      "start": 14.55,
+      "end": 22.55
+    },
+    {
+      "id": 5,
+      "anchor": "It starts at breakfast",
+      "motion": "pan-right",
+      "prompt": "A sunny family kitchen in the morning. Sprout shuffles in sleepily in his teal hoodie, yawning.",
+      "start": 22.55,
+      "end": 26.81
+    },
+    {
+      "id": 6,
+      "anchor": "your mom slides a plate",
+      "motion": "zoom-in",
+      "prompt": "Sprout's mom slides a plate of pancakes across the kitchen table toward Sprout, smiling knowingly. Above Sprout's head floats a small glowing pink thought bubble showing a bottle of syrup.",
+      "mom": true,
+      "start": 26.81,
+      "end": 35.76
+    },
+    {
+      "id": 7,
+      "anchor": "You stare at her",
+      "motion": "zoom-in-slow",
+      "prompt": "Sprout's mom laughs warmly at the kitchen table while Sprout stares at her, frozen in shock with a fork halfway to his mouth.",
+      "mom": true,
+      "start": 35.76,
+      "end": 45.45
+    },
+    {
+      "id": 8,
+      "anchor": "On the bus, something is wrong",
+      "motion": "pan-right",
+      "prompt": "Inside a city bus, thirty passengers sit in total silence with closed mouths, yet they are laughing, nodding and rolling their eyes at each other, faint glowing cyan wisps flowing between their heads. Sprout sits among them, confused.",
+      "start": 45.45,
+      "end": 58.64
+    },
+    {
+      "id": 9,
+      "anchor": "And then a guy in the",
+      "motion": "zoom-in",
+      "prompt": "On the bus, a man in the back seat bursts out laughing and points at Sprout. Above Sprout's head floats a glowing pink thought bubble full of question marks shapes. Other passengers turn to look, grinning.",
+      "start": 58.64,
+      "end": 68.49
+    },
+    {
+      "id": 10,
+      "anchor": "By the end of the week",
+      "motion": "zoom-out",
+      "prompt": "A silent classroom: students and teacher with closed mouths, communicating through faint glowing cyan wisps between their heads. Nobody is talking.",
+      "sprout": false,
+      "start": 68.49,
+      "end": 78.6
+    },
+    {
+      "id": 11,
+      "anchor": "Sports stadiums are full",
+      "motion": "zoom-out",
+      "prompt": "A giant packed sports stadium at night, seventy thousand fans cheering with fists raised but mouths closed, a sea of faint glowing cyan wisps above the crowd.",
+      "sprout": false,
+      "start": 78.6,
+      "end": 84.41
+    },
+    {
+      "id": 12,
+      "anchor": "Lying is over",
+      "motion": "pan-left",
+      "prompt": "A ruined surprise party in a living room: the guest of honor walks in rolling her eyes, unimpressed, while the hiding guests pop up with deflated balloons and sad party hats.",
+      "sprout": false,
+      "start": 84.41,
+      "end": 92.02
+    },
+    {
+      "id": 13,
+      "anchor": "And you? You're the loudest",
+      "motion": "zoom-out",
+      "prompt": "Sprout stands on a city sidewalk while his glowing pink thought bubble towers above him as big as a billboard, lighting up the street. Pedestrians stop and stare up at it.",
+      "start": 92.02,
+      "end": 98.4
+    },
+    {
+      "id": 14,
+      "anchor": "You try not to think about your crush",
+      "motion": "zoom-in",
+      "prompt": "A classroom. Ava walks through the door. Sprout, at his desk, panics as a giant glowing pink thought bubble with a big heart pops up above his head.",
+      "ava": true,
+      "start": 98.4,
+      "end": 107.78
+    },
+    {
+      "id": 15,
+      "anchor": "She turns around. Smiles.",
+      "motion": "zoom-in-slow",
+      "prompt": "Ava turns around and smiles shyly at Sprout, while the whole class claps and cheers around them. Sprout's face is bright red.",
+      "ava": true,
+      "start": 107.78,
+      "end": 112.22
+    },
+    {
+      "id": 16,
+      "anchor": "You want to disappear",
+      "motion": "zoom-in",
+      "prompt": "Sprout slides down under his desk to hide, only his eyes and sprout peeking over the top, embarrassed.",
+      "start": 112.22,
+      "end": 113.92
+    },
+    {
+      "id": 17,
+      "anchor": "The worst part isn't the embarrassment",
+      "motion": "zoom-in-slow",
+      "prompt": "Sprout sitting alone on a bench in a school hallway, head down, lonely, while groups of students nearby share silent glowing cyan wisps and smile at each other.",
+      "start": 113.92,
+      "end": 117.41
+    },
+    {
+      "id": 18,
+      "anchor": "Your best friend Milo tells a joke",
+      "motion": "pan-right",
+      "prompt": "A school cafeteria: everyone at the table bursts out laughing at Milo's silent joke, faint cyan wisps between their heads. Sprout sits among them with a blank, confused face, hearing nothing.",
+      "friend": true,
+      "start": 117.41,
+      "end": 126.97
+    },
+    {
+      "id": 19,
+      "anchor": "People have to write you notes",
+      "motion": "zoom-in",
+      "prompt": "Milo holds up a small handheld whiteboard with a simple smiley-face doodle on it, showing it to Sprout, who reads it with a small sad smile.",
+      "friend": true,
+      "start": 126.97,
+      "end": 136.63
+    },
+    {
+      "id": 20,
+      "anchor": "Then the internet finds you",
+      "motion": "zoom-in",
+      "prompt": "A teenager's phone screen showing a viral video of Sprout with his glowing pink thought bubble, surrounded by floating heart and like icons bursting out of the phone.",
+      "start": 136.63,
+      "end": 147.58
+    },
+    {
+      "id": 21,
+      "anchor": "Strangers start walking up to you",
+      "motion": "zoom-out",
+      "prompt": "A crowd of strangers gathers around Sprout on the sidewalk, eating popcorn from buckets and staring up at his glowing pink thought bubble like it's a movie screen. Sprout looks awkward.",
+      "start": 147.58,
+      "end": 157.75
+    },
+    {
+      "id": 22,
+      "anchor": "So you start thinking about the worst",
+      "motion": "zoom-in-slow",
+      "prompt": "Sprout with a deadpan face; his glowing pink thought bubble shows a pile of grey gravel and a can of beige paint. The popcorn-eating crowd around him is delighted and fascinated.",
+      "start": 157.75,
+      "end": 167.73
+    },
+    {
+      "id": 23,
+      "anchor": "Then one night, it stops being funny",
+      "motion": "zoom-in-slow",
+      "prompt": "A dark empty city street at night under a flickering streetlight, ominous shadows, a lone ATM glowing on a wall.",
+      "sprout": false,
+      "start": 167.73,
+      "end": 170.67
+    },
+    {
+      "id": 24,
+      "anchor": "You're at the ATM",
+      "motion": "zoom-in",
+      "prompt": "Sprout at an ATM at night, nervous, while a shady hooded man lurks just behind him. Above Sprout's head floats a glowing pink thought bubble showing an ATM keypad with four keys lit up.",
+      "start": 170.67,
+      "end": 184.03
+    },
+    {
+      "id": 25,
+      "anchor": "By the time you turn around",
+      "motion": "zoom-in",
+      "prompt": "Sprout turns around at the ATM at night, holding an empty open wallet, a single moth flying out. The shady man is gone; only footprints remain.",
+      "start": 184.03,
+      "end": 189.95
+    },
+    {
+      "id": 26,
+      "anchor": "After that, you learn to protect yourself",
+      "motion": "pan-right",
+      "prompt": "Sprout walking down the street with headphones on, his glowing pink thought bubble filled with dancing musical notes and twinkling stars, like a protective shield.",
+      "start": 189.95,
+      "end": 208.46
+    },
+    {
+      "id": 27,
+      "anchor": "But it's exhausting",
+      "motion": "zoom-in-slow",
+      "prompt": "Sprout lying in bed at night, exhausted, dark circles under his eyes, his pink thought bubble flickering and fading above him like a dying light.",
+      "start": 208.46,
+      "end": 214.85
+    },
+    {
+      "id": 28,
+      "anchor": "Like the one Milo heard",
+      "motion": "zoom-in",
+      "prompt": "Split view of two bedrooms at night separated by a wall: on one side Sprout curled in bed; on the other Milo sitting up, ear near the wall, as a faint glowing pink thought bubble with a single tear drawn in it drifts through the wall.",
+      "friend": true,
+      "start": 214.85,
+      "end": 220.07
+    },
+    {
+      "id": 29,
+      "anchor": "The next day, Milo doesn't bring",
+      "motion": "zoom-in-slow",
+      "prompt": "Daytime on the front steps of a house. Milo sits next to Sprout and speaks out loud, mouth open, a little awkward. Sprout looks at him, surprised and touched, eyes watery.",
+      "friend": true,
+      "start": 220.07,
+      "end": 238.72
+    },
+    {
+      "id": 30,
+      "anchor": "Doctors run every test",
+      "motion": "pan-right",
+      "prompt": "A hospital room: Sprout lying in an MRI scanner while doctors look at glowing brain scans on screens.",
+      "start": 238.72,
+      "end": 246.5
+    },
+    {
+      "id": 31,
+      "anchor": "And finally, a scientist explains",
+      "motion": "zoom-in",
+      "prompt": "A scientist in a lab coat points at a big glowing diagram of brains: most brains have arrows going both in and out, while one pink brain has arrows going only out.",
+      "sprout": false,
+      "start": 246.5,
+      "end": 259.62
+    },
+    {
+      "id": 32,
+      "anchor": "You're not broken",
+      "motion": "zoom-in-slow",
+      "prompt": "Sprout looking at his reflection in a mirror, calm and thoughtful, a soft open pink glow around his head.",
+      "start": 259.62,
+      "end": 269.76
+    },
+    {
+      "id": 33,
+      "anchor": "Nobody can pressure you",
+      "motion": "zoom-in",
+      "prompt": "Sprout standing firm and confident while glowing cyan wisps from a crowd around him bounce harmlessly off an invisible bubble around his head.",
+      "start": 269.76,
+      "end": 277.41
+    },
+    {
+      "id": 34,
+      "anchor": "And that is when the man in the",
+      "motion": "zoom-in",
+      "prompt": "At Sprout's apartment doorway, a tall calm man in a sharp grey suit stands silently, holding up a handwritten note on paper toward Sprout, who peeks out, curious.",
+      "start": 277.41,
+      "end": 287.46
+    },
+    {
+      "id": 35,
+      "anchor": "Here's the problem",
+      "motion": "zoom-out",
+      "prompt": "A big world map where angry glowing red wisps spread between countries like wildfire.",
+      "sprout": false,
+      "start": 287.46,
+      "end": 301.73
+    },
+    {
+      "id": 36,
+      "anchor": "Two countries are on the edge of war",
+      "motion": "pan-left",
+      "prompt": "Two world leaders in suits glaring at each other across a border fence, angry red glowing wisps crackling between their heads, soldiers lined up behind each.",
+      "sprout": false,
+      "start": 301.73,
+      "end": 308.21
+    },
+    {
+      "id": 37,
+      "anchor": "They need a judge",
+      "motion": "zoom-in",
+      "prompt": "In a dark government briefing room, the man in the grey suit and several officials all turn to look at a photo of Sprout on a big screen.",
+      "sprout": false,
+      "start": 308.21,
+      "end": 316.08
+    },
+    {
+      "id": 38,
+      "anchor": "There's only one person like that",
+      "motion": "zoom-in",
+      "prompt": "Sprout standing alone under a bright spotlight, a crowd of officials all pointing at him. Sprout points at himself, surprised.",
+      "start": 316.08,
+      "end": 319.68
+    },
+    {
+      "id": 39,
+      "anchor": "They sit you at a long table",
+      "motion": "zoom-out",
+      "prompt": "A huge grand hall with a very long table. Sprout sits in the middle between two stern world leaders at opposite ends, hundreds of people and cameras watching. Above Sprout floats a calm glowing pink thought bubble.",
+      "start": 319.68,
+      "end": 329.1
+    },
+    {
+      "id": 40,
+      "anchor": "You can't hear a single thought",
+      "motion": "zoom-in-slow",
+      "prompt": "Close-up of Sprout, calm and peaceful, in the grand hall. Angry red wisps swirl all around the room but cannot reach him.",
+      "start": 329.1,
+      "end": 336.95
+    },
+    {
+      "id": 41,
+      "anchor": "Because without their anger",
+      "motion": "pan-right",
+      "prompt": "Split image: two world leaders each sitting alone, scared and tired, each holding a framed photo of their own family.",
+      "sprout": false,
+      "start": 336.95,
+      "end": 346.94
+    },
+    {
+      "id": 42,
+      "anchor": "You don't say anything clever",
+      "motion": "zoom-in",
+      "prompt": "Sprout with eyes closed, concentrating; his glowing pink thought bubble above him shows two identical small scared faces side by side, holding hands.",
+      "start": 346.94,
+      "end": 355.66
+    },
+    {
+      "id": 43,
+      "anchor": "The room goes still",
+      "motion": "zoom-in-slow",
+      "prompt": "The two world leaders at the long table look down quietly; one of them wipes a tear from his eye. The angry red wisps in the room fade away.",
+      "sprout": false,
+      "start": 355.66,
+      "end": 364.09
+    },
+    {
+      "id": 44,
+      "anchor": "He speaks. Out loud.",
+      "motion": "zoom-in",
+      "prompt": "A world leader at the long table speaking out loud, mouth open, voice carrying, while everyone in the grand hall gasps in surprise.",
+      "sprout": false,
+      "start": 364.09,
+      "end": 377.52
+    },
+    {
+      "id": 45,
+      "anchor": "And across the world",
+      "motion": "zoom-out",
+      "prompt": "A busy city street where people stand face to face talking out loud with their mouths, smiling and laughing, the cyan wisps fading away into the sunshine.",
+      "sprout": false,
+      "start": 377.52,
+      "end": 387.98
+    },
+    {
+      "id": 46,
+      "anchor": "Milo was right",
+      "motion": "zoom-in-slow",
+      "prompt": "Milo and Sprout sitting on the front steps at golden hour, both laughing and talking out loud together, warm and happy.",
+      "friend": true,
+      "start": 387.98,
+      "end": 395.02
+    },
+    {
+      "id": 47,
+      "anchor": "So here's my question for you",
+      "motion": "zoom-in-slow",
+      "prompt": "Sprout facing the viewer with a playful grin, a glowing pink thought bubble with a big question mark shape above his head, plain bright background.",
+      "start": 395.02,
+      "end": 404.86
+    },
+    {
+      "id": 48,
+      "anchor": "And if you want to know what happens",
+      "motion": "zoom-in",
+      "prompt": "Sprout pointing at the viewer with a confident wink, sprout blooming with a small yellow flower, plain bright background with empty space on the right side.",
+      "start": 404.86,
+      "end": 412.56
+    }
+  ]
+}

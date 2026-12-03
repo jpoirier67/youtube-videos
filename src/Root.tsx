@@ -2,6 +2,7 @@ import { Composition, Still, type CalculateMetadataFunction } from "remotion";
 import { Banner } from "./branding/Banner";
 import { Short, type ShortProps } from "./stop-time/Short";
 import { StopTime } from "./stop-time/StopTime";
+import { ReadMinds } from "./read-minds/ReadMinds";
 
 // A Short lasts exactly as long as its clip.
 const shortMetadata: CalculateMetadataFunction<ShortProps> = ({ props }) => ({
@@ -15,6 +16,14 @@ export const RemotionRoot: React.FC = () => {
         id="StopTime"
         component={StopTime}
         durationInFrames={12282}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="ReadMinds"
+        component={ReadMinds}
+        durationInFrames={Math.round(412.6 * 30)}
         fps={30}
         width={1920}
         height={1080}

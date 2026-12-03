@@ -5,6 +5,8 @@ import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 import captionsData from "../../public/voiceover.captions.json";
 
 type CaptionsProps = {
+  /** Word-timed captions (defaults to video 1's voiceover). */
+  captions?: Caption[];
   /** Words closer together than this are grouped into one caption page. */
   pageMs?: number;
   fontSize?: number;
@@ -14,6 +16,7 @@ type CaptionsProps = {
 };
 
 export const Captions: React.FC<CaptionsProps> = ({
+  captions = captionsData as Caption[],
   pageMs = 900,
   fontSize = 76,
   maxWidth = 1500,
@@ -26,10 +29,10 @@ export const Captions: React.FC<CaptionsProps> = ({
   const { pages } = useMemo(
     () =>
       createTikTokStyleCaptions({
-        captions: captionsData as Caption[],
+        captions,
         combineTokensWithinMilliseconds: pageMs,
       }),
-    [pageMs],
+    [captions, pageMs],
   );
 
   const page = pages.find(
