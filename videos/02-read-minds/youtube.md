@@ -49,11 +49,11 @@ what if everyone could read minds, what if you could read minds, read minds, min
 - **Pinned comment:** post it right after publishing, then reply to comments during the first 2 hours.
 
 ## Shorts from video 2 (12 PM ET, one a day)
-| File | Title | Goes public |
-|---|---|---|
-| Short2-Hook.mp4 | Everyone can hear your thoughts… except you 😳 #shorts | Thu Dec 4 |
-| Short2-Crush.mp4 | When your crush can hear your thoughts 💀 #shorts | Fri Dec 5 |
-| Short2-Bus.mp4 | The whole bus heard what you thought 😭 #shorts | Sat Dec 6 |
-| Short2-ATM.mp4 | Never think about your PIN… 😨 #shorts | Sun Dec 7 |
-| Short2-Lonely.mp4 | Your best friend heard your secret thought 🥺 #shorts | Mon Dec 8 |
-| Short2-Peace.mp4 | One thought stopped a war #shorts | Tue Dec 9 |
+| File | Title | Goes public | Link |
+|---|---|---|---|
+| Short2-Hook.mp4 | Everyone can hear your thoughts… except you 😳 #shorts | Fri Dec 4 (posted 12:15 PM) | https://www.youtube.com/watch?v=8LQIANzbROE |
+| Short2-Crush.mp4 | When your crush can hear your thoughts 💀 #shorts | Fri Dec 5 | https://www.youtube.com/watch?v=X9xAlyPfMGo |
+| Short2-Bus.mp4 | The whole bus heard what you thought 😭 #shorts | Sat Dec 6 | (uploads later) |
+| Short2-ATM.mp4 | Never think about your PIN… 😨 #shorts | Sun Dec 7 | (uploads later) |
+| Short2-Lonely.mp4 | Your best friend heard your secret thought 🥺 #shorts | Mon Dec 8 | (uploads later) |
+| Short2-Peace.mp4 | One thought stopped a war #shorts | Tue Dec 9 | (uploads later) |

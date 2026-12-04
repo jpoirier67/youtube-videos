@@ -69,4 +69,4 @@ what if you could stop time, stop time, what if, time stop, freeze time, what if
 | First Freeze | https://www.youtube.com/watch?v=6fKniWjobx0 | Dec 4 |
 | Math | https://www.youtube.com/watch?v=zRIQ6IYmCG0 | Dec 5 |
 | Manhunt | https://www.youtube.com/watch?v=v2p0DowWuI4 | Dec 6 |
-| Live TV | (uploads Dec 4) | Dec 7 |
+| Live TV | https://www.youtube.com/watch?v=LeGgpEv95WI | Dec 7 |
