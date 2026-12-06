@@ -1,5 +1,7 @@
 # YouTube upload: Video 3
 
+- **Video 3:** https://www.youtube.com/watch?v=_HCixJ3CcTY (goes public Tue Dec 8, 2026, 5 PM ET)
+
 ## Title (pick one; #1 recommended)
 1. **What If Your Crush Could Feel Everything You Feel?** (50 characters)
 2. What If Your Crush Felt Every Butterfly You Got?
@@ -47,7 +49,7 @@ what if your crush could feel everything you feel, what if your crush, what if y
 ## Shorts from video 3
 | File | Title | Goes public | Link |
 |---|---|---|---|
-| Short3-Hook.mp4 | Your crush feels EVERYTHING you feel 😳 #shorts | Wed Dec 9, 5 PM ET | |
+| Short3-Hook.mp4 | Your crush feels EVERYTHING you feel 😳 #shorts | Wed Dec 9, 5 PM ET | https://www.youtube.com/watch?v=L_Jc9ojUBeA |
 | Short3-Toe.mp4 | When your crush feels your pain 💀 #shorts | Thu Dec 10, 5 PM ET | |
 | Short3-Robot.mp4 | Trying to feel NOTHING around your crush 🤖 #shorts | Fri Dec 11, 5 PM ET | |
 | Short3-Dance.mp4 | She said no to the dance… because of YOU 💔 #shorts | Sat Dec 12, 5 PM ET | |

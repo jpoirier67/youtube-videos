@@ -56,4 +56,4 @@ what if everyone could read minds, what if you could read minds, read minds, min
 | Short2-Bus.mp4 | The whole bus heard what you thought 😭 #shorts | Sun Dec 6 | https://www.youtube.com/watch?v=bAuVv94S5ZI |
 | Short2-ATM.mp4 | Never think about your PIN… 😨 #shorts | Mon Dec 7 | https://www.youtube.com/watch?v=MtMVFJ_6Bg0 |
 | Short2-Lonely.mp4 | Your best friend heard your secret thought 🥺 #shorts | Tue Dec 8 | https://www.youtube.com/watch?v=Dlw3n6J2eIY |
-| Short2-Peace.mp4 | One thought stopped a war #shorts | Wed Dec 9 | (uploads later) |
+| Short2-Peace.mp4 | One thought stopped a war #shorts | Wed Dec 9 | https://www.youtube.com/watch?v=G-4q7CPAO04 |
