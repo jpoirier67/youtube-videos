@@ -53,7 +53,7 @@ what if everyone could read minds, what if you could read minds, read minds, min
 |---|---|---|---|
 | Short2-Hook.mp4 | Everyone can hear your thoughts… except you 😳 #shorts | Fri Dec 4 (posted 12:15 PM) | https://www.youtube.com/watch?v=8LQIANzbROE |
 | Short2-Crush.mp4 | When your crush can hear your thoughts 💀 #shorts | Sat Dec 5 | https://www.youtube.com/watch?v=X9xAlyPfMGo |
-| Short2-Bus.mp4 | The whole bus heard what you thought 😭 #shorts | Sun Dec 6 | (uploads later) |
-| Short2-ATM.mp4 | Never think about your PIN… 😨 #shorts | Mon Dec 7 | (uploads later) |
-| Short2-Lonely.mp4 | Your best friend heard your secret thought 🥺 #shorts | Tue Dec 8 | (uploads later) |
+| Short2-Bus.mp4 | The whole bus heard what you thought 😭 #shorts | Sun Dec 6 | https://www.youtube.com/watch?v=bAuVv94S5ZI |
+| Short2-ATM.mp4 | Never think about your PIN… 😨 #shorts | Mon Dec 7 | https://www.youtube.com/watch?v=MtMVFJ_6Bg0 |
+| Short2-Lonely.mp4 | Your best friend heard your secret thought 🥺 #shorts | Tue Dec 8 | https://www.youtube.com/watch?v=Dlw3n6J2eIY |
 | Short2-Peace.mp4 | One thought stopped a war #shorts | Wed Dec 9 | (uploads later) |
