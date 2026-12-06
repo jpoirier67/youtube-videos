@@ -1,0 +1,752 @@
+{
+  "title": "What If Your Crush Could Feel Everything You Feel?",
+  "scenes": [
+    {
+      "id": 1,
+      "anchor": "One morning, your crush wakes up",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "Ava's cozy bedroom at sunrise. Ava sits up in bed, stretching, and a soft glowing pink spark flickers inside her chest. Warm morning light through the window.",
+      "start": 0.0,
+      "end": 4.1
+    },
+    {
+      "id": 2,
+      "anchor": "Every butterfly. Every stubbed toe",
+      "motion": "zoom-in-slow",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "Split composition: on the left Sprout stands in a school hallway with glowing pink butterflies swirling out of his chest; on the right Ava, far away, clutches her chest as the same glowing pink butterflies swirl around her. A thin glowing pink ribbon of light links Sprout's chest to Ava's chest across the frame.",
+      "start": 4.1,
+      "end": 11.01
+    },
+    {
+      "id": 3,
+      "anchor": "She feels all of it",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "Close-up of Ava with wide surprised eyes and bright red blushing cheeks, both hands pressed to her chest, glowing pink light pulsing from her heart.",
+      "start": 11.01,
+      "end": 12.77
+    },
+    {
+      "id": 4,
+      "anchor": "And she has absolutely no idea",
+      "motion": "zoom-out",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "A school hallway. Ava walks by, looking confused and touching her chest. Behind her, Sprout peeks out from behind a row of lockers, blushing, with a tiny glowing pink heart above his head. Ava has no idea he is there.",
+      "start": 12.77,
+      "end": 17.02
+    },
+    {
+      "id": 5,
+      "anchor": "It starts in first period",
+      "motion": "pan-right",
+      "chars": [],
+      "sprout": true,
+      "prompt": "A bright school classroom in the morning, students at desks. Sprout sits at his desk near the window, looking nervously toward the door.",
+      "start": 17.02,
+      "end": 18.9
+    },
+    {
+      "id": 6,
+      "anchor": "Ava walks in, and like always",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "A classroom. Ava walks in through the door holding her books. Sprout, at his desk, holds his textbook upside down in front of his face, peeking over it at her, cheeks red.",
+      "start": 18.9,
+      "end": 26.25
+    },
+    {
+      "id": 7,
+      "anchor": "But this time, Ava stops",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "Ava frozen in the classroom doorway, gripping her stomach with one hand, cheeks bright red, mouth open in a surprised 'whoa'. Small glowing pink butterflies flutter around her.",
+      "start": 26.25,
+      "end": 36.84
+    },
+    {
+      "id": 8,
+      "anchor": "She sits down. You glance",
+      "motion": "zoom-in-slow",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "Classroom. Sprout glances sideways at Ava from two desks away; at that exact moment Ava gasps and grips her desk, a glowing pink spark bursting at her chest.",
+      "start": 36.84,
+      "end": 41.22
+    },
+    {
+      "id": 9,
+      "anchor": "At lunch, you stub your toe",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "A busy school cafeteria. Sprout hops on one foot holding his other foot in pain after stubbing his toe on a table leg, cartoon stars and a red impact burst around his toe.",
+      "start": 41.22,
+      "end": 44.9
+    },
+    {
+      "id": 10,
+      "anchor": "And all the way across the cafeteria",
+      "motion": "zoom-out",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "Far side of a school cafeteria. Ava yelps and grabs her own foot while her lunch tray flies out of her hands, spaghetti and milk carton in the air, classmates staring.",
+      "start": 44.9,
+      "end": 50.46
+    },
+    {
+      "id": 11,
+      "anchor": "Her foot is fine",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout sits on a cafeteria bench holding a bag of ice on his swollen red toe, wincing, with a comically big cartoon bandage.",
+      "start": 50.46,
+      "end": 53.7
+    },
+    {
+      "id": 12,
+      "anchor": "That night, you watch a sad movie",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Night, a cozy living room lit by a TV. Sprout on the couch hugging a pillow, crying big cartoon tears at a sad movie about a dog, a pile of used tissues beside him.",
+      "start": 53.7,
+      "end": 59.69
+    },
+    {
+      "id": 13,
+      "anchor": "Across town, Ava is sitting",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "Night, Ava's bedroom. Ava at her desk sobbing big cartoon tears onto an open math book, holding her phone, totally confused, a desk lamp glowing.",
+      "start": 59.69,
+      "end": 71.56
+    },
+    {
+      "id": 14,
+      "anchor": "Ava is not the type",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "Ava in her bedroom with a determined detective look, narrowed eyes, holding a magnifying glass and a small notebook.",
+      "start": 71.56,
+      "end": 74.83
+    },
+    {
+      "id": 15,
+      "anchor": "By day three, she has a notebook",
+      "motion": "pan-right",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "Ava standing in front of her bedroom wall covered in a giant detective board: photos, red string connecting everything, colorful sticky notes, a map of the school. Ava points at it proudly.",
+      "start": 74.83,
+      "end": 84.99
+    },
+    {
+      "id": 16,
+      "anchor": "She posts online",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "Ava sitting on her bed typing on a laptop, the screen glowing, a flood of tiny comment bubbles and notification icons bursting out of the screen.",
+      "start": 84.99,
+      "end": 89.61
+    },
+    {
+      "id": 17,
+      "anchor": "Ten thousand comments",
+      "motion": "zoom-in-slow",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "Ava face-palming in front of her laptop while dozens of floating comment bubbles with water-bottle and water-drop icons surround her.",
+      "start": 89.61,
+      "end": 95.27
+    },
+    {
+      "id": 18,
+      "anchor": "But she keeps a log",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "Close-up of Ava's open notebook on a desk: a hand-drawn school map with little pink butterfly doodles clustered around one locker that is circled in red, her pencil tapping it.",
+      "start": 95.27,
+      "end": 103.34
+    },
+    {
+      "id": 19,
+      "anchor": "Locker 214 is your locker",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "A school hallway. Sprout standing frozen in shock at his open locker, sweat drops flying, his eyes huge, as he realizes the circled locker is his.",
+      "start": 103.34,
+      "end": 105.86
+    },
+    {
+      "id": 20,
+      "anchor": "Your best friend Milo figures it out",
+      "motion": "zoom-in",
+      "chars": [
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "Schoolyard benches. Milo holds a photo of Ava's notebook log on his phone, looking from the phone to Sprout with raised eyebrows and a slowly growing grin. Sprout shakes his head frantically.",
+      "start": 105.86,
+      "end": 112.96
+    },
+    {
+      "id": 21,
+      "anchor": "And he laughs so hard",
+      "motion": "zoom-out",
+      "chars": [
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "Milo falls backwards off a schoolyard bench laughing hysterically, legs in the air, while Sprout covers his face with both hands in embarrassment.",
+      "start": 112.96,
+      "end": 116.08
+    },
+    {
+      "id": 22,
+      "anchor": "You have one job now",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout stands in his bedroom in front of a mirror with a serious determined face, a poster on the wall behind him showing a big crossed-out heart symbol.",
+      "start": 116.08,
+      "end": 119.39
+    },
+    {
+      "id": 23,
+      "anchor": "Because if you feel nervous",
+      "motion": "pan-right",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "Split composition: on the left Sprout sweating nervously; on the right Ava in a classroom sweating nervously in exactly the same pose, students around her staring. A thin glowing pink ribbon of light links their chests.",
+      "start": 119.39,
+      "end": 130.46
+    },
+    {
+      "id": 24,
+      "anchor": "So you try to become a robot",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout wearing a homemade cardboard robot costume with a box helmet and foil arms, walking stiffly down the school hallway, a completely blank expression. Students stare.",
+      "start": 130.46,
+      "end": 134.85
+    },
+    {
+      "id": 25,
+      "anchor": "It goes terribly",
+      "motion": "zoom-out",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout's cardboard robot helmet falls off as he trips over his own feet in the hallway, books scattering everywhere.",
+      "start": 134.85,
+      "end": 136.47
+    },
+    {
+      "id": 26,
+      "anchor": "Your math test? You panic",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "A classroom during a test. Sprout panics over his test paper, hair-pulling, sweat flying. Two rows away, Ava panics identically over her own paper, which is covered in red X marks.",
+      "start": 136.47,
+      "end": 142.47
+    },
+    {
+      "id": 27,
+      "anchor": "You try the spicy wing challenge",
+      "motion": "zoom-in",
+      "chars": [
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "Milo's kitchen. Sprout with a bright red face, steam blasting out of his ears, tears streaming, holding a fiery chicken wing, while Milo cheers and films on his phone. A plate of glowing red hot wings.",
+      "start": 142.47,
+      "end": 145.31
+    },
+    {
+      "id": 28,
+      "anchor": "Ava, in the middle of a history",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "A classroom. Ava at the front giving a history presentation beside a poster of a castle, suddenly crying and fanning her tongue with both hands, face red, the class stunned.",
+      "start": 145.31,
+      "end": 150.09
+    },
+    {
+      "id": 29,
+      "anchor": "You watch videos on how to meditate",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout sits cross-legged on his bedroom floor meditating with eyes closed, perfectly calm, little cartoon clouds floating peacefully around his head, soft calm lighting.",
+      "start": 150.09,
+      "end": 156.77
+    },
+    {
+      "id": 30,
+      "anchor": "Then Ava walks past your window",
+      "motion": "pan-left",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "View from inside Sprout's bedroom: Sprout still in his meditation pose, one eye popping open, staring out the window as Ava walks past on the sidewalk outside, wearing a scarf.",
+      "start": 156.77,
+      "end": 160.09
+    },
+    {
+      "id": 31,
+      "anchor": "Butterflies. Huge ones",
+      "motion": "zoom-out",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout's bedroom completely exploding with hundreds of glowing pink butterflies pouring out of his chest, filling the whole room, Sprout floating slightly off the floor with a dreamy face.",
+      "start": 160.09,
+      "end": 164.76
+    },
+    {
+      "id": 32,
+      "anchor": "Down the street, Ava stops walking",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "A suburban sidewalk in autumn. Ava stopped mid-walk with both hands on her red cheeks, screaming into her scarf, a swarm of glowing pink butterflies swirling around her.",
+      "start": 164.76,
+      "end": 171.12
+    },
+    {
+      "id": 33,
+      "anchor": "Then a new kid shows up",
+      "motion": "zoom-in",
+      "chars": [
+        "jake"
+      ],
+      "sprout": false,
+      "prompt": "A school hallway. Jake walks in for the first time with his guitar case slung over his shoulder, confident smile, students turning to look at him.",
+      "start": 171.12,
+      "end": 174.1
+    },
+    {
+      "id": 34,
+      "anchor": "Jake is tall. Jake plays guitar",
+      "motion": "pan-right",
+      "chars": [
+        "ava",
+        "jake"
+      ],
+      "sprout": false,
+      "prompt": "A science classroom with beakers. Jake sits next to Ava at a lab bench and says something funny; Ava laughs with her head tilted back.",
+      "start": 174.1,
+      "end": 180.76
+    },
+    {
+      "id": 35,
+      "anchor": "You see them together in the hallway",
+      "motion": "zoom-in-slow",
+      "chars": [
+        "ava",
+        "jake"
+      ],
+      "sprout": true,
+      "prompt": "Foreground: Sprout at the end of a school hallway, shoulders slumped, a heavy grey storm cloud above his head. Background: Ava and Jake chatting and smiling by the lockers.",
+      "start": 180.76,
+      "end": 186.21
+    },
+    {
+      "id": 36,
+      "anchor": "And right at that moment, Jake asks",
+      "motion": "zoom-in",
+      "chars": [
+        "ava",
+        "jake"
+      ],
+      "sprout": false,
+      "prompt": "A school hallway near a colorful 'winter dance' poster with snowflakes (no readable text). Jake holds out a single flower toward Ava, smiling hopefully.",
+      "start": 186.21,
+      "end": 190.11
+    },
+    {
+      "id": 37,
+      "anchor": "She opens her mouth to say yes",
+      "motion": "zoom-in",
+      "chars": [
+        "ava",
+        "jake"
+      ],
+      "sprout": false,
+      "prompt": "A school hallway. Ava sinks down to sit on the floor, overwhelmed by a heavy wave of blue sadness washing over her like water, while Jake stands holding the flower, confused.",
+      "start": 190.11,
+      "end": 197.92
+    },
+    {
+      "id": 38,
+      "anchor": "She looks up at Jake",
+      "motion": "zoom-in-slow",
+      "chars": [
+        "ava",
+        "jake"
+      ],
+      "sprout": false,
+      "prompt": "Ava sitting on the hallway floor looking up at Jake with teary apologetic eyes, holding her chest; Jake's flower droops.",
+      "start": 197.92,
+      "end": 205.34
+    },
+    {
+      "id": 39,
+      "anchor": "Jake walks away confused",
+      "motion": "zoom-out",
+      "chars": [
+        "ava",
+        "jake"
+      ],
+      "sprout": false,
+      "prompt": "A long school hallway. Jake walks away scratching his head, guitar case on his back. Ava stays sitting on the floor holding her chest, small and alone.",
+      "start": 205.34,
+      "end": 210.07
+    },
+    {
+      "id": 40,
+      "anchor": "And you stand at the end of the hallway",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout standing alone at the far end of the school hallway, hand over his mouth, guilty and heartbroken, the hallway lights dim around him.",
+      "start": 210.07,
+      "end": 217.97
+    },
+    {
+      "id": 41,
+      "anchor": "That night, you write her a note",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Night, Sprout's bedroom lit by a desk lamp. Sprout holds a small folded note over a trash can, hesitating, a pile of crumpled paper balls around him.",
+      "start": 217.97,
+      "end": 224.76
+    },
+    {
+      "id": 42,
+      "anchor": "Then you throw it away",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Close-up of a folded note falling into a trash can in a dark bedroom, Sprout's sad face in the background lit by moonlight.",
+      "start": 224.76,
+      "end": 226.54
+    },
+    {
+      "id": 43,
+      "anchor": "Two days later, your phone rings",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Midnight, Sprout's dark bedroom. Sprout sits up in bed holding his glowing phone to his ear, face lit by the screen, eyes wide with worry.",
+      "start": 226.54,
+      "end": 231.72
+    },
+    {
+      "id": 44,
+      "anchor": "You sit in a plastic chair",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": true,
+      "prompt": "A quiet hospital waiting room at night with rows of plastic chairs and cold blue-white lights. Sprout sits alone hugging his knees in a plastic chair, scared.",
+      "start": 231.72,
+      "end": 240.55
+    },
+    {
+      "id": 45,
+      "anchor": "But across town, Ava wakes up",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "Night, Ava's dark bedroom. Ava bolts upright in bed gasping, hand on her pounding heart, a glowing pink pulse in her chest, moonlight through the window.",
+      "start": 240.55,
+      "end": 247.95
+    },
+    {
+      "id": 46,
+      "anchor": "And for the first time, she notices",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "Ava standing in her bedroom, eyes closed, as a thin glowing pink ribbon of light stretches from her chest out through her bedroom window into the night, pointing like a compass needle.",
+      "start": 247.95,
+      "end": 255.65
+    },
+    {
+      "id": 47,
+      "anchor": "So she gets dressed",
+      "motion": "pan-right",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "Night city street with glowing streetlights. Ava in a coat and scarf walks fast, following the glowing pink ribbon of light from her chest down the street, past a closed bakery.",
+      "start": 255.65,
+      "end": 264.78
+    },
+    {
+      "id": 48,
+      "anchor": "Until she's standing in the doorway",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "A hospital waiting room at night. Ava stands in the doorway, out of breath, the pink ribbon of light from her chest leading straight to Sprout, who looks up at her in total shock from his plastic chair.",
+      "start": 264.78,
+      "end": 269.26
+    },
+    {
+      "id": 49,
+      "anchor": "She doesn't say anything at first",
+      "motion": "zoom-in-slow",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "Hospital waiting room. Ava sits down quietly in the plastic chair next to Sprout. Both look straight ahead, not speaking yet.",
+      "start": 269.26,
+      "end": 274.6
+    },
+    {
+      "id": 50,
+      "anchor": "You can't hide anything",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "Hospital waiting room. Sprout blushing deeply, sweating, while a big swirl of glowing pink hearts and butterflies flows from his chest into Ava's chest. Ava looks at him, understanding.",
+      "start": 274.6,
+      "end": 285.67
+    },
+    {
+      "id": 51,
+      "anchor": "She takes your hand",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "Close-up in the hospital waiting room: Ava gently holds Sprout's hand on the armrest between their chairs, smiling softly at him, a warm pink glow around their joined hands.",
+      "start": 285.67,
+      "end": 291.5
+    },
+    {
+      "id": 52,
+      "anchor": "You both sit there until morning",
+      "motion": "zoom-in-slow",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "Hospital waiting room, very early morning. Sprout and Ava sitting side by side, Ava's head resting on Sprout's shoulder, both tired, holding hands, first light coming through the window.",
+      "start": 291.5,
+      "end": 299.21
+    },
+    {
+      "id": 53,
+      "anchor": "At six in the morning",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "Hospital waiting room. A friendly nurse in blue scrubs walks in smiling and giving a thumbs up. Sprout and Ava jump up from their chairs, hopeful.",
+      "start": 299.21,
+      "end": 304.91
+    },
+    {
+      "id": 54,
+      "anchor": "The relief hits you like sunshine",
+      "motion": "zoom-out",
+      "chars": [
+        "ava",
+        "grandpa"
+      ],
+      "sprout": true,
+      "prompt": "A bright hospital room. Grandpa sits up in bed smiling and waving. Sprout hugs Grandpa while Ava stands nearby laughing and crying happy tears at the same time, warm golden sunshine pouring through the window.",
+      "start": 304.91,
+      "end": 311.49
+    },
+    {
+      "id": 55,
+      "anchor": "Outside, the sky is turning pink",
+      "motion": "pan-right",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "Outside the hospital at sunrise, a pink and orange sky. Sprout and Ava sit on the front steps; Sprout looks down apologetically, talking.",
+      "start": 311.49,
+      "end": 322.09
+    },
+    {
+      "id": 56,
+      "anchor": "Ava is quiet for a second",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "Hospital front steps at pink sunrise. Ava turns to Sprout with a small mysterious knowing smile, raising one eyebrow.",
+      "start": 322.09,
+      "end": 325.91
+    },
+    {
+      "id": 57,
+      "anchor": "Those butterflies you get",
+      "motion": "zoom-in-slow",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "Memory scene in soft dreamy glow: Ava walking past Sprout's locker in the school hallway while glowing pink butterflies swirl around Sprout's head.",
+      "start": 325.91,
+      "end": 332.25
+    },
+    {
+      "id": 58,
+      "anchor": "You stare at her",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Close-up of Sprout's face at sunrise, jaw dropped, eyes huge, totally stunned, pink sky behind him.",
+      "start": 332.25,
+      "end": 333.33
+    },
+    {
+      "id": 59,
+      "anchor": "Because now that you think about it",
+      "motion": "pan-left",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Memory scene with soft dreamy glow: Sprout at a bus stop alone in the morning, suddenly surrounded by glowing pink butterflies, looking around puzzled.",
+      "start": 333.33,
+      "end": 341.14
+    },
+    {
+      "id": 60,
+      "anchor": "Butterflies when your phone buzzed",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Memory scene with soft dreamy glow: Sprout in his bedroom getting butterflies as his phone lights up on the bed, a glowing pink heart icon on the screen.",
+      "start": 341.14,
+      "end": 344.84
+    },
+    {
+      "id": 61,
+      "anchor": "It never went one way",
+      "motion": "zoom-out",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "Hospital front steps at sunrise. A glowing pink ribbon of light flows in both directions between Sprout's chest and Ava's chest, with butterflies traveling both ways along it.",
+      "start": 344.84,
+      "end": 348.24
+    },
+    {
+      "id": 62,
+      "anchor": "She's been feeling you",
+      "motion": "zoom-out",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "Wide shot: Sprout and Ava sitting together on the hospital steps smiling at each other as the sun rises, their chests both glowing pink, a cloud of glowing butterflies rising into the pink sky.",
+      "start": 348.24,
+      "end": 353.13
+    },
+    {
+      "id": 63,
+      "anchor": "So here's my question for you",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout facing the viewer directly, friendly and curious, one finger raised as if asking a question, a big glowing pink heart floating beside him, simple bright background.",
+      "start": 353.13,
+      "end": 361.07
+    },
+    {
+      "id": 64,
+      "anchor": "Be honest. Tell me in the comments",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout facing the viewer with a playful grin, pointing down toward the bottom of the frame, surrounded by floating colorful speech bubbles with hearts and question marks inside (no text).",
+      "start": 361.07,
+      "end": 363.3
+    },
+    {
+      "id": 65,
+      "anchor": "And if you want to see what happens at the winter dance",
+      "motion": "zoom-out",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "A sparkling school gym decorated for a winter dance with snowflakes and string lights. Sprout stands at the entrance in a little bow tie, nervous but smiling, Ava visible across the dance floor in a purple dress.",
+      "start": 363.3,
+      "end": 369.58
+    }
+  ]
+}

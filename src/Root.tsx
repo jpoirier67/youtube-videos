@@ -3,6 +3,7 @@ import { Banner } from "./branding/Banner";
 import { Short, type ShortProps } from "./stop-time/Short";
 import { StopTime } from "./stop-time/StopTime";
 import { ReadMinds } from "./read-minds/ReadMinds";
+import { CrushFeels } from "./crush-feels/CrushFeels";
 
 // A Short lasts exactly as long as its clip.
 const shortMetadata: CalculateMetadataFunction<ShortProps> = ({ props }) => ({
@@ -24,6 +25,14 @@ export const RemotionRoot: React.FC = () => {
         id="ReadMinds"
         component={ReadMinds}
         durationInFrames={Math.round(412.6 * 30)}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="CrushFeels"
+        component={CrushFeels}
+        durationInFrames={Math.round(369.6 * 30)}
         fps={30}
         width={1920}
         height={1080}
@@ -110,6 +119,27 @@ export const RemotionRoot: React.FC = () => {
           schedule: "New story every week",
         }}
       />
+      {/* Shorts from video 3 */}
+      {[
+        { id: "Short3-Hook", start: 0, end: 41.27, hook: "Your crush feels EVERYTHING you feel 😳" },
+        { id: "Short3-Toe", start: 41.27, end: 71.61, hook: "When your crush feels your pain 💀" },
+        { id: "Short3-Robot", start: 116.13, end: 171.17, hook: "Trying to feel NOTHING around your crush" },
+        { id: "Short3-Dance", start: 171.17, end: 226.59, hook: "She said no… because of YOUR feelings" },
+        { id: "Short3-Compass", start: 226.59, end: 269.31, hook: "She followed your fear across town" },
+        { id: "Short3-Twist", start: 311.54, end: 353.18, hook: "Those butterflies were never yours…" },
+      ].map(({ id, ...props }) => (
+        <Composition
+          key={id}
+          id={id}
+          component={Short}
+          fps={30}
+          width={1080}
+          height={1920}
+          durationInFrames={1}
+          calculateMetadata={shortMetadata}
+          defaultProps={{ ...props, video: "crush-feels" as const }}
+        />
+      ))}
     </>
   );
 };
