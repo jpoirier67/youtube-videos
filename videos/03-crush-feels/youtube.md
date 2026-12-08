@@ -55,3 +55,37 @@ what if your crush could feel everything you feel, what if your crush, what if y
 | Short3-Dance.mp4 | She said no to the dance… because of YOU 💔 #shorts | Sat Dec 12, 5 PM ET | https://www.youtube.com/watch?v=1JZWmYOM3Sw |
 | Short3-Compass.mp4 | She followed your fear across town 🥺 #shorts | Sun Dec 13, 5 PM ET | https://www.youtube.com/watch?v=6G332s73yF0 |
 | Short3-Twist.mp4 | Those butterflies were never yours… 🦋 #shorts | Mon Dec 14, 5 PM ET | https://www.youtube.com/watch?v=SQwUyWS_Tc4 |
+
+## SEO update (Dec 8)
+Applied via vidIQ to the full video + Hook, Toe, Robot Shorts: description opens with the search phrase
+"What if your crush could feel...", Shorts link to the full video, stronger tags
+(added: what if your crush could feel everything you do, what if you and your crush, school crush,
+storytime animation, crush animation) and hashtags (#whatif #crush #whatifyourcrush #storytimeanimation ...).
+
+Not applied yet (vidIQ ran out of credits). Paste into YouTube Studio → Details:
+
+**Dance (1JZWmYOM3Sw)**
+```
+What if your crush could feel everything you feel? She said no to the winter dance… and it was because of YOUR feelings 💔
+
+Watch the full story: https://youtu.be/_HCixJ3CcTY
+
+#shorts #whatif #crush #whatifyourcrush #storytimeanimation #heartbreak #schoolcrush
+```
+**Compass (6G332s73yF0)**
+```
+What if your crush could feel everything you feel? On the worst night, she felt your fear… and followed it all the way across town to you 🥺
+
+Watch the full story: https://youtu.be/_HCixJ3CcTY
+
+#shorts #whatif #crush #whatifyourcrush #storytimeanimation #wholesome #lovestory
+```
+**Twist (SQwUyWS_Tc4)**
+```
+What if your crush could feel everything you feel? You thought those butterflies were yours… they never were 🦋 Wait for the twist.
+
+Watch the full story: https://youtu.be/_HCixJ3CcTY
+
+#shorts #whatif #crush #whatifyourcrush #storytimeanimation #plottwist #lovestory
+```
+Tags for all three: what if your crush could feel everything you feel, what if your crush could feel everything you do, what if your crush, what if you feel your crush, crush story, school crush, storytime animation, crush animation, what if, shorts, what if sprout
