@@ -53,5 +53,5 @@ what if your crush could feel everything you feel, what if your crush, what if y
 | Short3-Toe.mp4 | When your crush feels your pain 💀 #shorts | Thu Dec 10, 5 PM ET | https://www.youtube.com/watch?v=hOg7U00IDFk |
 | Short3-Robot.mp4 | Trying to feel NOTHING around your crush 🤖 #shorts | Fri Dec 11, 5 PM ET | https://www.youtube.com/watch?v=WeA87_bgGvs |
 | Short3-Dance.mp4 | She said no to the dance… because of YOU 💔 #shorts | Sat Dec 12, 5 PM ET | https://www.youtube.com/watch?v=1JZWmYOM3Sw |
-| Short3-Compass.mp4 | She followed your fear across town 🥺 #shorts | Sun Dec 13, 5 PM ET | |
-| Short3-Twist.mp4 | Those butterflies were never yours… 🦋 #shorts | Mon Dec 14, 5 PM ET | |
+| Short3-Compass.mp4 | She followed your fear across town 🥺 #shorts | Sun Dec 13, 5 PM ET | https://www.youtube.com/watch?v=6G332s73yF0 |
+| Short3-Twist.mp4 | Those butterflies were never yours… 🦋 #shorts | Mon Dec 14, 5 PM ET | https://www.youtube.com/watch?v=SQwUyWS_Tc4 |
