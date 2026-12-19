@@ -1,6 +1,6 @@
 # YouTube upload: Video 4
 
-- **Video 4:** _(link added after upload)_ (goes public Tue Dec 22, 2026, 5 PM ET)
+- **Video 4:** https://www.youtube.com/watch?v=GC1xvzAAXEo (public Sat Dec 19, 2026)
 
 ## Title
 **What If You Had Infinite IQ?** (28 characters)
@@ -50,9 +50,9 @@ what if you had infinite iq, infinite iq, what if you had infinite intelligence,
 ## Shorts from video 4
 | File | Title | Goes public | Link |
 |---|---|---|---|
-| Short4-Hook.mp4 | You wake up with INFINITE IQ 🧠 #shorts | Wed Dec 23, 5 PM ET | |
-| Short4-School.mp4 | He solved it before it hit his hand 🤯 #shorts | Thu Dec 24, 5 PM ET | |
-| Short4-Famous.mp4 | Beat a chess grandmaster in 4 moves ♟️ #shorts | Fri Dec 25, 5 PM ET | |
-| Short4-Lonely.mp4 | Infinite IQ is actually LONELY… #shorts | Sat Dec 26, 5 PM ET | |
-| Short4-Dam.mp4 | The dam breaks Friday at 4:12. Nobody believes you. #shorts | Sun Dec 27, 5 PM ET | |
-| Short4-Flood.mp4 | How do you save a town that won't listen? 🌊 #shorts | Mon Dec 28, 5 PM ET | |
+| Short4-Hook.mp4 | You wake up with INFINITE IQ 🧠 #shorts | Sun Dec 20, 5 PM ET | https://www.youtube.com/watch?v=ZQnSNuDgBl0 |
+| Short4-School.mp4 | He solved it before it hit his hand 🤯 #shorts | Mon Dec 21, 5 PM ET | https://www.youtube.com/watch?v=Wi7CWMFdgbQ |
+| Short4-Famous.mp4 | Beat a chess grandmaster in 4 moves ♟️ #shorts | Tue Dec 22, 5 PM ET | |
+| Short4-Lonely.mp4 | Infinite IQ is actually LONELY… #shorts | Wed Dec 23, 5 PM ET | |
+| Short4-Dam.mp4 | The dam breaks Friday at 4:12. Nobody believes you. #shorts | Thu Dec 24, 5 PM ET | |
+| Short4-Flood.mp4 | How do you save a town that won't listen? 🌊 #shorts | Fri Dec 25, 5 PM ET | |
