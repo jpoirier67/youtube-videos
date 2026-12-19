@@ -4,6 +4,7 @@ import { Short, type ShortProps } from "./stop-time/Short";
 import { StopTime } from "./stop-time/StopTime";
 import { ReadMinds } from "./read-minds/ReadMinds";
 import { CrushFeels } from "./crush-feels/CrushFeels";
+import { InfiniteIQ } from "./infinite-iq/InfiniteIQ";
 
 // A Short lasts exactly as long as its clip.
 const shortMetadata: CalculateMetadataFunction<ShortProps> = ({ props }) => ({
@@ -33,6 +34,14 @@ export const RemotionRoot: React.FC = () => {
         id="CrushFeels"
         component={CrushFeels}
         durationInFrames={Math.round(369.6 * 30)}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="InfiniteIQ"
+        component={InfiniteIQ}
+        durationInFrames={Math.round(349.9 * 30)}
         fps={30}
         width={1920}
         height={1080}
@@ -138,6 +147,27 @@ export const RemotionRoot: React.FC = () => {
           durationInFrames={1}
           calculateMetadata={shortMetadata}
           defaultProps={{ ...props, video: "crush-feels" as const }}
+        />
+      ))}
+      {/* Shorts from video 4 */}
+      {[
+        { id: "Short4-Hook", start: 0, end: 39.23, hook: "You wake up with INFINITE IQ 🧠" },
+        { id: "Short4-School", start: 39.23, end: 74.42, hook: "Solved it before it hit his hand 🤯" },
+        { id: "Short4-Famous", start: 74.42, end: 113.77, hook: "Beat a chess grandmaster in 4 moves" },
+        { id: "Short4-Lonely", start: 113.77, end: 153.51, hook: "Infinite IQ is actually LONELY…" },
+        { id: "Short4-Dam", start: 153.51, end: 210.7, hook: "The dam breaks Friday at 4:12. Nobody believes you." },
+        { id: "Short4-Flood", start: 210.7, end: 268.53, hook: "How do you save a town that won't listen?" },
+      ].map(({ id, ...props }) => (
+        <Composition
+          key={id}
+          id={id}
+          component={Short}
+          fps={30}
+          width={1080}
+          height={1920}
+          durationInFrames={1}
+          calculateMetadata={shortMetadata}
+          defaultProps={{ ...props, video: "infinite-iq" as const }}
         />
       ))}
     </>

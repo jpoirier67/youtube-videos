@@ -1,0 +1,772 @@
+{
+  "title": "What If You Had Infinite IQ?",
+  "scenes": [
+    {
+      "id": 1,
+      "anchor": "One morning, you wake up",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout sits up in bed in his cozy bedroom at sunrise, eyes wide open in amazement, a bright glowing golden light shining from inside his head and swirling golden math symbols and sparkles floating around him.",
+      "start": 0.0,
+      "end": 3.54
+    },
+    {
+      "id": 2,
+      "anchor": "Not high. Not genius",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Close-up of Sprout's face, eyes glowing bright gold, a galaxy of glowing golden equations, atoms and stars swirling around his head.",
+      "start": 3.54,
+      "end": 6.92
+    },
+    {
+      "id": 3,
+      "anchor": "You understand everything",
+      "motion": "pan-right",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout floating in a cosmic space background surrounded by glowing symbols: planets, DNA spirals, atoms, alphabets of many languages, and math formulas orbiting him like a solar system.",
+      "start": 6.92,
+      "end": 13.57
+    },
+    {
+      "id": 4,
+      "anchor": "And by the end of the week",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Dramatic split composition: on the left Sprout standing heroically on a grassy hill with a glowing golden aura; on the right the same hill at dusk where Sprout looks thoughtful and a little sad, holding a sealed envelope.",
+      "start": 13.57,
+      "end": 21.29
+    },
+    {
+      "id": 5,
+      "anchor": "It starts at breakfast",
+      "motion": "zoom-in",
+      "chars": [
+        "grandpa"
+      ],
+      "sprout": true,
+      "prompt": "A cozy kitchen in the morning. Sprout sits at the breakfast table pouring cereal into a bowl. Grandpa sits across from him reading a newspaper.",
+      "start": 21.29,
+      "end": 22.8
+    },
+    {
+      "id": 6,
+      "anchor": "You pour your cereal, and you can see the math",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Close-up of Sprout pouring milk into a cereal bowl; glowing golden lines, angles and arrows trace the path of every cereal flake and milk splash, like a physics diagram in the air.",
+      "start": 22.8,
+      "end": 30.0
+    },
+    {
+      "id": 7,
+      "anchor": "You know the milk will hit",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout casually moving his elbow out of the way just as a little splash of milk lands on the table exactly where his elbow was, calm confident smile.",
+      "start": 30.0,
+      "end": 34.43
+    },
+    {
+      "id": 8,
+      "anchor": "Grandpa looks up from his newspaper",
+      "motion": "zoom-in",
+      "chars": [
+        "grandpa"
+      ],
+      "sprout": false,
+      "prompt": "Grandpa lowering his newspaper at the breakfast table, eyebrows raised, looking suspicious and amused.",
+      "start": 34.43,
+      "end": 39.23
+    },
+    {
+      "id": 9,
+      "anchor": "At school, your best friend Milo",
+      "motion": "pan-right",
+      "chars": [
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "A school hallway with lockers. Milo playfully tosses a scrambled Rubik's cube through the air toward Sprout.",
+      "start": 39.23,
+      "end": 43.45
+    },
+    {
+      "id": 10,
+      "anchor": "It lands in your hand already solved",
+      "motion": "zoom-in",
+      "chars": [
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "Sprout catching a perfectly solved Rubik's cube with a calm smile, golden sparkles around it, while Milo in the background stares with his jaw dropped.",
+      "start": 43.45,
+      "end": 47.9
+    },
+    {
+      "id": 11,
+      "anchor": "In math class",
+      "motion": "zoom-in",
+      "chars": [
+        "patel"
+      ],
+      "sprout": true,
+      "prompt": "A bright classroom. Ms. Patel walks down the rows handing out test papers. Sprout sits at his desk, already holding his finished test up in the air with a small smile.",
+      "start": 47.9,
+      "end": 53.48
+    },
+    {
+      "id": 12,
+      "anchor": "Then you raise your hand",
+      "motion": "zoom-in-slow",
+      "chars": [
+        "patel"
+      ],
+      "sprout": true,
+      "prompt": "Sprout raising his hand and pointing at an open textbook on his desk with a glowing red circle around one line; Ms. Patel leaning over his shoulder looking shocked.",
+      "start": 53.48,
+      "end": 60.88
+    },
+    {
+      "id": 13,
+      "anchor": "At lunch, you read every book",
+      "motion": "pan-left",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout in the school library surrounded by enormous towering stacks of books, flipping pages so fast the pages blur, glowing golden letters flowing from the books into his head.",
+      "start": 60.88,
+      "end": 68.04
+    },
+    {
+      "id": 14,
+      "anchor": "Milo stares at you with his sandwich",
+      "motion": "zoom-in",
+      "chars": [
+        "milo"
+      ],
+      "sprout": false,
+      "prompt": "Milo in the school cafeteria frozen with a sandwich halfway to his open mouth, eyes wide, completely stunned.",
+      "start": 68.04,
+      "end": 74.42
+    },
+    {
+      "id": 15,
+      "anchor": "On day two, you get bored",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "A science classroom. Sprout yawns and doodles on a paper napkin, writing a long glowing golden equation on it while other students do normal work.",
+      "start": 74.42,
+      "end": 81.75
+    },
+    {
+      "id": 16,
+      "anchor": "You write it on a napkin",
+      "motion": "zoom-in",
+      "chars": [
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "Milo holding up his phone to take a photo of the napkin covered in complex equations that Sprout is holding up, both kids grinning.",
+      "start": 81.75,
+      "end": 86.03
+    },
+    {
+      "id": 17,
+      "anchor": "By dinner, there are news vans",
+      "motion": "pan-right",
+      "chars": [],
+      "sprout": false,
+      "prompt": "A cozy suburban house at dusk with a row of news vans with satellite dishes parked outside and reporters with microphones and cameras crowding the front lawn.",
+      "start": 86.03,
+      "end": 88.95
+    },
+    {
+      "id": 18,
+      "anchor": "By the next morning, a chess grandmaster",
+      "motion": "zoom-in",
+      "chars": [
+        "grandmaster"
+      ],
+      "sprout": true,
+      "prompt": "Sprout sitting at a chess table across from the chess grandmaster. The grandmaster stares at the board in total shock with his hands on his head; Sprout calmly moves a piece for checkmate.",
+      "start": 88.95,
+      "end": 94.16
+    },
+    {
+      "id": 19,
+      "anchor": "He asks for your autograph",
+      "motion": "zoom-in",
+      "chars": [
+        "grandmaster"
+      ],
+      "sprout": true,
+      "prompt": "The chess grandmaster happily holding out a notepad and pen for Sprout to sign an autograph, Sprout looking a little embarrassed.",
+      "start": 94.16,
+      "end": 96.0
+    },
+    {
+      "id": 20,
+      "anchor": "Scientists call. Universities call",
+      "motion": "zoom-out",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout standing in his kitchen surrounded by several ringing phones floating around him with lightning-bolt ring lines, looking overwhelmed but smiling.",
+      "start": 96.0,
+      "end": 101.8
+    },
+    {
+      "id": 21,
+      "anchor": "You redesign it during lunch",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout in the cafeteria sketching a glowing rocket blueprint on the back of a juice box, while a scientist in a white lab coat watches over his shoulder in amazement.",
+      "start": 101.8,
+      "end": 106.73
+    },
+    {
+      "id": 22,
+      "anchor": "You are the smartest person",
+      "motion": "zoom-out",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout standing on a stage under a spotlight holding a big golden trophy shaped like a brain, golden confetti falling, cheering crowd silhouettes.",
+      "start": 106.73,
+      "end": 109.95
+    },
+    {
+      "id": 23,
+      "anchor": "And by day four, you are completely",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout slumped at his desk at home with his cheek on his hand, totally bored, half-closed eyes, a single slow-moving fly above him.",
+      "start": 109.95,
+      "end": 113.77
+    },
+    {
+      "id": 24,
+      "anchor": "Because here's the thing nobody tells you",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout sitting on his bed with glowing golden thought bubbles above his head that show tiny previews of the future: a clock, a movie ending, a punchline, a falling glass.",
+      "start": 113.77,
+      "end": 119.2
+    },
+    {
+      "id": 25,
+      "anchor": "Every joke, you know the punchline",
+      "motion": "zoom-in",
+      "chars": [
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "Milo laughing and gesturing mid-joke while Sprout sits next to him with a flat bored expression, mouthing the words along with him.",
+      "start": 119.2,
+      "end": 122.2
+    },
+    {
+      "id": 26,
+      "anchor": "Every movie, you know the ending",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout standing in a movie theater lobby in front of a movie poster, rolling his eyes, while a glowing thought bubble above him shows the movie's final scene.",
+      "start": 122.2,
+      "end": 125.19
+    },
+    {
+      "id": 27,
+      "anchor": "Milo tries a card trick on you",
+      "motion": "zoom-in",
+      "chars": [
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "Milo fanning out a deck of playing cards toward Sprout with a big grin; Sprout points at one specific card before Milo even offers it, Milo's grin turning to shock.",
+      "start": 125.19,
+      "end": 129.31
+    },
+    {
+      "id": 28,
+      "anchor": "People talk, and you already know",
+      "motion": "pan-right",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout walking down a busy school hallway while every student around him has a speech bubble, and Sprout already has glowing golden copies of each speech bubble floating above his own head.",
+      "start": 129.31,
+      "end": 133.08
+    },
+    {
+      "id": 29,
+      "anchor": "Ava from your class walks over",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "In the school hallway Ava walks up to Sprout with a friendly wave; Sprout opens his mouth to speak at the same moment.",
+      "start": 133.08,
+      "end": 140.26
+    },
+    {
+      "id": 30,
+      "anchor": "She walks away very confused",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "Ava walking away down the hallway, looking back over her shoulder with a very confused face and a big question mark floating above her head.",
+      "start": 140.26,
+      "end": 142.7
+    },
+    {
+      "id": 31,
+      "anchor": "At lunch, you sit alone",
+      "motion": "zoom-out",
+      "chars": [],
+      "sprout": true,
+      "prompt": "A wide view of a busy school cafeteria where every table is full of laughing kids, and Sprout sits completely alone at one long empty table in the middle with a sandwich.",
+      "start": 142.7,
+      "end": 151.45
+    },
+    {
+      "id": 32,
+      "anchor": "Nothing surprises you anymore",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Close-up of Sprout staring out of a rainy window, his eyes softly glowing gold, looking lonely, raindrops on the glass.",
+      "start": 151.45,
+      "end": 153.51
+    },
+    {
+      "id": 33,
+      "anchor": "Then, on day",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout walking along a path, suddenly stopping with wide eyes and a single glowing exclamation mark above his head.",
+      "start": 153.51,
+      "end": 156.98
+    },
+    {
+      "id": 34,
+      "anchor": "You're walking past the old dam",
+      "motion": "pan-right",
+      "chars": [],
+      "sprout": true,
+      "prompt": "A huge old concrete dam above a small cartoon town, holding back a large lake. Sprout stands tiny at the bottom of the dam looking up.",
+      "start": 156.98,
+      "end": 165.5
+    },
+    {
+      "id": 35,
+      "anchor": "You stop. You look at the water",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout looking up at the dam with glowing golden measurement lines, numbers and pressure arrows overlaid on the wall and the water, a tiny glowing red crack highlighted in the concrete.",
+      "start": 165.5,
+      "end": 171.03
+    },
+    {
+      "id": 36,
+      "anchor": "And in your head, the numbers line up",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Close-up of Sprout's face with glowing golden numbers swirling and then lining up into a single line in front of his eyes, his expression turning to fear.",
+      "start": 171.03,
+      "end": 173.63
+    },
+    {
+      "id": 37,
+      "anchor": "The dam will break on Friday",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": false,
+      "prompt": "A dramatic vision: a wall calendar page reading Friday with a big red circle, next to a clock showing 4:12, both glowing ominously over a dark stormy background.",
+      "start": 173.63,
+      "end": 181.0
+    },
+    {
+      "id": 38,
+      "anchor": "You run to the mayor's office",
+      "motion": "zoom-in",
+      "chars": [
+        "mayor"
+      ],
+      "sprout": true,
+      "prompt": "Inside a fancy town hall office, Sprout stands in front of a big desk, out of breath and waving his arms urgently. The mayor smiles and pats Sprout on the head.",
+      "start": 181.0,
+      "end": 188.58
+    },
+    {
+      "id": 39,
+      "anchor": "You show the engineers your math",
+      "motion": "pan-left",
+      "chars": [
+        "engineer"
+      ],
+      "sprout": true,
+      "prompt": "Sprout holding up a thick stack of pages covered in equations to two engineers in hard hats who look at a computer screen with a big green checkmark and shrug.",
+      "start": 188.58,
+      "end": 194.2
+    },
+    {
+      "id": 40,
+      "anchor": "You calculate it",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout at his bedroom desk late at night by lamp light, surrounded by mountains of paper covered in equations, every page ending with the same circled answer; papers flying everywhere.",
+      "start": 194.2,
+      "end": 200.35
+    },
+    {
+      "id": 41,
+      "anchor": "And for the first time all week",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout sitting on the floor of his dark bedroom hugging his knees, the golden glow around him flickering and dim.",
+      "start": 200.35,
+      "end": 205.17
+    },
+    {
+      "id": 42,
+      "anchor": "Scared.",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Extreme close-up of Sprout's frightened face, eyes wide and shiny, a single bead of sweat, dark blue background.",
+      "start": 205.17,
+      "end": 206.17
+    },
+    {
+      "id": 43,
+      "anchor": "Because you can solve anything",
+      "motion": "zoom-out",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout standing very small in front of a giant wall of grown-ups' legs and backs that are all turned away from him.",
+      "start": 206.17,
+      "end": 210.7
+    },
+    {
+      "id": 44,
+      "anchor": "So you stop trying to make them listen",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout standing up straight with a determined look, a glowing golden lightbulb appearing above his head.",
+      "start": 210.7,
+      "end": 212.66
+    },
+    {
+      "id": 45,
+      "anchor": "And you make them move",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout leaning over a big town map spread on his bedroom floor, drawing a glowing golden arrow from the town up to a big hill outside town.",
+      "start": 212.66,
+      "end": 214.14
+    },
+    {
+      "id": 46,
+      "anchor": "You plan the biggest event",
+      "motion": "zoom-out",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout standing proudly next to a big colorful poster on an easel showing a hill with a giant screen, pizza slices, ice cream cones and fireworks.",
+      "start": 214.14,
+      "end": 228.04
+    },
+    {
+      "id": 47,
+      "anchor": "Milo prints the flyers",
+      "motion": "pan-right",
+      "chars": [
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "Milo and Sprout in Milo's garage next to a printer spitting out a huge stream of colorful flyers; Milo carries an armful of flyers, grinning, while Sprout points at a town map with glowing routes.",
+      "start": 228.04,
+      "end": 234.68
+    },
+    {
+      "id": 48,
+      "anchor": "Friday comes. It's raining",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout standing alone on top of a big grassy hill in the rain, next to a giant empty screen and tables of pizza, looking worried at the empty road below.",
+      "start": 234.68,
+      "end": 239.14
+    },
+    {
+      "id": 49,
+      "anchor": "And then they do",
+      "motion": "zoom-out",
+      "chars": [
+        "grandpa",
+        "mayor"
+      ],
+      "sprout": true,
+      "prompt": "The big hill now packed with the whole town: families, teachers, kids with umbrellas eating pizza in the rain; Grandpa and the mayor in the crowd; Sprout at the front amazed.",
+      "start": 239.14,
+      "end": 246.34
+    },
+    {
+      "id": 50,
+      "anchor": "410, 411",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": false,
+      "prompt": "Close-up of a big town clock tower in the rain, its hands pointing at 4:11, dark stormy clouds behind it.",
+      "start": 246.34,
+      "end": 247.1
+    },
+    {
+      "id": 51,
+      "anchor": "412. Below",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout on the hill looking down toward the dam in the distance, rain falling, holding his breath, the whole crowd behind him silent.",
+      "start": 247.1,
+      "end": 249.66
+    },
+    {
+      "id": 52,
+      "anchor": "Below you, with a sound like thunder",
+      "motion": "zoom-out",
+      "chars": [],
+      "sprout": false,
+      "prompt": "The old concrete dam bursting open in the distance with a giant explosion of water, huge waves pouring out, lightning in the stormy sky.",
+      "start": 249.66,
+      "end": 253.74
+    },
+    {
+      "id": 53,
+      "anchor": "The water rushes through the empty streets",
+      "motion": "pan-right",
+      "chars": [],
+      "sprout": false,
+      "prompt": "A view from above of the cartoon town as a flood of water rushes through completely empty streets, past an empty school and empty houses, nobody in sight.",
+      "start": 253.74,
+      "end": 258.89
+    },
+    {
+      "id": 54,
+      "anchor": "And the whole town stands on the hill",
+      "motion": "zoom-out",
+      "chars": [
+        "grandpa"
+      ],
+      "sprout": true,
+      "prompt": "The whole town standing safely on top of the hill in the rain, watching the flood below, holding umbrellas; Sprout in front with Grandpa's hand on his shoulder.",
+      "start": 258.89,
+      "end": 263.59
+    },
+    {
+      "id": 55,
+      "anchor": "Nobody says anything for a long time",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": true,
+      "prompt": "A quiet close shot of the crowd on the hill, wet faces in shock and awe, Sprout in the middle.",
+      "start": 263.59,
+      "end": 266.13
+    },
+    {
+      "id": 56,
+      "anchor": "Then the mayor turns around",
+      "motion": "zoom-in",
+      "chars": [
+        "mayor"
+      ],
+      "sprout": true,
+      "prompt": "The mayor slowly turning around to look at Sprout, rain dripping from his hat, eyes full of gratitude and shame, Sprout looking up at him.",
+      "start": 266.13,
+      "end": 268.53
+    },
+    {
+      "id": 57,
+      "anchor": "Grandpa doesn't say anything at all",
+      "motion": "zoom-in",
+      "chars": [
+        "grandpa"
+      ],
+      "sprout": true,
+      "prompt": "Grandpa hugging Sprout tightly in the rain, eyes closed, the little green sprout on Sprout's head comically squished flat.",
+      "start": 268.53,
+      "end": 274.2
+    },
+    {
+      "id": 58,
+      "anchor": "That night, you sit on your bed",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout sitting on his bed at night in pajamas, moonlight through the window, thinking quietly.",
+      "start": 274.2,
+      "end": 277.92
+    },
+    {
+      "id": 59,
+      "anchor": "And you realize there was one thing",
+      "motion": "zoom-in",
+      "chars": [
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "Sprout on his bed with a glowing golden thought bubble showing Milo smiling and holding an armful of flyers.",
+      "start": 277.92,
+      "end": 282.28
+    },
+    {
+      "id": 60,
+      "anchor": "When nobody believed you",
+      "motion": "pan-left",
+      "chars": [
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "A warm memory shot: Milo running through the rainy streets handing out colorful flyers door to door, while grown-ups in the background shake their heads.",
+      "start": 282.28,
+      "end": 292.28
+    },
+    {
+      "id": 61,
+      "anchor": "He just believed you",
+      "motion": "zoom-in",
+      "chars": [
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "Milo and Sprout sitting side by side on the hill, Milo giving Sprout a big thumbs up and a fist bump, warm golden light.",
+      "start": 292.28,
+      "end": 293.86
+    },
+    {
+      "id": 62,
+      "anchor": "Out of everything in the universe",
+      "motion": "zoom-out",
+      "chars": [
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "Sprout and Milo sitting on a grassy hill under a huge starry sky full of glowing galaxies, tiny compared to the universe.",
+      "start": 293.86,
+      "end": 298.46
+    },
+    {
+      "id": 63,
+      "anchor": "The next morning, you wake up",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout waking up in bed in the morning sunlight, rubbing his eyes, no golden glow anymore.",
+      "start": 298.46,
+      "end": 301.71
+    },
+    {
+      "id": 64,
+      "anchor": "You look at the cereal",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Close-up of Sprout looking down at a perfectly normal bowl of cereal, blinking, no glowing lines at all.",
+      "start": 301.71,
+      "end": 304.65
+    },
+    {
+      "id": 65,
+      "anchor": "Milo tosses you the Rubik's cube",
+      "motion": "zoom-in",
+      "chars": [
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "A Rubik's cube bouncing off the top of Sprout's head with a little cartoon bonk star, Milo laughing in the background.",
+      "start": 304.65,
+      "end": 308.18
+    },
+    {
+      "id": 66,
+      "anchor": "He tells you a joke",
+      "motion": "zoom-in",
+      "chars": [
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "Sprout laughing so hard at the breakfast table that milk sprays out of his nose, Milo laughing beside him, both doubled over.",
+      "start": 308.18,
+      "end": 314.36
+    },
+    {
+      "id": 67,
+      "anchor": "Your IQ is normal again",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout smiling happily and peacefully at the kitchen window in warm morning light.",
+      "start": 314.36,
+      "end": 316.51
+    },
+    {
+      "id": 68,
+      "anchor": "And then you see it",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout discovering a folded handwritten note and a sealed envelope with a red wax seal on his bedroom desk, eyes wide with curiosity.",
+      "start": 316.51,
+      "end": 327.8
+    },
+    {
+      "id": 69,
+      "anchor": "And under that, a sealed envelope",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": false,
+      "prompt": "Close-up of a mysterious sealed envelope with a glowing golden wax seal, softly glowing on a wooden desk.",
+      "start": 327.8,
+      "end": 335.43
+    },
+    {
+      "id": 70,
+      "anchor": "So here's my question for you",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Sprout looking directly at the viewer with a curious grin, holding the sealed envelope up next to his face, golden sparkles around it.",
+      "start": 335.43,
+      "end": 343.34
+    },
+    {
+      "id": 71,
+      "anchor": "And subscribe, because there's a new",
+      "motion": "zoom-out",
+      "chars": [
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "Sprout and Milo waving goodbye at the viewer from the top of the sunny hill above the cartoon town, a bright happy sky.",
+      "start": 343.34,
+      "end": 349.65
+    }
+  ]
+}
