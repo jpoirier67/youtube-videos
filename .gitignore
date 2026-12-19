@@ -16,3 +16,4 @@ __pycache__
 # Local previews
 *-preview.mp3
 videos/*/preview-*.mp4
+.claude/settings.local.json
