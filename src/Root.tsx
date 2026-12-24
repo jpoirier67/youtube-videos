@@ -5,6 +5,7 @@ import { StopTime } from "./stop-time/StopTime";
 import { ReadMinds } from "./read-minds/ReadMinds";
 import { CrushFeels } from "./crush-feels/CrushFeels";
 import { InfiniteIQ } from "./infinite-iq/InfiniteIQ";
+import { BodySwap } from "./body-swap/BodySwap";
 
 // A Short lasts exactly as long as its clip.
 const shortMetadata: CalculateMetadataFunction<ShortProps> = ({ props }) => ({
@@ -42,6 +43,14 @@ export const RemotionRoot: React.FC = () => {
         id="InfiniteIQ"
         component={InfiniteIQ}
         durationInFrames={Math.round(349.9 * 30)}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="BodySwap"
+        component={BodySwap}
+        durationInFrames={Math.round(266.9 * 30)}
         fps={30}
         width={1920}
         height={1080}
@@ -168,6 +177,30 @@ export const RemotionRoot: React.FC = () => {
           durationInFrames={1}
           calculateMetadata={shortMetadata}
           defaultProps={{ ...props, video: "infinite-iq" as const }}
+        />
+      ))}
+      {/* Shorts from video 5 */}
+      {[
+        { id: "Short5-Wake", start: 0, end: 29.1, hook: "You woke up in your CRUSH'S body 😱" },
+        { id: "Short5-Ponytail", start: 29.1, end: 54.2, hook: "Day 1 in your crush's body 💀" },
+        { id: "Short5-Glare", start: 54.2, end: 77.0, hook: "Then YOU walk into school… 😤" },
+        { id: "Short5-Hug", start: 77.0, end: 102.7, hook: "She hugged your best friend… in YOUR body 😭" },
+        { id: "Short5-Perfect", start: 102.7, end: 129.7, hook: "Your crush's life is NOT what you think 🥺" },
+        { id: "Short5-Notebook", start: 129.7, end: 154.1, hook: "She found your secret notebook 📓😳" },
+        { id: "Short5-Recital", start: 154.1, end: 188.8, hook: "You can't play piano. 300 people are watching. 😰" },
+        { id: "Short5-Duet", start: 188.8, end: 220.9, hook: "She climbed on stage to save you 🎹" },
+        { id: "Short5-Drawing", start: 220.9, end: 266.9, hook: "What she drew in your notebook… 💚" },
+      ].map(({ id, ...props }) => (
+        <Composition
+          key={id}
+          id={id}
+          component={Short}
+          fps={30}
+          width={1080}
+          height={1920}
+          durationInFrames={1}
+          calculateMetadata={shortMetadata}
+          defaultProps={{ ...props, video: "body-swap" as const }}
         />
       ))}
     </>

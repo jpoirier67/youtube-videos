@@ -1,0 +1,889 @@
+{
+  "title": "What If You Swapped Bodies With Your Crush?",
+  "scenes": [
+    {
+      "id": 1,
+      "anchor": "One morning, you wake up",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: A cozy girl's bedroom at sunrise. Ava stands in front of a mirror screaming in shock with both hands on her cheeks, eyes huge.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 0.0,
+      "end": 4.27
+    },
+    {
+      "id": 2,
+      "anchor": "Because the face screaming back",
+      "motion": "zoom-in-slow",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Close-up of a bedroom mirror: Ava's terrified face reflected in it, mouth wide open in a scream.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 4.27,
+      "end": 6.99
+    },
+    {
+      "id": 3,
+      "anchor": "It's Ava's. Your crush",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava staring down at her own hands in total disbelief, then at her purple sweater sleeves, sweat drops flying.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 6.99,
+      "end": 11.43
+    },
+    {
+      "id": 4,
+      "anchor": "And somewhere across town",
+      "motion": "pan-right",
+      "chars": [
+        "sprout-her"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head.\n\nScene: Split view of a cartoon town at sunrise; on the far side, Sprout sits up in his messy bed, looking at his own hands in horror, mouth open in a scream.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 11.43,
+      "end": 15.38
+    },
+    {
+      "id": 5,
+      "anchor": "Last night, you both wished",
+      "motion": "zoom-out",
+      "chars": [],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: A magical night sky over a small cartoon town, one giant glowing shooting star streaking across, leaving a rainbow trail of sparkles.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 15.38,
+      "end": 18.9
+    },
+    {
+      "id": 6,
+      "anchor": "You wished you could understand her",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout at night on his bedroom windowsill, eyes closed, hands clasped, making a wish at a shooting star, a dreamy pink thought bubble showing Ava.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 18.9,
+      "end": 20.88
+    },
+    {
+      "id": 7,
+      "anchor": "She wished she could get away",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Ava at night on her own windowsill looking tired, hands clasped, wishing on the same shooting star, a stack of homework and sheet music behind her.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 20.88,
+      "end": 24.72
+    },
+    {
+      "id": 8,
+      "anchor": "The universe heard both of you",
+      "motion": "zoom-out",
+      "chars": [],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: The shooting star splitting into two glowing beams, one pink and one green, that cross over each other and swap places above two houses.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 24.72,
+      "end": 29.1
+    },
+    {
+      "id": 9,
+      "anchor": "First problem: the ponytail",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava at a vanity mirror, struggling with a hairbrush and a hair tie, her long black hair tangled around her arms, tongue out in concentration.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 29.1,
+      "end": 34.27
+    },
+    {
+      "id": 10,
+      "anchor": "Ten minutes later, it looks like",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava with a hilariously messy giant lopsided ponytail sticking out sideways like a fuzzy squirrel tail, proud thumbs up.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 34.27,
+      "end": 38.07
+    },
+    {
+      "id": 11,
+      "anchor": "Her mom walks in, stares at you",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you",
+        "avamom"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body. Ava's mom: a cartoon woman in the same round-headed style, long black hair, a green blouse.\n\nScene: Ava's mom frozen in the bedroom doorway holding a laundry basket, staring at Ava's disaster ponytail, slowly stepping backward.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 38.07,
+      "end": 42.45
+    },
+    {
+      "id": 12,
+      "anchor": "Second problem: her phone",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava holding a pink phone at arm's length as it buzzes wildly, little vibration lines shooting out of it.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 42.45,
+      "end": 48.29
+    },
+    {
+      "id": 13,
+      "anchor": "messages from one group chat",
+      "motion": "zoom-in-slow",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Close-up of a phone screen overflowing with dozens of colorful chat bubbles and heart emojis pouring out of the screen like a waterfall, Ava's overwhelmed face behind it.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 48.29,
+      "end": 51.91
+    },
+    {
+      "id": 14,
+      "anchor": "How does anyone live like this",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava flopped face-down on her bed, the phone buzzing next to her head, arms spread out in exhaustion.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 51.91,
+      "end": 54.25
+    },
+    {
+      "id": 15,
+      "anchor": "You walk into school as Ava",
+      "motion": "pan-right",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava walking stiffly and awkwardly into a bright school hallway with lockers, arms swinging like a robot, students glancing at her.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 54.25,
+      "end": 56.39
+    },
+    {
+      "id": 16,
+      "anchor": "And then the doors open, and in walks",
+      "motion": "zoom-in",
+      "chars": [
+        "sprout-her"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head.\n\nScene: The school doors bursting open with dramatic light behind; Sprout stomps in with his teal hoodie on inside out, his hair leaf sticking straight up, a furious glare.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 56.39,
+      "end": 63.64
+    },
+    {
+      "id": 17,
+      "anchor": "And your own face is glaring",
+      "motion": "zoom-in-slow",
+      "chars": [
+        "sprout-her"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head.\n\nScene: Close-up of Sprout with an intense, angry glare and narrowed eyes, arms crossed, looking ready to fight.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 63.64,
+      "end": 67.14
+    },
+    {
+      "id": 18,
+      "anchor": "She grabs your arm, drags you",
+      "motion": "pan-left",
+      "chars": [
+        "sprout-her",
+        "ava-you"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head. Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Sprout grabbing Ava by the arm and dragging her down the hallway toward a janitor's closet door, Ava stumbling along.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 67.14,
+      "end": 71.22
+    },
+    {
+      "id": 19,
+      "anchor": "Okay. New rules",
+      "motion": "zoom-in",
+      "chars": [
+        "sprout-her",
+        "ava-you"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head. Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Inside a cramped janitor's closet full of mops and buckets, a single hanging lightbulb; Sprout points sternly at Ava, whispering seriously, Ava nodding nervously.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 71.22,
+      "end": 77.05
+    },
+    {
+      "id": 20,
+      "anchor": "It lasts about four minutes",
+      "motion": "zoom-out",
+      "chars": [],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: A cheerful school cafeteria at lunchtime, long tables full of kids, trays of food, bright windows.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 77.05,
+      "end": 79.07
+    },
+    {
+      "id": 21,
+      "anchor": "At lunch, you sit at her table",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you",
+        "friends"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body. Ava's three friends: cartoon girls in the same round-headed style, one with blonde pigtails and a yellow shirt, one with short red hair and a blue shirt, one with curly brown hair and an orange shirt.\n\nScene: Ava sitting at a lunch table with her three girl friends, cramming an entire slice of pizza folded in half into her mouth, cheeks puffed out.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 79.07,
+      "end": 85.26
+    },
+    {
+      "id": 22,
+      "anchor": "Her friends go completely silent",
+      "motion": "zoom-in",
+      "chars": [
+        "friends"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava's three friends: cartoon girls in the same round-headed style, one with blonde pigtails and a yellow shirt, one with short red hair and a blue shirt, one with curly brown hair and an orange shirt.\n\nScene: Ava's three friends at the lunch table frozen mid-bite, staring in shock with wide eyes, one dropping her fork.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 85.26,
+      "end": 88.04
+    },
+    {
+      "id": 23,
+      "anchor": "Across the cafeteria, Ava, in your body",
+      "motion": "pan-right",
+      "chars": [
+        "sprout-her",
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head. Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Across the cafeteria, Sprout sits down next to Milo with a big sweet smile, sitting very politely with perfect posture.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 88.04,
+      "end": 92.6
+    },
+    {
+      "id": 24,
+      "anchor": "So she sits down next to Milo",
+      "motion": "zoom-in",
+      "chars": [
+        "sprout-her",
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head. Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout giving Milo a big warm hug at the lunch table; Milo stiff as a board with shocked wide eyes.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 92.6,
+      "end": 96.85
+    },
+    {
+      "id": 25,
+      "anchor": "Milo has never been hugged",
+      "motion": "zoom-in-slow",
+      "chars": [
+        "milo"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Close-up of Milo's stunned face mid-hug, sweating, eyes darting, completely confused.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 96.85,
+      "end": 100.47
+    },
+    {
+      "id": 26,
+      "anchor": "He just pats her head like a dog",
+      "motion": "zoom-in",
+      "chars": [
+        "sprout-her",
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head. Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Milo awkwardly patting the top of Sprout's head with one hand like a puppy, while Sprout smiles happily.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 100.47,
+      "end": 102.67
+    },
+    {
+      "id": 27,
+      "anchor": "But by sixth period, something changes",
+      "motion": "zoom-in-slow",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava sitting alone at a classroom desk by a window in the late afternoon light, looking thoughtful, chin on her hand.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 102.67,
+      "end": 105.09
+    },
+    {
+      "id": 28,
+      "anchor": "Because when you're living someone",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava looking at her reflection in the classroom window; the reflection softly glows, thoughtful and kind expression.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 105.09,
+      "end": 110.23
+    },
+    {
+      "id": 29,
+      "anchor": "Ava's day is a lot",
+      "motion": "zoom-out",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava standing in the middle of a swirl of floating icons around her: homework sheets, a piano, buzzing phones, a calendar, a clock.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 110.23,
+      "end": 112.38
+    },
+    {
+      "id": 30,
+      "anchor": "Her little brother needs help",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you",
+        "brother"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body. Ava's little brother: a small cartoon boy in the same round-headed style, black hair, striped shirt.\n\nScene: A kitchen table after school; Ava's little brother tugs her sleeve and holds up a confusing math worksheet, Ava looking tired.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 112.38,
+      "end": 114.44
+    },
+    {
+      "id": 31,
+      "anchor": "Her piano teacher texts her twice",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava looking at her phone showing two piano-note icons, a sheet of piano music lying on the table next to her.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 114.44,
+      "end": 116.52
+    },
+    {
+      "id": 32,
+      "anchor": "Her friends need her to fix",
+      "motion": "pan-right",
+      "chars": [
+        "ava-you",
+        "friends"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body. Ava's three friends: cartoon girls in the same round-headed style, one with blonde pigtails and a yellow shirt, one with short red hair and a blue shirt, one with curly brown hair and an orange shirt.\n\nScene: Ava's three friends crowding around her, all talking at once with stormy little rain clouds over their heads, Ava in the middle.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 116.52,
+      "end": 118.94
+    },
+    {
+      "id": 33,
+      "anchor": "Everybody needs something from Ava",
+      "motion": "zoom-out",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava standing small in the center while dozens of hands reach toward her from every side holding papers, phones and books.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 118.94,
+      "end": 120.86
+    },
+    {
+      "id": 34,
+      "anchor": "And not one person asks her",
+      "motion": "zoom-in-slow",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava sitting alone on a school bench, a little gray cloud above her head, everyone else walking past without looking.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 120.86,
+      "end": 123.82
+    },
+    {
+      "id": 35,
+      "anchor": "You always thought she had the perfect life",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: A bright sparkly picture-frame image of Ava smiling perfectly with trophies, flowers and friends, like a magazine cover.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 123.82,
+      "end": 126.24
+    },
+    {
+      "id": 36,
+      "anchor": "Turns out, she's just really good",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: The same sparkly picture frame cracking down the middle, revealing behind it Ava looking tired and stressed with a pile of to-do lists.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 126.24,
+      "end": 129.7
+    },
+    {
+      "id": 37,
+      "anchor": "Meanwhile, Ava is having her own discovery",
+      "motion": "pan-right",
+      "chars": [
+        "sprout-her"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head.\n\nScene: Sprout in Sprout's messy bedroom, crawling on the floor searching under the bed for a phone charger.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 129.7,
+      "end": 135.33
+    },
+    {
+      "id": 38,
+      "anchor": "And she finds your notebook",
+      "motion": "zoom-in",
+      "chars": [
+        "sprout-her"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head.\n\nScene: Sprout pulling a battered green notebook out from under a pile of clothes, curious expression.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 135.33,
+      "end": 136.83
+    },
+    {
+      "id": 39,
+      "anchor": "The one you don't let anybody see",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: Close-up of a battered green notebook with a red warning-stripe sticker and a little padlock doodle on the cover.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 136.83,
+      "end": 138.99
+    },
+    {
+      "id": 40,
+      "anchor": "The one with her name in the margins",
+      "motion": "zoom-in",
+      "chars": [
+        "sprout-her"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head.\n\nScene: Sprout opening the notebook, pages full of tiny hand-drawn pink hearts and doodles of a girl with a ponytail and red headband in the margins, his cheeks turning bright red.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 138.99,
+      "end": 143.9
+    },
+    {
+      "id": 41,
+      "anchor": "That night, your phone buzzes",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava lying in bed at night in a dark bedroom, her phone lighting up her face with a glowing blue screen.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 143.9,
+      "end": 147.24
+    },
+    {
+      "id": 42,
+      "anchor": "It's a message from your number",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: Close-up of a glowing phone in the dark showing a single chat bubble with a small drawing of a notebook icon, ominous mood.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 147.24,
+      "end": 152.11
+    },
+    {
+      "id": 43,
+      "anchor": "You don't sleep at all",
+      "motion": "zoom-out",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava wide awake in bed at night, staring at the ceiling with huge eyes, the clock on the nightstand glowing, moonlight through the window.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 152.11,
+      "end": 154.11
+    },
+    {
+      "id": 44,
+      "anchor": "The next morning is Friday",
+      "motion": "pan-right",
+      "chars": [],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: The front of a grand school auditorium building in the morning with a big banner shape showing a piano icon and music notes.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 154.11,
+      "end": 155.83
+    },
+    {
+      "id": 45,
+      "anchor": "And Friday is the day of Ava's big piano",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: A shiny black grand piano alone on a big stage under a single spotlight, red curtains on each side.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 155.83,
+      "end": 162.89
+    },
+    {
+      "id": 46,
+      "anchor": "You can't play piano",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava staring at a piano keyboard in panic, sweat drops flying, holding up her hands like she has never seen a piano before.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 162.89,
+      "end": 164.47
+    },
+    {
+      "id": 47,
+      "anchor": "You can barely play the kazoo",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava blowing a tiny kazoo with cheeks puffed, a sad squeaky little musical note coming out, looking embarrassed.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 164.47,
+      "end": 166.55
+    },
+    {
+      "id": 48,
+      "anchor": "You beg her to switch back",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you",
+        "sprout-her"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body. In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head.\n\nScene: Backstage behind a red curtain, Ava on her knees begging and clutching Sprout's hoodie, Sprout throwing his hands up helplessly.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 166.55,
+      "end": 171.33
+    },
+    {
+      "id": 49,
+      "anchor": "So you walk onto that stage",
+      "motion": "zoom-out",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava in a fancy blue recital dress walking nervously onto a huge stage, a crowd of hundreds of audience silhouettes filling the dark auditorium.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 171.33,
+      "end": 177.48
+    },
+    {
+      "id": 50,
+      "anchor": "And you sit down at the piano",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava sitting at the grand piano under the spotlight, her hands hovering over the keys and shaking with little wobble lines.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 177.48,
+      "end": 181.08
+    },
+    {
+      "id": 51,
+      "anchor": "You look out at the crowd",
+      "motion": "pan-left",
+      "chars": [],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: View from the stage looking out at a dark auditorium full of audience silhouettes, a few faces lit by the stage light.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 181.08,
+      "end": 182.62
+    },
+    {
+      "id": 52,
+      "anchor": "And in the front row, in your body",
+      "motion": "zoom-in",
+      "chars": [
+        "sprout-her"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head.\n\nScene: Sprout sitting in the front row of the auditorium, leaning forward with a determined, encouraging look.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 182.62,
+      "end": 186.14
+    },
+    {
+      "id": 53,
+      "anchor": "And she's mouthing every single note",
+      "motion": "zoom-in-slow",
+      "chars": [
+        "sprout-her"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head.\n\nScene: Close-up of Sprout in the front row mouthing words and moving his fingers in the air like playing piano, little glowing music notes floating from his fingers.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 186.14,
+      "end": 188.84
+    },
+    {
+      "id": 54,
+      "anchor": "You play the first line",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you"
+      ],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Ava hitting the piano keys awkwardly, crooked broken jagged music notes flying out of the piano, wincing.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 188.84,
+      "end": 191.64
+    },
+    {
+      "id": 55,
+      "anchor": "Somebody coughs",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: An audience member in the dark crowd coughing into a fist, others awkwardly shifting in their seats.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 191.64,
+      "end": 192.86
+    },
+    {
+      "id": 56,
+      "anchor": "And then, from the front row",
+      "motion": "pan-right",
+      "chars": [
+        "sprout-her"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head.\n\nScene: Sprout standing up from the front row and climbing the steps onto the stage, the spotlight following him, the crowd gasping.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 192.86,
+      "end": 196.08
+    },
+    {
+      "id": 57,
+      "anchor": "Ava climbs up on stage, sits down",
+      "motion": "zoom-in",
+      "chars": [
+        "sprout-her",
+        "ava-you"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head. Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Sprout sitting down on the piano bench right next to Ava, both of them side by side at the grand piano, Sprout placing his hands on the keys.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 196.08,
+      "end": 201.31
+    },
+    {
+      "id": 58,
+      "anchor": "And for the next three minutes",
+      "motion": "zoom-in-slow",
+      "chars": [
+        "sprout-her",
+        "ava-you"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head. Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Sprout and Ava playing a duet at the grand piano together, four hands on the keys, beautiful glowing colorful music notes swirling up into the air around them.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 201.31,
+      "end": 204.71
+    },
+    {
+      "id": 59,
+      "anchor": "Her body, your hands",
+      "motion": "zoom-in",
+      "chars": [
+        "sprout-her",
+        "ava-you"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head. Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Close-up of four hands on piano keys, one pair in teal hoodie sleeves and one pair in blue dress sleeves, glowing golden notes rising.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 204.71,
+      "end": 208.61
+    },
+    {
+      "id": 60,
+      "anchor": "It's a little messy",
+      "motion": "zoom-out",
+      "chars": [
+        "sprout-her",
+        "ava-you"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head. Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body.\n\nScene: Wide shot of the stage: Sprout and Ava laughing while playing the piano together, a few silly crooked notes mixed with beautiful glowing ones.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 208.61,
+      "end": 211.09
+    },
+    {
+      "id": 61,
+      "anchor": "And it is the most beautiful thing",
+      "motion": "zoom-out",
+      "chars": [],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: The audience in the dark auditorium completely mesmerized, faces glowing in warm golden light from the floating music notes above them.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 211.09,
+      "end": 214.85
+    },
+    {
+      "id": 62,
+      "anchor": "The whole room stands up",
+      "motion": "zoom-out",
+      "chars": [],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: The whole auditorium audience on its feet giving a standing ovation, clapping and cheering, flowers flying toward the stage.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 214.85,
+      "end": 216.69
+    },
+    {
+      "id": 63,
+      "anchor": "And for the first time all day, Ava",
+      "motion": "zoom-in",
+      "chars": [
+        "sprout-her"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head.\n\nScene: Close-up of Sprout on stage beaming the happiest real smile, eyes sparkling with happy tears, spotlight on him.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 216.69,
+      "end": 220.88
+    },
+    {
+      "id": 64,
+      "anchor": "That night, you both stand",
+      "motion": "zoom-out",
+      "chars": [
+        "ava-you",
+        "sprout-her"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body. In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head.\n\nScene: Ava and Sprout standing side by side on top of a grassy hill at night, looking up at a starry sky over the twinkling cartoon town.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 220.88,
+      "end": 224.62
+    },
+    {
+      "id": 65,
+      "anchor": "Another shooting star crosses",
+      "motion": "pan-right",
+      "chars": [
+        "ava-you",
+        "sprout-her"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body. In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head.\n\nScene: A giant glowing shooting star streaking across the night sky above the hill, Ava and Sprout seen from behind pointing up at it.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 224.62,
+      "end": 226.9
+    },
+    {
+      "id": 66,
+      "anchor": "This time, you both wish",
+      "motion": "zoom-in",
+      "chars": [
+        "ava-you",
+        "sprout-her"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: Ava: a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater (unless the scene says otherwise). A tiny glowing green two-leaf sprout floats just above her head, showing that Sprout's mind is inside her body. In this scene Sprout's body has Ava's mind inside: draw Sprout exactly as in the reference, plus a tiny glowing pink heart floating just above his head.\n\nScene: Ava and Sprout on the hill with eyes closed and hands clasped making a wish together, the shooting star's glow lighting them up.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 226.9,
+      "end": 229.76
+    },
+    {
+      "id": 67,
+      "anchor": "Flash. You blink",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: A huge bright flash of white and rainbow light bursting over the hill, sparkles exploding outward.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 229.76,
+      "end": 231.44
+    },
+    {
+      "id": 68,
+      "anchor": "You look down. Your hoodie",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout looking down at his own teal hoodie and sneakers in amazement, patting himself, big relieved grin.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 231.44,
+      "end": 235.28
+    },
+    {
+      "id": 69,
+      "anchor": "You're you again",
+      "motion": "zoom-out",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Sprout and Ava on the hill at night facing each other, both laughing with relief and pointing at themselves, sparkles fading around them.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 235.28,
+      "end": 236.34
+    },
+    {
+      "id": 70,
+      "anchor": "The next morning, at your locker",
+      "motion": "pan-right",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: A school hallway in the morning; Sprout at his locker as Ava walks up to him holding the green notebook behind her back.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 236.34,
+      "end": 239.44
+    },
+    {
+      "id": 71,
+      "anchor": "She doesn't say anything",
+      "motion": "zoom-in",
+      "chars": [
+        "ava"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Ava handing the green notebook to Sprout with a small shy smile, Sprout frozen, cheeks bright red.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 239.44,
+      "end": 243.52
+    },
+    {
+      "id": 72,
+      "anchor": "You open it to the last page",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout opening the green notebook in the hallway, holding it close, eyes wide.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 243.52,
+      "end": 245.5
+    },
+    {
+      "id": 73,
+      "anchor": "Under all your little hearts",
+      "motion": "zoom-in-slow",
+      "chars": [],
+      "sprout": false,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: Close-up of a notebook page covered in tiny pink doodled hearts, and at the bottom a new pink drawing of a heart with two little green leaves sprouting from the top, glowing softly.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 245.5,
+      "end": 253.01
+    },
+    {
+      "id": 74,
+      "anchor": "So here's my question for you",
+      "motion": "zoom-in",
+      "chars": [],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nScene: Sprout looking directly at the viewer with a shy grin, holding the open notebook up to show the heart-with-leaves drawing.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 253.01,
+      "end": 260.52
+    },
+    {
+      "id": 75,
+      "anchor": "And subscribe, because there's a new",
+      "motion": "zoom-out",
+      "chars": [
+        "ava",
+        "milo"
+      ],
+      "sprout": true,
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers.\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater. Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout, Ava and Milo waving goodbye at the viewer from the top of the sunny hill above the cartoon town, a bright happy sky.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 260.52,
+      "end": 266.94
+    }
+  ]
+}
