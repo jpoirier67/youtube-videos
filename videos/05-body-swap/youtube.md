@@ -60,8 +60,8 @@ Each Short's description links to the full episode. In YouTube Studio, also set 
 | Short5-Ponytail.mp4 | Day 1 in your crush's body: the ponytail 💀 #shorts | Sun Dec 27, 5 PM ET | https://www.youtube.com/watch?v=ZMTZQkXowcY |
 | Short5-Glare.mp4 | Then YOU walk into school… 😤 #shorts | Mon Dec 28, 5 PM ET | https://www.youtube.com/watch?v=pCJwHMPnjS4 |
 | Short5-Hug.mp4 | She hugged your best friend… in YOUR body 😭 #shorts | Tue Dec 29, 5 PM ET | https://www.youtube.com/watch?v=TJpWtioB62M |
-| Short5-Perfect.mp4 | Your crush's life is NOT what you think 🥺 #shorts | Wed Dec 30, 5 PM ET |  |
-| Short5-Notebook.mp4 | She found your secret notebook 📓😳 #shorts | Thu Dec 31, 5 PM ET |  |
-| Short5-Recital.mp4 | You can't play piano. 300 people are watching. 😰 #shorts | Fri Jan 1, 5 PM ET |  |
+| Short5-Perfect.mp4 | Your crush's life is NOT what you think 🥺 #shorts | Wed Dec 30, 5 PM ET | https://www.youtube.com/watch?v=fYK9zSNgxtI |
+| Short5-Notebook.mp4 | She found your secret notebook 📓😳 #shorts | Thu Dec 31, 5 PM ET | https://www.youtube.com/watch?v=SCVEgeJSEA8 |
+| Short5-Recital.mp4 | You can't play piano. 300 people are watching. 😰 #shorts | Fri Jan 1, 5 PM ET | https://www.youtube.com/watch?v=jxsXNUsEOEo |
 | Short5-Duet.mp4 | She climbed on stage to save you 🎹 #shorts | Sat Jan 2, 5 PM ET |  |
 | Short5-Drawing.mp4 | What she drew in your notebook… 💚 #shorts | Sun Jan 3, 5 PM ET |  |
