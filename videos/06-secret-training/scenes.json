@@ -7,7 +7,9 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout standing in a dark school library at night, lit by a mysterious green glow coming from behind a bookshelf, eyes wide with curiosity.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout standing in a dark school library at night, lit by a mysterious green glow coming from behind a bookshelf, eyes wide with curiosity.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 0.0,
+      "end": 3.14
     },
     {
       "id": 2,
@@ -15,7 +17,9 @@
       "motion": "zoom-in-slow",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: A split image: on the left Sprout as he is now, on the right the same Sprout glowing with golden energy in a martial-arts stance, a big full moon behind both.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: A split image: on the left Sprout as he is now, on the right the same Sprout glowing with golden energy in a martial-arts stance, a big full moon behind both.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 3.14,
+      "end": 4.92
     },
     {
       "id": 3,
@@ -23,7 +27,9 @@
       "motion": "pan-right",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout at the family dinner table smiling innocently while his cartoon mom and dad eat spaghetti, completely unaware, a tiny golden sparkle around Sprout.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout at the family dinner table smiling innocently while his cartoon mom and dad eat spaghetti, completely unaware, a tiny golden sparkle around Sprout.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 4.92,
+      "end": 7.17
     },
     {
       "id": 4,
@@ -33,7 +39,9 @@
         "milo"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout and Milo walking to school side by side, Milo chatting happily, Sprout with a small secret smirk.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout and Milo walking to school side by side, Milo chatting happily, Sprout with a small secret smirk.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 7.17,
+      "end": 8.37
     },
     {
       "id": 5,
@@ -43,7 +51,9 @@
         "ava"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Ava walking past Sprout in a school hallway, Sprout watching her with a dreamy look, a tiny pink heart over his head.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Ava walking past Sprout in a school hallway, Sprout watching her with a dreamy look, a tiny pink heart over his head.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 8.37,
+      "end": 9.97
     },
     {
       "id": 6,
@@ -51,7 +61,9 @@
       "motion": "zoom-out",
       "chars": [],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: A cozy school library in the late afternoon, tall wooden bookshelves, warm sunbeams with floating dust, empty reading tables.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: A cozy school library in the late afternoon, tall wooden bookshelves, warm sunbeams with floating dust, empty reading tables.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 9.97,
+      "end": 13.79
     },
     {
       "id": 7,
@@ -59,7 +71,9 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout pulling a row of old dusty encyclopedias off a shelf, discovering a small round green door hidden in the wall behind them, glowing softly.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout pulling a row of old dusty encyclopedias off a shelf, discovering a small round green door hidden in the wall behind them, glowing softly.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 13.79,
+      "end": 17.39
     },
     {
       "id": 8,
@@ -67,7 +81,9 @@
       "motion": "zoom-in-slow",
       "chars": [],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: Close-up of a small round wooden green door with a brass knob set into a library wall, soft green light leaking out from the cracks.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: Close-up of a small round wooden green door with a brass knob set into a library wall, soft green light leaking out from the cracks.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 17.39,
+      "end": 20.2
     },
     {
       "id": 9,
@@ -75,7 +91,9 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout doing a double-take at the little green door, rubbing his eyes, a question mark over his head.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout doing a double-take at the little green door, rubbing his eyes, a question mark over his head.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 20.2,
+      "end": 22.44
     },
     {
       "id": 10,
@@ -83,7 +101,9 @@
       "motion": "zoom-out",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout from behind, opening the little green door, a breathtaking view inside: a huge glowing temple on a mountaintop floating above the clouds, golden light pouring out.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout from behind, opening the little green door, a breathtaking view inside: a huge glowing temple on a mountaintop floating above the clouds, golden light pouring out.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 22.44,
+      "end": 27.98
     },
     {
       "id": 11,
@@ -93,7 +113,9 @@
         "turtle"
       ],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: Inside a peaceful mountain temple, a tiny old turtle in a robe sits on a red cushion sipping tea from a tiny cup, eyes closed calmly.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: Inside a peaceful mountain temple, a tiny old turtle in a robe sits on a red cushion sipping tea from a tiny cup, eyes closed calmly.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 27.98,
+      "end": 32.37
     },
     {
       "id": 12,
@@ -103,7 +125,9 @@
         "turtle"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: The tiny old turtle master opening one eye and pointing at Sprout with his walking stick, Sprout standing nervously in the temple doorway.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: The tiny old turtle master opening one eye and pointing at Sprout with his walking stick, Sprout standing nervously in the temple doorway.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 32.37,
+      "end": 36.01
     },
     {
       "id": 13,
@@ -113,7 +137,9 @@
         "turtle"
       ],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: The turtle master holding up a glowing magical hourglass where the sand swirls like a galaxy, stars and moons spinning inside it.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: The turtle master holding up a glowing magical hourglass where the sand swirls like a galaxy, stars and moons spinning inside it.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 36.01,
+      "end": 38.65
     },
     {
       "id": 14,
@@ -121,7 +147,9 @@
       "motion": "pan-left",
       "chars": [],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: Through the little green door, the quiet empty school library at night, a wall clock with frozen hands, everything still.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: Through the little green door, the quiet empty school library at night, a wall clock with frozen hands, everything still.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 38.65,
+      "end": 41.55
     },
     {
       "id": 15,
@@ -129,7 +157,9 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout shrugging with a confident little grin, holding up one finger, as if to say just one night.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout shrugging with a confident little grin, holding up one finger, as if to say just one night.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 41.55,
+      "end": 44.19
     },
     {
       "id": 16,
@@ -139,7 +169,9 @@
         "turtle"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: A temple training courtyard; Sprout in a white training outfit trying to stand in a fighting pose and wobbling, the turtle watching.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: A temple training courtyard; Sprout in a white training outfit trying to stand in a fighting pose and wobbling, the turtle watching.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 44.19,
+      "end": 46.34
     },
     {
       "id": 17,
@@ -149,7 +181,9 @@
         "turtle"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: Sprout on the stone floor shaking with effort halfway down in a push-up, sweat flying, the turtle tapping his walking stick.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: Sprout on the stone floor shaking with effort halfway down in a push-up, sweat flying, the turtle tapping his walking stick.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 46.34,
+      "end": 50.02
     },
     {
       "id": 18,
@@ -157,7 +191,9 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout lying flat on his face on the temple floor, totally exhausted, a little white flag sticking out of his hand.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout lying flat on his face on the temple floor, totally exhausted, a little white flag sticking out of his hand.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 50.02,
+      "end": 52.26
     },
     {
       "id": 19,
@@ -167,7 +203,9 @@
         "turtle"
       ],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: The tiny turtle master laughing hysterically, rolling backward off his red cushion with his little legs in the air, tea spilling.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: The tiny turtle master laughing hysterically, rolling backward off his red cushion with his little legs in the air, tea spilling.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 52.26,
+      "end": 55.28
     },
     {
       "id": 20,
@@ -175,7 +213,9 @@
       "motion": "pan-right",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout getting back up at sunrise in the temple courtyard, determined face, tying a white headband around his head.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout getting back up at sunrise in the temple courtyard, determined face, tying a white headband around his head.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 55.28,
+      "end": 57.12
     },
     {
       "id": 21,
@@ -183,7 +223,9 @@
       "motion": "zoom-out",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: A montage of sunrises over the floating mountain temple; Sprout training in each one, the seasons changing from cherry blossoms to snow.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: A montage of sunrises over the floating mountain temple; Sprout training in each one, the seasons changing from cherry blossoms to snow.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 57.12,
+      "end": 60.3
     },
     {
       "id": 22,
@@ -191,7 +233,9 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout doing fast one-handed push-ups on the temple floor, a little counter of tally marks on the wall behind him, confident grin.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout doing fast one-handed push-ups on the temple floor, a little counter of tally marks on the wall behind him, confident grin.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 60.3,
+      "end": 62.98
     },
     {
       "id": 23,
@@ -199,7 +243,9 @@
       "motion": "zoom-in-slow",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Close-up of Sprout calmly catching a tiny buzzing fly in midair with wooden chopsticks, eyes closed, totally focused.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Close-up of Sprout calmly catching a tiny buzzing fly in midair with wooden chopsticks, eyes closed, totally focused.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 62.98,
+      "end": 66.03
     },
     {
       "id": 24,
@@ -207,7 +253,9 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout practicing with a wooden training sword, slicing a falling cherry blossom petal perfectly in half, motion lines.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout practicing with a wooden training sword, slicing a falling cherry blossom petal perfectly in half, motion lines.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 66.03,
+      "end": 68.31
     },
     {
       "id": 25,
@@ -215,7 +263,9 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout in a dynamic kung fu flying kick in the temple courtyard, his white headband flying, dust swirling.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout in a dynamic kung fu flying kick in the temple courtyard, his white headband flying, dust swirling.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 68.31,
+      "end": 69.99
     },
     {
       "id": 26,
@@ -225,7 +275,9 @@
         "turtle"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: Inside the temple, Sprout sitting at a chessboard across from the turtle master, Sprout smiling as he makes the winning move, a piano in the background.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: Inside the temple, Sprout sitting at a chessboard across from the turtle master, Sprout smiling as he makes the winning move, a piano in the background.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 69.99,
+      "end": 73.49
     },
     {
       "id": 27,
@@ -235,15 +287,19 @@
         "turtle"
       ],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: The tiny turtle master angrily flipping a chessboard into the air, chess pieces flying everywhere, steam puffing from his ears.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: The tiny turtle master angrily flipping a chessboard into the air, chess pieces flying everywhere, steam puffing from his ears.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 73.49,
+      "end": 75.61
     },
     {
       "id": 28,
-      "anchor": "you speak fourteen languages",
+      "anchor": "you speak",
       "motion": "zoom-out",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout surrounded by floating colorful speech bubbles containing only simple symbols and flag-like shapes, holding a stack of books.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout surrounded by floating colorful speech bubbles containing only simple symbols and flag-like shapes, holding a stack of books.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 75.61,
+      "end": 78.33
     },
     {
       "id": 29,
@@ -251,7 +307,9 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout blindfolded flipping a perfect golden omelet high in the air from a pan, a temple kitchen behind him.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout blindfolded flipping a perfect golden omelet high in the air from a pan, a temple kitchen behind him.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 78.33,
+      "end": 82.17
     },
     {
       "id": 30,
@@ -259,7 +317,9 @@
       "motion": "zoom-out",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout running straight up the face of a huge waterfall on the mountainside, water splashing, a rainbow in the mist.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout running straight up the face of a huge waterfall on the mountainside, water splashing, a rainbow in the mist.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 82.17,
+      "end": 84.99
     },
     {
       "id": 31,
@@ -269,7 +329,9 @@
         "turtle"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: In the temple at golden sunset, the tiny turtle master bowing deeply to Sprout, Sprout bowing back respectfully.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: In the temple at golden sunset, the tiny turtle master bowing deeply to Sprout, Sprout bowing back respectfully.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 84.99,
+      "end": 86.65
     },
     {
       "id": 32,
@@ -277,7 +339,9 @@
       "motion": "zoom-out",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout walking toward the little green door glowing at the edge of the temple, looking back over his shoulder one last time.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout walking toward the little green door glowing at the edge of the temple, looking back over his shoulder one last time.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 86.65,
+      "end": 88.63
     },
     {
       "id": 33,
@@ -285,7 +349,9 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout stepping out of the little green door back into the dark school library at night, green light behind him.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout stepping out of the little green door back into the dark school library at night, green light behind him.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 88.63,
+      "end": 91.84
     },
     {
       "id": 34,
@@ -293,7 +359,9 @@
       "motion": "zoom-in-slow",
       "chars": [],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: Close-up of a round school library wall clock in the dark, its hands showing just a few minutes later.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: Close-up of a round school library wall clock in the dark, its hands showing just a few minutes later.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 91.84,
+      "end": 92.98
     },
     {
       "id": 35,
@@ -301,7 +369,9 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout staring at the clock in disbelief with his mouth open, hands on his head.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout staring at the clock in disbelief with his mouth open, hands on his head.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 92.98,
+      "end": 96.86
     },
     {
       "id": 36,
@@ -309,7 +379,9 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout looking at his reflection in a school bathroom mirror, the same small kid in the teal hoodie, touching his own face.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout looking at his reflection in a school bathroom mirror, the same small kid in the teal hoodie, touching his own face.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 96.86,
+      "end": 101.63
     },
     {
       "id": 37,
@@ -317,7 +389,9 @@
       "motion": "zoom-in-slow",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout's reflection in the mirror showing a calm, wise glowing version of himself, golden aura, while the real Sprout looks ordinary.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout's reflection in the mirror showing a calm, wise glowing version of himself, golden aura, while the real Sprout looks ordinary.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 101.63,
+      "end": 104.63
     },
     {
       "id": 38,
@@ -325,7 +399,9 @@
       "motion": "zoom-out",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout walking out of the school at night under the streetlights with his hands in his hoodie pocket, smiling secretly.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout walking out of the school at night under the streetlights with his hands in his hoodie pocket, smiling secretly.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 104.63,
+      "end": 106.03
     },
     {
       "id": 39,
@@ -333,7 +409,9 @@
       "motion": "zoom-out",
       "chars": [],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: A bright school gym with basketball hoops, kids in gym clothes, a coach with a whistle.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: A bright school gym with basketball hoops, kids in gym clothes, a coach with a whistle.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 106.03,
+      "end": 107.63
     },
     {
       "id": 40,
@@ -343,7 +421,9 @@
         "dex"
       ],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Dex (the school bully): a huge burly cartoon kid in the same round-headed style, buzz-cut hair, a gray tank top and red gym shorts.\n\nScene: Dex, a huge burly cartoon kid, cracking his knuckles with a smug grin in the school gym, towering over everyone.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Dex (the school bully): a huge burly cartoon kid in the same round-headed style, buzz-cut hair, a gray tank top and red gym shorts.\n\nScene: Dex, a huge burly cartoon kid, cracking his knuckles with a smug grin in the school gym, towering over everyone.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 107.63,
+      "end": 112.33
     },
     {
       "id": 41,
@@ -353,7 +433,9 @@
         "dex"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Dex (the school bully): a huge burly cartoon kid in the same round-headed style, buzz-cut hair, a gray tank top and red gym shorts.\n\nScene: Dex shoving Sprout's shoulder and pointing at him aggressively, Sprout calm and unbothered.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Dex (the school bully): a huge burly cartoon kid in the same round-headed style, buzz-cut hair, a gray tank top and red gym shorts.\n\nScene: Dex shoving Sprout's shoulder and pointing at him aggressively, Sprout calm and unbothered.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 112.33,
+      "end": 117.05
     },
     {
       "id": 42,
@@ -364,7 +446,9 @@
         "kids"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Dex (the school bully): a huge burly cartoon kid in the same round-headed style, buzz-cut hair, a gray tank top and red gym shorts. Classmates: a mix of cartoon kids in the same round-headed style in colorful gym clothes.\n\nScene: A crowd of kids gathered in a circle around a table in the gym, Sprout and Dex facing each other at the table, everyone excited.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Dex (the school bully): a huge burly cartoon kid in the same round-headed style, buzz-cut hair, a gray tank top and red gym shorts. Classmates: a mix of cartoon kids in the same round-headed style in colorful gym clothes.\n\nScene: A crowd of kids gathered in a circle around a table in the gym, Sprout and Dex facing each other at the table, everyone excited.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 117.05,
+      "end": 118.95
     },
     {
       "id": 43,
@@ -374,7 +458,9 @@
         "dex"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Dex (the school bully): a huge burly cartoon kid in the same round-headed style, buzz-cut hair, a gray tank top and red gym shorts.\n\nScene: Sprout and Dex starting an arm-wrestling match, hands clasped, Dex's arm twice as thick as Sprout's.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Dex (the school bully): a huge burly cartoon kid in the same round-headed style, buzz-cut hair, a gray tank top and red gym shorts.\n\nScene: Sprout and Dex starting an arm-wrestling match, hands clasped, Dex's arm twice as thick as Sprout's.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 118.95,
+      "end": 122.25
     },
     {
       "id": 44,
@@ -384,7 +470,9 @@
         "dex"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Dex (the school bully): a huge burly cartoon kid in the same round-headed style, buzz-cut hair, a gray tank top and red gym shorts.\n\nScene: Dex straining with all his might in the arm-wrestle, veins popping, face turning bright red, Sprout's arm not moving at all.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Dex (the school bully): a huge burly cartoon kid in the same round-headed style, buzz-cut hair, a gray tank top and red gym shorts.\n\nScene: Dex straining with all his might in the arm-wrestle, veins popping, face turning bright red, Sprout's arm not moving at all.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 122.25,
+      "end": 125.53
     },
     {
       "id": 45,
@@ -394,7 +482,9 @@
         "dex"
       ],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Dex (the school bully): a huge burly cartoon kid in the same round-headed style, buzz-cut hair, a gray tank top and red gym shorts.\n\nScene: Close-up of Dex's face turned purple with effort, cheeks puffed, sweat pouring, eyes bulging.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Dex (the school bully): a huge burly cartoon kid in the same round-headed style, buzz-cut hair, a gray tank top and red gym shorts.\n\nScene: Close-up of Dex's face turned purple with effort, cheeks puffed, sweat pouring, eyes bulging.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 125.53,
+      "end": 129.53
     },
     {
       "id": 46,
@@ -404,7 +494,9 @@
         "dex"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Dex (the school bully): a huge burly cartoon kid in the same round-headed style, buzz-cut hair, a gray tank top and red gym shorts.\n\nScene: Sprout yawning lazily with one hand over his mouth while still holding Dex's arm completely still in the arm-wrestle.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Dex (the school bully): a huge burly cartoon kid in the same round-headed style, buzz-cut hair, a gray tank top and red gym shorts.\n\nScene: Sprout yawning lazily with one hand over his mouth while still holding Dex's arm completely still in the arm-wrestle.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 129.53,
+      "end": 130.39
     },
     {
       "id": 47,
@@ -414,7 +506,9 @@
         "dex"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Dex (the school bully): a huge burly cartoon kid in the same round-headed style, buzz-cut hair, a gray tank top and red gym shorts.\n\nScene: Sprout gently pressing Dex's hand flat onto the table, Dex's jaw dropping in shock.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Dex (the school bully): a huge burly cartoon kid in the same round-headed style, buzz-cut hair, a gray tank top and red gym shorts.\n\nScene: Sprout gently pressing Dex's hand flat onto the table, Dex's jaw dropping in shock.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 130.39,
+      "end": 134.02
     },
     {
       "id": 48,
@@ -424,7 +518,9 @@
         "kids"
       ],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Classmates: a mix of cartoon kids in the same round-headed style in colorful gym clothes.\n\nScene: The crowd of kids in the gym completely frozen in shock with open mouths, a basketball bouncing away on the floor.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Classmates: a mix of cartoon kids in the same round-headed style in colorful gym clothes.\n\nScene: The crowd of kids in the gym completely frozen in shock with open mouths, a basketball bouncing away on the floor.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 134.02,
+      "end": 135.74
     },
     {
       "id": 49,
@@ -434,7 +530,9 @@
         "chessclub"
       ],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: The chess club: cartoon kids in the same round-headed style wearing sweater vests and glasses.\n\nScene: A school cafeteria with a long table of twelve chessboards set up, chess club kids in sweater vests ready to play.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: The chess club: cartoon kids in the same round-headed style wearing sweater vests and glasses.\n\nScene: A school cafeteria with a long table of twelve chessboards set up, chess club kids in sweater vests ready to play.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 135.74,
+      "end": 138.14
     },
     {
       "id": 50,
@@ -444,7 +542,9 @@
         "chessclub"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The chess club: cartoon kids in the same round-headed style wearing sweater vests and glasses.\n\nScene: Sprout sitting down at the end of the long chess table, gesturing at all the boards, the chess club kids laughing at him.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The chess club: cartoon kids in the same round-headed style wearing sweater vests and glasses.\n\nScene: Sprout sitting down at the end of the long chess table, gesturing at all the boards, the chess club kids laughing at him.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 138.14,
+      "end": 142.06
     },
     {
       "id": 51,
@@ -452,17 +552,21 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout tying a black blindfold over his eyes, calm confident smile, a chessboard in front of him.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout tying a black blindfold over his eyes, calm confident smile, a chessboard in front of him.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 142.06,
+      "end": 143.94
     },
     {
       "id": 52,
-      "anchor": "Twelve boards",
+      "anchor": "boards",
       "motion": "pan-right",
       "chars": [
         "chessclub"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The chess club: cartoon kids in the same round-headed style wearing sweater vests and glasses.\n\nScene: Sprout blindfolded walking down the long row of chessboards, moving pieces on each board as he passes, chess club kids sweating.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The chess club: cartoon kids in the same round-headed style wearing sweater vests and glasses.\n\nScene: Sprout blindfolded walking down the long row of chessboards, moving pieces on each board as he passes, chess club kids sweating.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 143.94,
+      "end": 145.98
     },
     {
       "id": 53,
@@ -472,7 +576,9 @@
         "chessclub"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The chess club: cartoon kids in the same round-headed style wearing sweater vests and glasses.\n\nScene: All the chess club kids slumped over their boards in defeat, kings tipped over on every board, Sprout standing blindfolded at the end.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The chess club: cartoon kids in the same round-headed style wearing sweater vests and glasses.\n\nScene: All the chess club kids slumped over their boards in defeat, kings tipped over on every board, Sprout standing blindfolded at the end.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 145.98,
+      "end": 147.82
     },
     {
       "id": 54,
@@ -482,7 +588,9 @@
         "chessclub"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The chess club: cartoon kids in the same round-headed style wearing sweater vests and glasses.\n\nScene: The chess club captain, a kid with glasses and a sweater vest, silently handing Sprout a shiny gold chess trophy, eyes watery.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: The chess club: cartoon kids in the same round-headed style wearing sweater vests and glasses.\n\nScene: The chess club captain, a kid with glasses and a sweater vest, silently handing Sprout a shiny gold chess trophy, eyes watery.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 147.82,
+      "end": 151.71
     },
     {
       "id": 55,
@@ -490,7 +598,9 @@
       "motion": "zoom-out",
       "chars": [],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: A busy school hallway with lockers, kids walking to class, bright morning light.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: A busy school hallway with lockers, kids walking to class, bright morning light.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 151.71,
+      "end": 155.99
     },
     {
       "id": 56,
@@ -500,7 +610,9 @@
         "ava"
       ],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Ava walking down the school hallway carrying a giant wobbling tower of books up to her chin.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Ava walking down the school hallway carrying a giant wobbling tower of books up to her chin.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 155.99,
+      "end": 158.55
     },
     {
       "id": 57,
@@ -510,7 +622,9 @@
         "ava"
       ],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Ava tripping on her shoelace, the tall stack of books starting to tip over, her mouth open in surprise.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Ava tripping on her shoelace, the tall stack of books starting to tip over, her mouth open in surprise.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 158.55,
+      "end": 160.01
     },
     {
       "id": 58,
@@ -520,7 +634,9 @@
         "ava"
       ],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: A dozen books flying through the air in slow motion in the hallway, pages flapping, Ava falling backward.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: A dozen books flying through the air in slow motion in the hallway, pages flapping, Ava falling backward.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 160.01,
+      "end": 161.99
     },
     {
       "id": 59,
@@ -530,7 +646,9 @@
         "ava"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Sprout moving at lightning speed with motion blur lines, catching books in midair one after another, Ava frozen mid-fall.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Sprout moving at lightning speed with motion blur lines, catching books in midair one after another, Ava frozen mid-fall.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 161.99,
+      "end": 164.11
     },
     {
       "id": 60,
@@ -538,7 +656,9 @@
       "motion": "zoom-in-slow",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout standing perfectly balanced holding a neat tall stack of books on one hand, a single book still spinning down that he catches with his foot.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout standing perfectly balanced holding a neat tall stack of books on one hand, a single book still spinning down that he catches with his foot.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 164.11,
+      "end": 166.51
     },
     {
       "id": 61,
@@ -546,7 +666,9 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: Close-up of a neat stack of colorful books with perfectly lined-up spines, a little sparkle on top.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: Close-up of a neat stack of colorful books with perfectly lined-up spines, a little sparkle on top.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 166.51,
+      "end": 168.67
     },
     {
       "id": 62,
@@ -556,7 +678,9 @@
         "ava"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Ava staring at Sprout with huge sparkling eyes and pink cheeks, Sprout holding out the stack of books to her.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Ava staring at Sprout with huge sparkling eyes and pink cheeks, Sprout holding out the stack of books to her.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 168.67,
+      "end": 171.5
     },
     {
       "id": 63,
@@ -566,7 +690,9 @@
         "ava"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Close-up of Ava, amazed and curious, hands on her cheeks, a question mark sparkling above her head.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Close-up of Ava, amazed and curious, hands on her cheeks, a question mark sparkling above her head.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 171.5,
+      "end": 173.52
     },
     {
       "id": 64,
@@ -576,7 +702,9 @@
         "ava"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Sprout frozen and blushing bright red in front of Ava, mouth opening and closing like a fish, sweat drops flying.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Sprout frozen and blushing bright red in front of Ava, mouth opening and closing like a fish, sweat drops flying.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 173.52,
+      "end": 180.3
     },
     {
       "id": 65,
@@ -586,7 +714,9 @@
         "milo"
       ],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Milo leaning against a locker at the end of the hallway with his arms crossed, watching with a sad, quiet face.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Milo leaning against a locker at the end of the hallway with his arms crossed, watching with a sad, quiet face.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 180.3,
+      "end": 186.49
     },
     {
       "id": 66,
@@ -596,7 +726,9 @@
         "milo"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout and Milo sitting side by side on a yellow school bus at sunset, Milo looking out the window, Sprout looking at him.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout and Milo sitting side by side on a yellow school bus at sunset, Milo looking out the window, Sprout looking at him.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 186.49,
+      "end": 189.27
     },
     {
       "id": 67,
@@ -606,7 +738,9 @@
         "milo"
       ],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Close-up of Milo on the bus, looking down sadly, golden sunset light on his face.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Close-up of Milo on the bus, looking down sadly, golden sunset light on his face.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 189.27,
+      "end": 192.23
     },
     {
       "id": 68,
@@ -616,7 +750,9 @@
         "milo"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Milo turning to Sprout on the bus with hurt eyes; Sprout's face falling as he realizes, a small gray cloud above them.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Milo turning to Sprout on the bus with hurt eyes; Sprout's face falling as he realizes, a small gray cloud above them.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 192.23,
+      "end": 194.04
     },
     {
       "id": 69,
@@ -624,7 +760,9 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout alone in his bedroom at night sitting on his bed looking at an old photo of him and Milo laughing as little kids.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout alone in his bedroom at night sitting on his bed looking at an old photo of him and Milo laughing as little kids.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 194.04,
+      "end": 199.1
     },
     {
       "id": 70,
@@ -634,7 +772,9 @@
         "milo"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: A dreamy faded memory bubble showing Sprout and Milo as younger kids laughing so hard they fall over, the bubble cracking and fading.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: A dreamy faded memory bubble showing Sprout and Milo as younger kids laughing so hard they fall over, the bubble cracking and fading.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 199.1,
+      "end": 204.4
     },
     {
       "id": 71,
@@ -644,7 +784,9 @@
         "milo"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout walking up a tall mountain path toward the glowing temple, Milo left small and far away at the bottom of the path.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout walking up a tall mountain path toward the glowing temple, Milo left small and far away at the bottom of the path.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 204.4,
+      "end": 206.51
     },
     {
       "id": 72,
@@ -652,7 +794,9 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout walking into the dark school library at night with a flashlight, determined face.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout walking into the dark school library at night with a flashlight, determined face.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 206.51,
+      "end": 208.77
     },
     {
       "id": 73,
@@ -660,7 +804,9 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout knocking on the little round glowing green door in the library wall.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout knocking on the little round glowing green door in the library wall.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 208.77,
+      "end": 212.49
     },
     {
       "id": 74,
@@ -670,7 +816,9 @@
         "milo"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout and Milo standing side by side in front of the little glowing green door, Milo holding a flashlight and grinning excitedly.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout and Milo standing side by side in front of the little glowing green door, Milo holding a flashlight and grinning excitedly.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 212.49,
+      "end": 214.61
     },
     {
       "id": 75,
@@ -680,7 +828,9 @@
         "turtle"
       ],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: Inside the mountain temple, the tiny turtle master smiling warmly and pouring tea into a second little cup next to the first.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nCharacters: The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick.\n\nScene: Inside the mountain temple, the tiny turtle master smiling warmly and pouring tea into a second little cup next to the first.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 214.61,
+      "end": 218.97
     },
     {
       "id": 76,
@@ -690,7 +840,9 @@
         "milo"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout and Milo in the temple doorway; Milo turning to Sprout with raised eyebrows and a big hopeful grin.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout and Milo in the temple doorway; Milo turning to Sprout with raised eyebrows and a big hopeful grin.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 218.97,
+      "end": 224.32
     },
     {
       "id": 77,
@@ -700,7 +852,9 @@
         "milo"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout and Milo doing their secret handshake together in front of the glowing temple, both laughing.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout and Milo doing their secret handshake together in front of the glowing temple, both laughing.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 224.32,
+      "end": 225.68
     },
     {
       "id": 78,
@@ -708,7 +862,9 @@
       "motion": "zoom-out",
       "chars": [],
       "sprout": false,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: The little green door in the library wall swinging shut, the green glow fading, the dark library quiet again.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) provides the art style only. Sprout does NOT appear in this scene.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame.\n\nScene: The little green door in the library wall swinging shut, the green glow fading, the dark library quiet again.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 225.68,
+      "end": 227.42
     },
     {
       "id": 79,
@@ -718,7 +874,9 @@
         "milo"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout and Milo walking into school on a sunny morning side by side, looking exactly like normal kids but with a tiny secret golden glow around them.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout and Milo walking into school on a sunny morning side by side, looking exactly like normal kids but with a tiny secret golden glow around them.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 227.42,
+      "end": 232.37
     },
     {
       "id": 80,
@@ -728,7 +886,9 @@
         "milo"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout and Milo cracking up laughing in the school hallway, Milo bent over, Sprout wiping tears of laughter, other kids looking confused.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants.\n\nScene: Sprout and Milo cracking up laughing in the school hallway, Milo bent over, Sprout wiping tears of laughter, other kids looking confused.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 232.37,
+      "end": 236.13
     },
     {
       "id": 81,
@@ -736,7 +896,9 @@
       "motion": "zoom-in",
       "chars": [],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout looking directly at the viewer with a friendly grin, holding up a little glowing green door key.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nScene: Sprout looking directly at the viewer with a friendly grin, holding up a little glowing green door key.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 236.13,
+      "end": 243.0
     },
     {
       "id": 82,
@@ -748,7 +910,9 @@
         "ava"
       ],
       "sprout": true,
-      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants. The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick. Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Sprout, Milo, Ava and the tiny turtle master waving goodbye at the viewer in front of the floating mountain temple at sunset.\n\nConstraints: no text, no letters, no logos, no watermark."
+      "prompt": "Scene illustration for an animated YouTube story. Image 1 (the reference) is the character sheet for Sprout: it provides his exact design and the art style. Draw one single scene with Sprout appearing exactly once.\n\nStyle: flat 2D cartoon illustration in exactly the same art style as the reference: bold dark outlines, soft cel shading, bright saturated colors, clean simple backgrounds. Wide 16:9 frame. Keep Sprout identical to the reference: smooth round peach-colored head, big expressive eyes, small eyebrows, no nose, a small green plant sprout with two leaves on top of his head, teal zip-up hoodie, dark jeans, white sneakers (unless the scene puts him in a training outfit).\n\nCharacters: Milo (Sprout's best friend): a tall, lanky cartoon character in the same simple round-headed style, light brown skin, messy dark curly hair, red hoodie, khaki pants. The turtle master: a tiny, very old cartoon turtle with a green shell, a long white beard and bushy white eyebrows, wearing a small red-and-gold robe, holding a little wooden walking stick. Ava (Sprout's crush): a cartoon girl with the same round peach head style, long black hair in a high ponytail, a red headband and a purple sweater.\n\nScene: Sprout, Milo, Ava and the tiny turtle master waving goodbye at the viewer in front of the floating mountain temple at sunset.\n\nConstraints: no text, no letters, no logos, no watermark.",
+      "start": 243.0,
+      "end": 249.44
     }
   ]
 }

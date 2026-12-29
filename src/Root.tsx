@@ -6,6 +6,7 @@ import { ReadMinds } from "./read-minds/ReadMinds";
 import { CrushFeels } from "./crush-feels/CrushFeels";
 import { InfiniteIQ } from "./infinite-iq/InfiniteIQ";
 import { BodySwap } from "./body-swap/BodySwap";
+import { SecretTraining } from "./secret-training/SecretTraining";
 
 // A Short lasts exactly as long as its clip.
 const shortMetadata: CalculateMetadataFunction<ShortProps> = ({ props }) => ({
@@ -51,6 +52,14 @@ export const RemotionRoot: React.FC = () => {
         id="BodySwap"
         component={BodySwap}
         durationInFrames={Math.round(266.9 * 30)}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="SecretTraining"
+        component={SecretTraining}
+        durationInFrames={Math.round(249.5 * 30)}
         fps={30}
         width={1920}
         height={1080}
@@ -201,6 +210,30 @@ export const RemotionRoot: React.FC = () => {
           durationInFrames={1}
           calculateMetadata={shortMetadata}
           defaultProps={{ ...props, video: "body-swap" as const }}
+        />
+      ))}
+      {/* Shorts from video 6 */}
+      {[
+        { id: "Short6-Door", start: 0, end: 41.5, hook: "A secret door appeared in your school library 🚪✨" },
+        { id: "Short6-YearOne", start: 41.5, end: 60.3, hook: "Year 1 of secret training… 💀" },
+        { id: "Short6-Montage", start: 60.3, end: 88.6, hook: "10 years of training in 30 seconds 🥋" },
+        { id: "Short6-Tuesday", start: 88.6, end: 106.0, hook: "You trained 10 years… it's still Tuesday 🕰️" },
+        { id: "Short6-Bully", start: 106.0, end: 135.7, hook: "The school bully picked the WRONG kid 💪😤" },
+        { id: "Short6-Chess", start: 135.7, end: 151.7, hook: "Blindfolded vs the WHOLE chess club ♟️" },
+        { id: "Short6-Books", start: 151.7, end: 180.3, hook: "Your crush dropped 12 books… 📚😳" },
+        { id: "Short6-Milo", start: 180.3, end: 206.5, hook: "Your best friend said THIS 💔" },
+        { id: "Short6-Together", start: 206.5, end: 249.5, hook: "10 years. Together this time 🐢🍵" },
+      ].map(({ id, ...props }) => (
+        <Composition
+          key={id}
+          id={id}
+          component={Short}
+          fps={30}
+          width={1080}
+          height={1920}
+          durationInFrames={1}
+          calculateMetadata={shortMetadata}
+          defaultProps={{ ...props, video: "secret-training" as const }}
         />
       ))}
     </>

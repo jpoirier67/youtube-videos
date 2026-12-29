@@ -13,6 +13,7 @@ import { captions as readMindsCaptions, ReadMindsAudio, ReadMindsVisuals } from 
 import { captions as crushFeelsCaptions, CrushFeelsAudio, CrushFeelsVisuals } from "../crush-feels/CrushFeels";
 import { captions as infiniteIQCaptions, InfiniteIQAudio, InfiniteIQVisuals } from "../infinite-iq/InfiniteIQ";
 import { captions as bodySwapCaptions, BodySwapAudio, BodySwapVisuals } from "../body-swap/BodySwap";
+import { captions as secretTrainingCaptions, SecretTrainingAudio, SecretTrainingVisuals } from "../secret-training/SecretTraining";
 
 // Which full video a Short is cut from.
 const SOURCES = {
@@ -21,6 +22,7 @@ const SOURCES = {
   "crush-feels": { Visuals: CrushFeelsVisuals, Audio: CrushFeelsAudio, captions: crushFeelsCaptions },
   "infinite-iq": { Visuals: InfiniteIQVisuals, Audio: InfiniteIQAudio, captions: infiniteIQCaptions },
   "body-swap": { Visuals: BodySwapVisuals, Audio: BodySwapAudio, captions: bodySwapCaptions },
+  "secret-training": { Visuals: SecretTrainingVisuals, Audio: SecretTrainingAudio, captions: secretTrainingCaptions },
 };
 
 export type ShortProps = {
