@@ -1,6 +1,6 @@
 # YouTube upload: Video 6
 
-- **Video 6:** not uploaded yet (waiting for approval)
+- **Video 6:** https://www.youtube.com/watch?v=VO3saInF4oM (public Fri Jan 1, 2027)
 
 ## Why this topic
 - Searches for "what if you secretly" (vidIQ, Dec 29): ~1.74M a month, **+1,041%**, competition 41.
@@ -56,15 +56,15 @@ Suggested schedule: one Short a day at 5 PM ET, starting Mon Jan 4, the day afte
 
 | File | Title | Goes public | Link |
 |---|---|---|---|
-| Short6-Door.mp4 | A secret door appeared in your school library 🚪✨ #shorts | Mon Jan 4, 5 PM ET | |
-| Short6-YearOne.mp4 | Year 1 of secret training… 💀 #shorts | Tue Jan 5, 5 PM ET | |
-| Short6-Montage.mp4 | 10 years of training in 30 seconds 🥋 #shorts | Wed Jan 6, 5 PM ET | |
-| Short6-Tuesday.mp4 | You trained 10 years… it's still Tuesday 🕰️ #shorts | Thu Jan 7, 5 PM ET | |
-| Short6-Bully.mp4 | The school bully picked the WRONG kid 💪😤 #shorts | Fri Jan 8, 5 PM ET | |
-| Short6-Chess.mp4 | Blindfolded vs the WHOLE chess club ♟️ #shorts | Sat Jan 9, 5 PM ET | |
-| Short6-Books.mp4 | Your crush dropped 12 books… 📚😳 #shorts | Sun Jan 10, 5 PM ET | |
-| Short6-Milo.mp4 | Your best friend said THIS 💔 #shorts | Mon Jan 11, 5 PM ET | |
-| Short6-Together.mp4 | 10 years. Together this time 🐢🍵 #shorts | Tue Jan 12, 5 PM ET | |
+| Short6-Door.mp4 | A secret door appeared in your school library 🚪✨ #shorts | Mon Jan 4, 5 PM ET | https://www.youtube.com/shorts/67PZsCWM7is |
+| Short6-YearOne.mp4 | Year 1 of secret training… 💀 #shorts | Tue Jan 5, 5 PM ET | https://www.youtube.com/shorts/HywNmaXr4GU |
+| Short6-Montage.mp4 | 10 years of training in 30 seconds 🥋 #shorts | Wed Jan 6, 5 PM ET | draft saved, publishes after vidIQ limit resets |
+| Short6-Tuesday.mp4 | You trained 10 years… it's still Tuesday 🕰️ #shorts | Thu Jan 7, 5 PM ET | draft saved, publishes after vidIQ limit resets |
+| Short6-Bully.mp4 | The school bully picked the WRONG kid 💪😤 #shorts | Fri Jan 8, 5 PM ET | draft saved, publishes after vidIQ limit resets |
+| Short6-Chess.mp4 | Blindfolded vs the WHOLE chess club ♟️ #shorts | Sat Jan 9, 5 PM ET | draft saved, publishes after vidIQ limit resets |
+| Short6-Books.mp4 | Your crush dropped 12 books… 📚😳 #shorts | Sun Jan 10, 5 PM ET | draft saved, publishes after vidIQ limit resets |
+| Short6-Milo.mp4 | Your best friend said THIS 💔 #shorts | Mon Jan 11, 5 PM ET | draft saved, publishes after vidIQ limit resets |
+| Short6-Together.mp4 | 10 years. Together this time 🐢🍵 #shorts | Tue Jan 12, 5 PM ET | draft saved, publishes after vidIQ limit resets |
 
 Short description template:
 > Full story ▶️ <episode link>
